@@ -1,0 +1,11 @@
+.swiper-button-next, .swiper-button-prev,.swiper-pagination,.swiper-scrollbar{
+    display: none !important;  
+    height: 0px !important;
+  }
+  
+  .customPagination{
+    display: none;
+  }
+
+ 
+  

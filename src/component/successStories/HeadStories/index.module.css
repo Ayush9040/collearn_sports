@@ -1,0 +1,60 @@
+.head_stories {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.head_stories_wrapper {
+    margin: 80px 0px;
+    margin-top: 110px;
+}
+
+.head_stories_heading {
+    font-family: var(--font-urbanist);
+    font-weight: 700;
+    font-size: 48px;
+    text-align: center;
+}
+
+.head_stories_desc {
+    font-family: var(--font-figtree);
+  font-size: 16px;
+  font-weight: 400;
+  width: 775px;
+  text-align: center;
+  line-height: 32px;
+  color: rgba(0, 0, 0, 1);
+}
+
+@media(max-width: 840px) {
+    .head_stories_wrapper {
+        margin: 80px 0px;
+        margin-top: 110px;
+        margin-bottom: -10px;
+    }
+    .head_stories{
+        display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0px 25px;
+    }
+
+    .head_stories_heading{
+        font-family: var(--font-urbanist);
+    font-weight: 700;
+    font-size: 25px;
+    text-align: left;
+    }
+
+    .head_stories_desc{
+        font-family: var(--font-figtree);
+    font-size: 14px;
+    font-weight: 400;
+    width: 100%;
+    text-align: left;
+    line-height: 24px;
+    color: rgba(0, 0, 0, 1);
+    }
+}

@@ -1,0 +1,438 @@
+.WhatAreTheyNow{
+    width: 1440px;
+    padding: 80px 124px;
+    position: relative;
+    width: 100% !important;
+}
+.divStyle {
+    border: 1px solid var(--Amber);
+    width: 148px;
+    margin: 12px 0px;
+}
+.WhatAreTheyNow_header h6{
+    width:fit-content;
+    font-family: var(--font-urbanist);
+    font-size:var(--subheader);
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+}
+.WhatAreTheyNow_header h4{
+    width: fit-content;
+    font-family: var(--font-urbanist);
+    font-size: var(--section-title);
+    font-weight: 700;
+    line-height: 50px;
+    text-align: left;
+}
+.WhatAreTheyNow_Cards{
+    width: 272px;
+    height: 644px;
+    /* border-bottom: 2px solid var(--Light-Gray);  */
+    position: relative;
+    margin-bottom: 22px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.WhatAreTheyNow_Card{
+    width: 772px;
+    height: 499px;
+    position: relative;
+}
+
+.Ellipse{
+    width: 100%;
+    height: 772px;
+    height: 100%;
+    height: fit-content;
+    position:absolute;
+    bottom: 0%;
+}
+.AluminiImg{
+    width: 387px;
+    height:99%;
+    position:absolute;
+    bottom: 0%;
+}
+
+.WhatAreTheyNow_Cards h5{
+    font-family:var(--font-urbanist);
+    font-size:var(--font-header);
+    font-weight: 700;
+    line-height: 26px;
+    text-align: center;
+    width: fit-content;
+}
+.WhatAreTheyNow_Cards h6{
+    width: fit-content;
+    font-family:var(--font-figtree);
+    font-size: var(--font-subheader);
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+}
+.buttonArrangment {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:115px;
+    right: 124px;
+}
+  .WhatAreTheyNow_Data_Card{
+    width: 250px;
+    height: 260px;
+    position: absolute;
+    background-color:var(--White);
+    top: 53px;
+    left: 477px;
+    border-radius: 12px; 
+    border: 2px solid;
+    border-top-color: var(--Sapphire-Blue);
+    border-left-color: var(--Sapphire-Blue);
+    border-bottom-color:var(--Amber);
+    border-right-color: var(--Amber);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .WhatAreTheyNow_Data_Card img{
+    width: 153px;
+    height: 153px;
+  }
+  .alu2{
+    width: 602px !important;
+  }
+  .arrow{
+    position: absolute;
+    /* z-index: 10; */
+    width: 192px;
+    height: 125px;
+    top: 340px;
+    left: 50%;
+    /* left: 362px; */
+    bottom: 0%;
+  }
+  .data_header{
+    width: fit-content;
+    font-family: var(--font-figtree);
+    font-size:var(--font-subheader);
+    font-weight: 600;
+    line-height: 32px;
+    text-align: center;
+  }
+  .WhatAreTheyNow_Data_Card p{
+    font-family:var(--font-figtree);
+    font-size:var(--font-para);
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+  }
+  .WhatAreTheyNow_Data_Card h4{
+    font-family:var(--font-figtree);
+    font-size: var(--font-subheader);
+    font-weight: 600;
+    line-height: 20px;
+    text-align: center;
+  }
+  .buttonSwiper {
+    padding: 20px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .swiperButtonNext,.swiperButtonPrev,.customPagination ,.swiper-pagination-bullet{
+       top: unset !important;
+       bottom: unset !important;
+       left: unset !important;
+       right: unset !important;
+       width: auto !important;
+       position:unset !important;
+       
+  }
+  .swiperButtonNext,.swiperButtonPrev{
+       border: 2px solid var(--Prussian-Blue);
+       padding: 18px;
+       border-radius:100%;
+  }
+
+ .swiperButtonNext::after,.swiperButtonPrev::after{
+    color: var(--Prussian-Blue);
+    font-size:22px;
+ }
+ .customPagination{
+    position: absolute;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+ }
+ .swiper-pagination-bullet-active {
+     background-color: var(--Prussian-Blue);
+     background-color: #02347D;
+}
+
+@media (max-width:1440px) {
+    .WhatAreTheyNow{
+        width: 100vw;
+    }
+}
+
+@media (max-width:1008px) {
+    .WhatAreTheyNow_Cards{
+        width: 80%;
+        height:fit-content;
+    }
+    .WhatAreTheyNow_Card{
+        width: 100%;
+        height: 499px;
+    }
+    .AluminiImg{
+        width: 50%;
+        height: 90%;
+    }
+}
+
+@media (max-width:986px) {
+  /* .arrow {
+    display: block;
+    background-color: aqua;
+  } */
+    .divStyle {
+        border: 1px solid var(--Amber);
+        width: 152px;
+        margin-top: 19px;
+        margin-bottom: 40px;
+    }
+    .WhatAreTheyNow_Data_Card{
+        top: auto;
+        bottom: 200px;
+        left: auto; 
+        right:50px; 
+        width: fit-content; 
+        height:fit-content; 
+        padding:18px 20px ;
+        transform: none;
+    }
+    .WhatAreTheyNow_Data_Card img{
+          width: 75px;
+          height: 75px;
+    }
+}
+@media (max-width: 745px) {
+    .WhatAreTheyNow_Data_Card { 
+            top: 20px; 
+            bottom: auto;
+            left: auto;
+            right: auto;
+            right:-10%;
+            transform: translateX(-50%); 
+            padding:5px 10px ;
+            white-space: wrap;
+   }
+    .customPagination{
+        gap: 4px;
+    }
+   .WhatAreTheyNow_Data_Card img {
+        width: 60px; 
+        height: 60px; 
+   }
+ }
+
+@media (max-width:753px) {
+    .WhatAreTheyNow{
+        padding: 56px 25px;
+        position: relative;
+    }
+    .buttonArrangment {
+        display: none;
+    }
+    .WhatAreTheyNow_Card{
+        height: 212px;
+    }
+    .WhatAreTheyNow_Cards{
+      margin-bottom:5px;
+    }
+    .Ellipse{
+        height: 80%;
+    }
+   
+}
+
+@media (max-width:640px) {
+   .WhatAreTheyNow_header h6{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    
+   }
+   .WhatAreTheyNow_header h4{
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 42px;
+    text-align: left;    
+   }
+    .WhatAreTheyNow_Data_Card{
+        width: 140px;
+        height: 160px;
+        /* top: 53px;
+        left: 477px; */
+        top:-60px ;
+        right:-70px;
+
+      }
+
+      .WhatAreTheyNow_Card{
+        margin-top:100px;
+      }
+      .AluminiImg{
+        height: 140%;
+      }
+      .WhatAreTheyNow_Data_Card img{
+        width:53px;
+        height:53px;
+      }
+      .al1{
+        width:150%!important;
+      }
+      .alu2{
+        width: 90%!important;
+        left: -40px !important;
+      }
+      .al3{
+        width: 150%!important;
+      }
+      .al4{
+        width: 450%!important;
+
+      }
+      .customPagination{
+        margin-top: 14.86px;
+        gap: 8px;
+     }
+}
+
+@media(max-width: 400px) {
+  .AluminiImg {
+    height: 102%;
+  }
+}
+
+@media(max-width: 720px) {
+  .arrow {
+    display: block;
+        /* background-color: aqua; */
+        top: auto;
+        bottom: 0px;
+        text-align: center;
+        /* right: -50%; */
+        width: 70px;
+        height: 70px;
+        left: 147px;
+  }
+  .AluminiImg {
+    height: 95%;
+    width: 35%;
+    left: 10px;
+  }
+  .WhatAreTheyNow_Data_Card {
+    width: 140px;
+        height: 160px;
+        top: -11px;
+        right: -45px;
+  }
+  .WhatAreTheyNow_Card {
+    margin-top: 50px;
+  }
+  .alu2 {
+    width: 77% !important;
+  }
+  .Name_card {
+    width: 100% !important;
+  }
+}
+
+.WTN_wrapper {
+  width: 772px;
+  height: 500px;
+  margin-top: 35px;
+}
+
+.WTN_img {
+  width: 100%;
+  height: 100%;
+}
+
+
+@media(max-width: 720px) {
+  .WhatAreTheyNow_header h6 {
+    margin-bottom: 8px;
+  }
+  .WTN_wrapper {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .WTN_img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.WhatAreTheyNow_Cards h5 {
+  margin-bottom: 5px;
+}
+
+.swiper-pagination .customPagination .swiper-pagination-bullet-active {
+  background: #000 !important;
+}
+
+
+.customBullet {
+  width: 10px;
+  height: 10px;
+  background-color: #E4E4E4;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 4px;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+/* 
+.customBullet .swiper-pagination-bullet-active {
+  background-color: #02347D !important;
+  opacity: 1;
+  transform: scale(1.2);
+} */
+
+.swiper-wrapper {
+  margin-top: 30px;
+}
+
+.customPagination span  {
+  /* background-color: orange; */
+  margin: 0px !important;
+  margin-right: -2px !important;
+}
+
+.customPagination span .swiper-pagination-bullet-active {
+  background: #02347D !important;
+}
+
+.swiper-pagination-bullets .swiper-pagination-bullet-active {
+  background-color: #02347D !important;
+  border: 2px solid red;
+}
+
+.custom-bullet-active {
+  background: #02347D;
+}

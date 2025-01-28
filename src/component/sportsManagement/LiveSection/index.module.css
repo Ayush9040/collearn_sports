@@ -1,0 +1,190 @@
+/* Container and Typography */
+.fullContainer {
+  padding: 25px;
+  padding: 40px 124px 20px 124px;
+  min-height: 504px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.subtitle {
+  width: 548px;
+    height: 28px;
+    margin-top: 0px;
+    margin-left: 0px;
+  font-family:  var(--font-urbanist);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  }
+  
+.title {
+ margin-top: 8px;
+margin-left: 0px;
+font-family: var(--font-urbanist);
+font-size: 40px;
+font-weight: 700;
+line-height: 50px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+}
+
+/* Swiper and Card Styling */
+.liveSessions {
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  border-radius: 10px;
+
+  padding: 20px;
+  
+}
+
+.cardImage {
+width: 364px;
+height: 204px;
+margin-top: 40px;
+margin-left:0px;
+background-color: rgba(217, 217, 217, 1);
+border-radius:8px !important;
+
+}
+.cardTitle {
+width: 342px;
+  height: 64px;
+  margin-top: 8px;
+font-family: var(--font-figtree);
+font-size: 18px;
+font-weight: 400;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #000000;
+}
+
+
+/* Pagination Dots */
+.swiper-pagination-bullet {
+  background-color: rgba(217, 217, 217, 1);
+  opacity: 1;
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border-radius: 50%;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: rgba(2, 52, 125, 1);
+  transform: scale(1.2); 
+}
+
+.swiper-pagination {
+  z-index: 10;
+  bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive Design */
+
+@media (min-width: 1280px) and (max-width:1380px){
+  .cardImage {
+    width: 340px;
+  }
+  }
+
+
+
+@media (max-width: 768px) {
+
+  .fullContainer {
+    padding: 0px 25px 25px 25px;
+  }
+
+  .swiper-pagination {
+    bottom: 10px; 
+  }
+  .subtitle{
+   width: 178px;
+    height: 24px;
+    font-family: var(--font-urbanist);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+  .title{
+    width: 272px;
+    height: 84px;
+    font-family: var(--font-urbanist);
+font-size: 30px;
+font-weight: 700;
+line-height: 42px;
+text-align: left;
+
+}
+
+.cardImage {
+  width: 380px;
+height: 213px;
+}
+
+}
+
+
+
+ @media (min-width: 768px) {
+  .card {
+    height: auto;
+  }
+} 
+
+@media (min-width: 1020px) and (max-width:1090px){
+  .cardImage {
+    width: 263px;
+  }
+  .cardTitle {
+    width: 260px;
+    text-align: center;
+  }
+  }
+
+  @media (min-width: 380px) and (max-width:500px){
+    .cardImage {
+      width: 320px;
+      height: 200px;
+    }
+    .cardTitle {
+      width: 253px;
+      font-size: 12px;
+      text-align: center;
+    }
+  }
+
+  @media (min-width: 320px) and (max-width:380px){
+    .cardImage {
+      width: 250px;
+      height: 190px;
+    }
+    .cardTitle {
+      width: 253px;
+      font-size: 12px;
+      text-align: center;
+    }
+    .title {
+      line-height: 38px;
+    }
+    .card {
+      padding-top: 0px;
+    }
+    }

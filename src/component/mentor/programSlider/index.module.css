@@ -1,0 +1,571 @@
+.ProgramSlider{
+    width: 100%;
+    display: flex;
+    cursor: pointer;
+}
+.ProgramSlider_programbrief{
+    width:50%;
+    padding: 90px 0px;
+    padding-left: 124px;
+    height: fit-content;
+}
+.ProgramSlider_programbrief h1{
+    font-family:var(--font-urbanist);
+    font-size: var(--main-header);
+    font-weight: 700;
+    line-height: 50px;
+    text-align: left;
+    width:87%;
+    font-size: 40px;
+}
+.ProgramSlider_programbrief p{
+    font-family: var(--font-figtree);
+    font-size: var(--font-bodytext);
+    font-weight: 400;
+    line-height: 32px;
+    text-align: left;
+}
+.ProgramSlider_programbrief p span{
+    font-family:var(--font-figtree);
+    font-size: var(--font-bodytext);
+    font-weight: 600;
+    line-height: 32px;
+    text-align: left;
+}
+.ProgramSlider_passion{
+     color: var(--Amber);
+}
+.ProgramSlider_win_career{
+    color: var(--Bright-Navy-Blue);
+}
+
+.ProgramSlider_Button_container{
+    display: flex;
+    gap:10px;
+    margin-top: 35px;
+}
+.explorebutton{
+    background-color: var(--Sapphire-Blue);
+    color: var(--White);
+    /* width:179px; */
+    height:48px;
+    border: none;
+    outline: none;
+    padding: 8px 24px ;
+    margin: 24px 0px;
+    border-radius:4px;
+    font-family:var(--font-figtree) !important;
+    font-size: var(--font-para);
+    font-weight: 700;
+    line-height: 32px;
+    text-align: left;
+    cursor: pointer;
+}
+.BookSeatButton{
+    /* width:179px; */
+    height:48px;
+    padding: 8px 24px ;
+    margin: 24px 0px;
+    /* display: none; */
+    font-family: var(--font-figtree) !important;
+    font-size: var(--font-para);
+    font-weight: 700;
+    line-height: 32px;
+    text-align: left;
+    background-color: var(--White);
+    border-radius: 4px;    
+    border: 1px solid var(--Sapphire-Blue);
+    color: var(--Sapphire-Blue);
+    cursor: pointer;
+}
+
+.ProgramSlider_instructor { 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    width: 45%;
+    padding: 0px 124px;
+    /* position: relative;
+    overflow: hidden;     */
+} 
+
+.ProgramSlider_imgOfInstructor{
+    position: absolute;
+    bottom: 0%;
+    z-index:45;
+}
+.ProgramSlider_background{  
+    position: absolute;
+    clip-path: circle(50% at 50% 50%);
+    width: 421px;
+    height: 421px;
+    top:270px; 
+    z-index: 10; 
+ } 
+ .cologo_in_card{
+    border-radius: 50px;
+    position: absolute;
+    bottom: 64px;
+    right:40px;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    background-color: var(--White);
+    z-index:55;
+    border: 1px solid var(--Light-Gray); 
+   padding-right: 15px;
+ }
+ .cologo_in_card p{
+    font-family: var(--font-figtree);
+    font-size: var(--font-para);
+    font-weight: 500;
+    line-height: 20px;
+    text-align: left;
+ }
+ .ProgramSlider_card {
+    position: absolute;
+    top: 150px;
+    left: 70px;
+    width: 200px;
+    height: fit-content;
+    background-color:var(--White); 
+    border: 1px solid var(--Light-Gray); 
+    border-radius: 10px; 
+    box-shadow: 0 0 0px var(--Shadow-Black); 
+    text-align: center;
+    z-index: 35; 
+    padding: 10px 0px;
+}
+.ProgramSlider_card h3{
+    font-family:var(--font-figtree);
+    font-size: var(--font-para);
+    font-weight: 600;
+    line-height: 32px;
+    text-align: left;
+    padding-bottom: 10px;
+    padding-left: 20px;
+
+}
+.ProgramSlider_card h5{
+    color:var(--Dim-Gray);
+    border-top: 2px solid var(--Light-Gray);
+    padding-top: 5px;
+    font-family:var(--font-figtree);
+    letter-spacing: 0.2px;
+    font-size: var( --small-font-size);
+    font-weight: 400;
+    line-height: 20px;
+    text-align: left;
+    padding-left: 20px;
+
+}
+.ProgramSliderCard_img{
+    width: 121px;
+    height: 97px;
+}
+.ProgramSlider_card p{
+    font-family: var(--font-figtree);
+    font-size: var(--small-font-size);
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+}
+
+.mentorImage {
+    /* width: 50%; */
+    /* margin-top: 72px; */
+    display: flex;
+    height: 579px;
+    height: 100%;
+  }
+
+@media (max-width:1260px) {
+    .ProgramSlider{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        cursor: pointer;
+        height: 148vh;
+        height: fit-content;
+    } 
+    .ProgramSlider_programbrief{
+        width: 100%;
+        padding: 0px 0px;
+        padding-left: 50px;
+        height: fit-content;
+    }
+    .BookSeatButton{
+        display: block;
+    }
+    .ProgramSlider_instructor { 
+        width: 100%;
+        padding: 0px 0px;
+        /* height: 77vh; */
+    }   
+}
+@media (max-width:671px) {
+    .ProgramSlider_programbrief{
+        padding-left: 25px;
+    }
+  }
+
+  @media (max-width:895px) {
+    .ProgramSlider{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        height: 148vh;
+        height: fit-content;
+    } 
+}
+
+@media (max-width:500px) {
+    .ProgramSlider h1{
+        width: 90%;
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 48px;
+        text-align: left;
+    }
+    .ProgramSlider p{
+        width: 90%;
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 22px;
+        text-align: left;
+    }
+    .ProgramSlider_programbrief{
+        padding-left: 25px;
+    }
+    .ProgramSlider_card {
+        position: absolute;
+        top: 30px;
+        left: 10px;
+        width: 200px;
+        height: fit-content;
+        background-color:var(--White); 
+        border: 1px solid var(--Light-Gray); 
+        border-radius: 10px; 
+        box-shadow: 0 0 0px var(--Shadow-Black); 
+        text-align: center;
+        z-index: 35; 
+        padding: 10px 0px;
+    }
+    .explorebutton,.BookSeatButton{
+        padding: 8px 24px !important;
+        font-size: 14px !important;
+        font-weight: 600 !important;
+        line-height: 32px !important;
+        text-align: left;
+        width: 162px;
+        height: 48px;
+    }
+        
+    .ProgramSlider_Button_container{
+            gap: 14px;
+    }
+    
+    .BookSeatButton{
+        margin-left: 0px;
+        padding-left: 29px !important;
+        padding-right: 0px !important;
+    }
+    .ProgramSlider_instructor{
+        /* margin-top: 31px; */
+    }
+    /* .ProgramSlider_imgOfInstructor{
+        position: absolute;
+        bottom: 0%;
+        z-index:45;
+        width: 100%;
+        right: 25px;
+        height: 100% !important;
+    } */
+    /* .ProgramSlider_background{  
+        position: absolute;
+        clip-path: circle(50% at 50% 50%);
+        width: 421px;
+        height: 421px;
+        top:239px; 
+        z-index: 10; 
+     }  */
+     .cologo_in_card{
+        right:0px;
+     }
+     .ProgramSlider_card {
+        top: 0px;
+        left: 25px !important;
+        display: flex;
+        z-index: 10px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+    }
+    .ProgramSlider_card p{
+      width: fit-content;
+
+    }
+    
+}
+
+@media(min-width: 1390px) {
+    .ProgramSlider_programbrief h1{
+        font-family:var(--font-urbanist);
+        font-size: var(--main-header);
+        font-weight: 700;
+        line-height: 60px;
+        text-align: left;
+        width:84%;
+    }
+}
+
+@media (max-width: 1180px) {
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 97%;
+    }
+  }
+
+  @media (max-width: 1180px) {
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 90%;
+    }
+  }
+
+  @media (min-width: 1320px) and (max-width: 1360px){
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 90%;
+    }
+  }
+
+  @media (min-width: 1260px) and (max-width: 1312px){
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 94%;
+    }
+  }
+
+  @media (min-width: 1020px) and (max-width: 1070px){
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 100%;
+    }
+  }
+
+  @media (min-width: 1071px) and (max-width: 1110px){
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 94%;
+    }
+  }
+
+  @media (min-width: 1230px) and (max-width: 1260px){
+    .ProgramSlider_programbrief h1{
+        /* padding-left: 25px; */
+        width: 84%;
+    }
+  }
+
+  @media(max-width: 640px) {
+    .BookSeatButton{
+        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 0px !important;
+    }
+  }
+
+  @media(min-width: 641px) {
+    .BookSeatButton{
+        /* display: none; */
+    }
+  }
+
+@media (max-width: 400px) {
+    .ProgramSlider h1 {
+        font-size: 27px;
+        line-height: 36px;
+    }
+    .explorebutton {
+        padding: 8px 11px !important;
+    }
+    /* .ProgramSlider_imgOfInstructor {
+        right: 0px;
+    } */
+    /* .ProgramSlider_background {
+        clip-path: circle(37% at 51% 52%);
+    } */
+    /* .cologo_in_card {
+        display: none;
+    } */
+}
+
+.BookSeatButton:hover{
+    /* display: none; */
+    cursor: pointer;
+
+}
+@media (max-width:714px) {
+    .ProgramSlider_imgOfInstructor{
+        /* background-color: aqua; */
+        position: auto !important;
+    }
+    .ProgramSlider_instructor{
+        /* height: 358px; */
+        /* background-color: beige; */
+        position: none;
+    }
+
+    .ProgramSlider_Button_container {
+        margin-top: 0px;
+    }
+
+    .mentorImage {
+        width: 90%;
+    }
+    .ProgramSlider_card{
+        /* background-color: brown; */
+        height: 200px;
+        width: 130px;
+        padding: 10px !important;
+        margin: 0px;
+        position: absolute;
+        top: 0%;
+    }
+    .ProgramSlider_card img{
+        width: 70px;
+        height:60px;  
+        margin-bottom: 5px;     
+    }
+    .ProgramSlider h5{
+        padding-left:0px;
+
+    }
+    .ProgramSlider h5,p{
+        font-size: 12px;
+    }
+    .ProgramSlider_card h3,h5,p{
+        align-self: flex-start;
+        padding-left: 0px;
+    }
+   .ProgramSlider_card p{
+    font-size: 14px;
+   }
+    .ProgramSlider_background{
+        position: sticky !important;
+        height:230px;
+        width: 90vw;
+        margin: 0px;
+        padding: 0px;
+        transform: rotate(180deg);
+    }
+    .ProgramSlider_background img{
+        height: fit-content;
+        width: fit-content;
+    }
+   
+    .cologo_in_card p{
+        align-self: center;
+    }
+}
+@media (max-width:550px) {
+    .cologo_in_card{
+        /* background-color: blue; */
+        position: none;
+        position: auto !important;
+        /* width:100px; */
+        right:0px;
+        /* display: none; */
+        padding:0px;
+        display: flex;
+        margin: 0px;
+    }
+    .cologo_in_card img{
+        width: 30px;
+        height:30px;
+    }
+    .cologo_in_card p{
+        font-size: 12px;
+        align-self: center;
+    }
+}
+@media (max-width:609px) {
+
+    .ProgramSlider_programbrief h1{
+        width: 375px;    
+    }
+    
+}
+@media (max-width:419px) {
+
+    .ProgramSlider_programbrief h1{
+        width: 99%;
+        max-width: 470px;
+    } 
+}
+ @media (max-width:520px) {
+ 
+    .ProgramSlider_background{
+        position: none!important;
+        height:150px;
+        width: 100vw;
+        transform: rotate(180deg);
+    }
+    .ProgramSlider_background img{
+        height: fit-content;
+    }
+ }
+ @media (max-width:400px) {
+ 
+    .ProgramSlider_background{
+        position: none!important;
+        height:200px;
+        width: 95vw;
+        transform: rotate(180deg);
+    }
+    .ProgramSlider_background img{
+        height: fit-content;
+        width: fit-content;
+    }
+ }
+ @media (max-width:375px) {
+  .ProgramSlider_Button_container{
+    display: flex;
+  }
+
+  .BookSeatButton,.explorebutton{
+    padding: 10px 0px !important;
+  }
+  .explorebutton,.BookSeatButton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height:0px;
+  }
+ }
+
+ @media (max-width:770px) {
+    .ProgramSlider_programbrief{
+      /* background-color: red; */
+      margin-right: 25px;
+    }
+    .cologo_in_card p{
+        padding-right: 15px;
+    }
+    .cologo_in_card{
+        bottom: 49px !important;
+    }
+  }
+  @media (max-width:468px) {
+    .ProgramSlider_Button_container{
+        margin-right:6px;
+    }
+  }

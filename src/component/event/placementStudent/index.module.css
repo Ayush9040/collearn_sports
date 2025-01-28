@@ -1,0 +1,27 @@
+.placed-students {
+          width: 1440px;
+          height: 778px;
+          background-color: #fff;
+          padding: 20px;
+          margin-top: 90px; /* Top position adjustment */
+      }
+      .container {
+          max-width: 1200px;
+          text-align: center;
+      }
+      .student-card {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin-top: 20px;
+      }
+      .student-card img {
+          width: 100px;
+          height: 100px;
+          border-radius: 50%;
+      }
+      .student-card p {
+          margin-top: 10px;
+          font-size: 16px;
+      }
+      

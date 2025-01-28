@@ -1,0 +1,242 @@
+/* .Partners{
+  width: 100%;
+  height: 132px;
+  background-color: var(--White-Smoke);
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  margin: 0px;
+  gap: 90px;
+  overflow: scroll;
+}
+.Partners::-webkit-scrollbar{
+  display: none;
+}
+
+.Partners h5{
+  width: fit-content;
+  white-space: nowrap;
+  padding-left: 20px;
+  padding-right:28px;
+  font-family:var(--font-figtree);
+  font-size: var(--font-para);
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: var(--Charcoal-Gray);
+  margin-left: 104px;
+  margin-right:30px;
+}
+
+.PartnersLogo{
+    display: flex;
+    gap:60px;
+    align-items: center;
+}
+.PartnersLogo img{
+    width: 141.5px;
+    height: 52.98px;
+}
+
+@media (max-width:600px) {
+  .Partners{
+      height: 97px;
+  }
+  .Partners h5{
+      margin-left: 25px;
+      margin-right: -23px;
+      padding:0px;
+      margin-right:0px;
+  }
+  .PartnersLogo{
+      gap: 64.76px;
+  }
+  .PartnersLogo img{
+      height: 40.93px;
+      height: fit-content;
+  }
+} */
+
+.Partners {
+  width: 100%;
+  height: 132px;
+  background-color: var(--White-Smoke);
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  margin: 0px;
+  gap: 90px;
+  /* overflow: scroll; */
+}
+.Partners::-webkit-scrollbar {
+  display: none;
+}
+
+.Partners h5 {
+  width: fit-content;
+  white-space: nowrap;
+  padding-left: 20px;
+  padding-right: 28px;
+  font-family: var(--font-figtree);
+  font-size: var(--font-para);
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: var(--Charcoal-Gray);
+  margin-left: 104px;
+  margin-right: 30px;
+}
+
+.PartnersLogo {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  overflow: scroll;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+.PartnersLogo img {
+  width: 141.5px;
+  height: 52.98px;
+}
+
+@media (max-width: 600px) {
+  .Partners,
+  .Partners h5,
+  .PartnersLogo,
+  .PartnersLogo img {
+    display: none;
+  }
+}
+
+.AlumniWorkAreas {
+  width: 100%;
+  height: 132px;
+  background-color: var(--White-Smoke);
+  display: flex;
+  align-items: center;
+  padding: 0px;
+  gap: 0px;
+  overflow: scroll;
+}
+.AlumniWorkAreas::-webkit-scrollbar {
+  display: none;
+}
+
+.AlumniWorkAreas h5 {
+  white-space: nowrap;
+  padding: 42px 60px 41px 20px;
+  margin-left: 104px;
+  margin-right: 90px;
+  font-family: var(--font-figtree);
+  font-size: var(--font-para);
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: var(--Charcoal-Gray);
+}
+.AlumniWorkAreas_logos {
+  display: flex;
+  gap: 90px;
+}
+.AlumniWorkAreas_logos img {
+  width: 62.56px;
+  height: 68px;
+}
+
+@media (min-width: 601px)  {
+  .AlumniWorkAreas,
+  .AlumniWorkAreas::-webkit-scrollbar,
+  .AlumniWorkAreas h5,
+  .AlumniWorkAreas_logos,
+  .AlumniWorkAreas_logos img {
+    display: none;
+  }
+}
+
+
+
+@media (max-width: 600px) {
+  .AlumniWorkAreas {
+    height: 97px;
+  }
+  .AlumniWorkAreas h5 {
+    display: none;
+    margin-left: 25px;
+    margin-right: -23px;
+    padding: 0px;
+  }
+  .AlumniWorkAreas_logos {
+    gap: 64.76px;
+    margin-left: 10px;
+  }
+  .AlumniWorkAreas_logos img {
+    width: 35.35px;
+    height: 48.93px;
+  }
+}
+
+.scrollWrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.scrollingContent {
+  display: flex;
+  gap: 50px;
+  white-space: nowrap;
+  animation: scroll 5s linear infinite; 
+}
+
+.scrollingContent img {
+  width: 88px; /* Adjust the size of the logos */
+  height: 58px;
+  height: auto;
+  margin: 0 10px;
+  padding: 5px;
+}
+
+/* Keyframes for the scrolling animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-30% / 2)); /* Move by half the content width */
+  }
+}
+
+
+@media (max-width: 600px) {
+  .scrollWrapper {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+  }
+  
+  .scrollingContent {
+    display: flex;
+    gap: 2px;
+    white-space: nowrap;
+    animation: scroll 9s linear infinite; /* Adjust duration for speed */
+  }
+  
+  .scrollingContent img {
+    width: 70px; /* Adjust the size of the logos */
+    height: 68px;
+    height: auto;
+    margin: 0 10px;
+    padding: 5px;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(-85% / 2)); /* Move by half the content width */
+    }
+  }
+}
+

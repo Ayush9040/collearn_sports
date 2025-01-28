@@ -1,0 +1,274 @@
+.ExpertsInAction{
+    width: 100%;
+    padding: 80px 125px;
+    padding-right: 0%;
+}
+.ExpertsInAction h6{
+    font-family:var(--font-urbanist);
+    font-size: var(--font-subheader);
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    width: fit-content;
+}
+.ExpertsInAction h3{
+    font-family:var(--font-urbanist);
+    font-size: var(--section-title);
+    font-weight: 700;
+    line-height: 50px;
+    text-align: left;
+    width: fit-content;
+}
+.ExpertsInAction_Card_Container{
+    height: max-content;
+    display: flex;
+    gap: 34px;
+    overflow: scroll;
+}
+.divStyle {
+    border: 1px solid var(--Amber);
+    width: 149px;
+    margin-top: 12px;
+    margin-bottom: 32px;
+  }
+.ExpertsInAction_Card_Container::-webkit-scrollbar{
+    display: none;
+}
+.ExpertsInAction_Cards{
+    width: 272px;
+    min-width: 168px;
+    height: 465px;
+    margin-top: 44px;
+    border: 2px solid var(--Light-Gray); 
+    position: relative;
+    /* overflow: hidden; */
+    border-radius: 8px;
+}
+
+.Experts_Pic{
+    position: relative;
+    bottom:0px ;
+    height:61%;
+}
+
+.Experts_Pic img{
+    position: absolute;
+    width: 100%;
+    height: calc(100% + 50px);
+    bottom: 0%;
+}
+.ExpertsInAction_Cards:nth-child(1) .Experts_Pic img { 
+    width: fit-content !important;
+    margin: 0px 34px;
+ } 
+.ExpertsInAction_Cards:nth-child(2) .Experts_Pic img 
+{ width: 86% !important;
+  margin: 0px 20px; 
+}
+.ExpertsInAction_Cards:nth-child(4) .Experts_Pic img 
+{ width: fit-content !important;
+  margin-left:17px; 
+  margin-right: 12px;
+}
+
+.ExpertsInAction_Info{
+    width: 100%;
+    height:39%;
+    padding: 27px 24px;
+}
+
+  
+.ExpertsInAction_Info h5{
+    font-family:var(--font-urbanist);
+    font-size: var(--font-subheader);
+    font-weight: 700;
+    line-height: 26px;
+    text-align: left;
+    color: var(--White);
+}
+.ExpertsInAction_Info p{
+    font-family:var(--font-figtree);
+    font-size:var(--font-subpara);
+    font-weight: 400;
+    line-height: 20px;
+    text-align: left;
+    color: var(--White);
+}
+
+/* .ExpertsInAction_Info {
+    gap: 24px;
+} */
+.ExpertsInAction_logos{
+    background-color: var(--White);
+    width: 100%;
+    height: 50px;
+    padding:10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    width: 82%;
+    border-radius:8px;
+    bottom: 15px;
+    left:24px;
+}
+
+.ExpertsInAction_logos img {
+    /* height: 35px;
+    width: 35px; */
+}
+@media (max-width:1266px) {
+   .ExpertsInAction{
+    padding-left: 25px;
+   } 
+   .ExpertsInAction{
+    width: 100%;
+    padding: 80px 25px;
+    padding-right: 0%;
+    
+}
+.ExpertsInAction_Cards{
+    min-width:168px;
+    height: 500px !important;
+
+}
+}
+@media (max-width:1115px) {
+    .ExpertsInAction_Card_Container{
+        gap: 10px;
+
+    }
+    .ExpertsInAction_Cards{
+        height: 500px;
+    }
+    .ExpertsInAction_logos{
+        padding:0%;
+        margin: 0%;
+         position: absolute;
+         width: 82%;
+         border-radius: 3px;
+    bottom: 9px;
+    left:15px;
+    height: 37px;
+    }
+    
+}
+@media (max-width:1071px) {
+   .ExpertsInAction_Info{
+    display: flex;
+    flex-direction: column;
+    gap:4px;
+   }
+   .ExpertsInAction_Info h5{
+      line-height: 18px;
+   }
+   .ExpertsInAction_Info p{
+    line-height: 14px;
+   }
+    
+} 
+@media (min-width:771px) and (max-width:1224px) {
+    .ExpertsInAction_body{
+        width: 100vw;
+        overflow:scroll;
+    }
+    .ExpertsInAction_body::-webkit-scrollbar{
+        display: none;
+    }
+    .ExpertsInAction_Card_Container{
+        overflow: scroll;
+        margin-right: 0px;
+        width: 1224px;
+    }
+   
+}
+@media (max-width:771px) {
+    .ExpertsInAction h6{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 40px;
+        text-align: left;         
+    }
+    .ExpertsInAction h3{
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 42px;
+        text-align: left;        
+    }
+    .divStyle {
+        border: 1px solid var(--Amber);
+        width: 149px;
+        margin-top: 19px;
+        margin-bottom: 16px;
+      }
+    .ExpertsInAction{
+        width: 100%;
+        padding: 80px 25px;
+        padding-right: 0%;
+        
+    }
+    .ExpertsInAction_Cards{
+        width: 168px;
+        height: 275px !important;
+
+    }
+    .ExpertsInAction_Info{
+        padding: 7px 15px;
+        margin: 0;
+    }
+    .ExpertsInAction_Info p{
+        font-size: 8px;
+        font-weight: 400;
+        line-height: 12px;
+        text-align: left;
+    }
+    .ExpertsInAction_Info h5{
+        line-height: 16px;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 18px;
+        text-align: left;    
+    }
+    .ExpertsInAction_Card_Container{
+        gap: 16px;
+    } 
+ 
+    .ExpertsInAction_logos img{
+        width: 35px;
+        height: 35px;
+    } 
+    .ExpertsInAction_Cards:nth-child(1) .Experts_Pic img { 
+        width: 80% !important;
+        margin: 0px 24px;
+     } 
+     .ExpertsInAction_Cards:nth-child(2) .Experts_Pic img 
+{ width: 86% !important;
+  margin: 0px 12px; 
+}
+
+.ExpertsInAction_Cards:nth-child(4) .Experts_Pic img 
+{ width: 100% !important;
+  margin-left:0px; 
+  margin-right:0px;
+}
+}
+
+.Nav_style {
+    text-decoration: none;
+}
+
+@media(max-width: 720px) {
+    .ExpertsInAction {
+        width: 100%;
+        padding: 56px 25px 32px 25px;
+        padding-right: 0%;
+    }
+
+    .ExpertsInAction h6 {
+        margin-bottom: 8px;
+    }
+
+    .ExpertsInAction_body {
+        margin-top: 16px;
+    }
+}

@@ -1,0 +1,271 @@
+.Drive_wrapper_title_short {
+    font-family: var(--font-urbanist);
+   font-size: 20px;
+   font-weight: 400;
+   /* margin-bottom: 24px; */
+   line-height: 28px;
+   margin-bottom: 8px;
+}
+
+.Drive_wrapper_title_main {
+    color: rgba(0, 0, 0, 1);
+    font-family: var(--font-urbanist);
+   font-size: 40px;
+   font-weight: 700;
+   /* margin-bottom: 24px; */
+   line-height: 50px;
+   margin-bottom: 40px;
+}
+
+.Drive_wrapper {
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+    padding: 80px 0px;
+    background-image: linear-gradient(rgba(255, 255, 255, 1), rgba(240, 242, 244, 1));
+}
+
+.mission_head {
+    font-family: var(--font-figtree);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.vision_head {
+    font-family: var(--font-figtree);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.core_vision_head {
+    font-family: var(--font-figtree);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.mission_desc {
+    font-family: var(--font-figtree);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.vision_desc {
+    font-family: var(--font-figtree);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.core_vision_desc {
+    font-family: var(--font-figtree);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.Drive_wrapper_Top {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 15px;
+}
+
+.mission {
+    width: 362px;
+}
+
+
+.vision {
+    width: 362px;
+}
+
+
+.core_vision {
+    width: 362px;
+}
+
+.Drive_wrapper_title {
+    padding-left: 100px;
+}
+
+@media(max-width: 1380px) {
+    .Drive_wrapper_title {
+        padding-left: 70px;
+    }
+}
+
+@media(max-width: 840px) {
+    .Drive_wrapper_title {
+        padding-left: 24px;
+    }
+
+    .Drive_wrapper_title_short {
+        font-family: var(--font-urbanist);
+       font-size: 16px;
+       font-weight: 400;
+       /* margin-bottom: 24px; */
+       line-height: 28px;
+       margin-bottom: 8px;
+    }
+
+    .Drive_wrapper_title_main {
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-urbanist);
+       font-size: 30px;
+       font-weight: 700;
+       /* margin-bottom: 24px; */
+       line-height: 50px;
+       margin-bottom: 40px;
+    }
+
+    .Drive_wrapper_Top {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: column;
+        padding-left: 0px;
+        gap: 24px;
+    }
+
+    .mission_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+
+    .mission_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .vision_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .vision_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+    
+    .core_vision_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+
+    .core_vision_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+}
+
+@media(max-width: 420px) {
+    .Drive_wrapper_title {
+        padding-left: 24px;
+    }
+
+    .Drive_wrapper_title_short {
+        font-family: var(--font-urbanist);
+       font-size: 16px;
+       font-weight: 400;
+       /* margin-bottom: 24px; */
+       line-height: 28px;
+       margin-bottom: 8px;
+    }
+
+    .Drive_wrapper_title_main {
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-urbanist);
+       font-size: 30px;
+       font-weight: 700;
+       /* margin-bottom: 24px; */
+       line-height: 50px;
+       margin-bottom: 40px;
+    }
+
+    .Drive_wrapper_Top {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: column;
+        padding-left: 0px;
+        gap: 24px;
+    }
+
+    .mission_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+
+    .mission_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .vision_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .vision_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+    
+    .core_vision_head {
+        font-family: var(--font-figtree);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 8px;
+    }
+
+    .core_vision_desc {
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .mission {
+        width: 90%;
+    }
+
+    .vision {
+        width: 90%;
+    }
+    
+    
+    .core_vision {
+        width: 90%;
+    }
+}

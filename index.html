@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CoLLearn</title>
+    <style>
+      .npfWidgetButton {
+        padding-left: 11px !important;
+        position: fixed !important;
+        right: -50px !important;
+        transform: rotate(270deg) !important;
+        top: 50% !important;
+        background-color: #17a43b !important;
+        z-index: 999999;
+        border-radius: 5px;
+        border-bottom-right-radius: 0;
+        border-bottom-left-radius: 0;
+        font-size: 18px;
+        color: #fff;
+        line-height: 1.33;
+        padding: 8px 18px;
+        font-weight: bold;
+        cursor: pointer;
+        font-family:var(--font-figtree);
+        border: 0;
+      }
+
+      .npfWidget-fa8d07853144ca84bf26c589c41b9a9f.npfWidgetButton {
+        right: -52px !important;
+        background-color: #038137 !important;
+      }
+
+      div#popup-fa8d07853144ca84bf26c589c41b9a9f {
+        z-index: 99999;
+      }
+
+      @media (max-width: 768px) {
+        .npfWidget-fa8d07853144ca84bf26c589c41b9a9f.npfWidgetButton {
+          right: -52px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- React mount point -->
+    <div id="root"></div>
+
+    <!-- <div id="npf_wgts" class="npf_wgts" data-height="460px" data-w="fa8d07853144ca84bf26c589c41b9a9f"></div> -->
+
+    <!-- Enquiry Button -->
+    <!-- <button type="button" class="npfWidgetButton npfWidget-fa8d07853144ca84bf26c589c41b9a9f">
+        Enquire Now!
+    </button> -->
+
+    <button
+  type="button"
+  class="npfWidgetButton npfWidget-fa8d07853144ca84bf26c589c41b9a9f"
+>
+  Enquire Now!
+</button>
+
+<!-- No Paper Form -->
+<div id="npf_wgts" class="npf_wgts" style="display: none;" data-height="460px" data-w="fa8d07853144ca84bf26c589c41b9a9f"></div>
+
+    <!-- Include NPF Widget Script -->
+    <script src="https://in8cdn.npfs.co/js/widget/npfwpopup.js"></script>
+    <script>
+        // Initialize the Widget
+        let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
+            widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
+            baseurl: "widgets.in6.nopaperforms.com", // Ensure this matches the correct server
+            formTitle: "Enquiry Form", // Title of the form
+            titleColor: "#17a43b", // Title color
+            backgroundColor: "#ddd", // Background color
+            iframeHeight: "461px", // IFrame height
+            buttonbgColor: "#4c79dc", // Button background color
+            buttonTextColor: "#FFF", // Button text color
+            //referrer: "http://localhost:8000" // Update to match your domain or localhost URL
+        });
+    </script>
+
+<script type="text/javascript">
+ var s=document.createElement("script"); 
+ s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
+ document.body.appendChild(s); 
+</script>
+
+<script type="text/javascript">
+  // Function to add a class to a button on click
+  window.addClassToButton = function (buttonId, className) {
+    const button = document.getElementById(buttonId);
+
+    if (button) {
+      button.classList.add(className); // Add the specified class
+      console.log(`Class "${className}" added to button with ID "${buttonId}"`);
+    } else {
+      console.error(`Button with ID "${buttonId}" not found.`);
+    }
+  };
+</script>
+
+
+<!-- <script type="text/javascript">
+  function toggleForm() {
+    // Reference to the form
+    const form = document.getElementById("npf_wgts");
+    console.log("Toggle form0");
+    
+
+    // If the form is hidden, load the script and show the form
+    if (form.style.display === "none" || form.style.display === "") {
+      console.log("Toggle form1");
+      // Check if the script is already loaded to avoid duplicates
+      if (!document.getElementById("npfWidgetScript")) {
+        console.log("Toggle form2");
+        const s = document.createElement("script");
+        s.id = "npfWidgetScript"; // Add an ID to ensure it’s not loaded multiple times
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
+        document.body.appendChild(s);
+      }
+      form.style.display = "block"; // Show the form
+    } else {
+      console.log("Toggle form4");
+      // Hide the form if it is already visible
+      form.style.display = "none";
+    }
+  }
+</script> -->
+
+    <!-- Tracking Script -->
+    <script>
+      const npf_d = "https://thecollearn.in6.nopaperforms.com";
+      const npf_c = "6297";
+      const npf_m = "1";
+      const s = document.createElement("script");
+      s.type = "text/javascript";
+      s.async = true;
+      s.src = "https://track.nopaperforms.com/js/track.js";
+      document.body.appendChild(s);
+    </script>
+
+    <!-- React Entry Point -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,328 @@
+.StoriesOfSuccess{
+    width: 100%;
+    padding: 40px 124px;
+    padding-bottom: 80px;
+    position: relative;
+    padding-top: 0px;
+    padding-bottom: 20px;
+}
+.StoriesOfSuccess h6{
+    font-family:var(--font-urbanist);
+    font-size:var(--font-subheader);
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+}
+.StoriesOfSuccess h4{
+    font-family: var(--font-urbanist);
+    font-size: var( --section-title);
+    font-weight: 700;
+    line-height: 50px;
+    text-align: left;
+}
+
+.divStyle {
+    border: 1px solid var(--Amber);
+    width: 210px;
+    margin-top: 10px;
+}
+.StoriesOfSuccess_Card{
+    height:fit-content;
+    border-radius: 12px;
+    background-color: var(--White-Smoke);
+    border: 1px solid var(--Platinum);
+    margin: 60px 0px;
+    margin-bottom:20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px;
+    margin-top: 0px;
+
+}
+.Alumni_profile_img{
+    display: flex;
+    gap: 24px;
+}
+.StoriesOfSuccess_Card img{
+    width: 276px;
+    height: 276px;
+    border-radius: 8px;
+}
+.Alumni_profile{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    height: 276px;
+    padding: 67px 0px;
+}
+.Alumni_profile h5{
+    font-family: var(--font-urbanist);
+    /* font-size:var(--font-largeheader); */
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 38px;
+    text-align: left;
+}
+.Alumni_profile h6{
+    font-family:var(--font-figtree);
+    font-size: var(--font-bodytext);
+    font-weight: 400;
+    line-height: 32px;
+    text-align: left;
+}
+.Alumni_storie img{
+  width: 24px;
+  height: 24px;
+}
+.Alumni_storie p{
+    width: 516px;
+    height: 160px;
+    font-family:var(--font-figtree);
+    font-size: var( --font-bodytext);
+    font-weight: 400;
+    line-height: 32px;
+    text-align: left;
+    overflow: hidden;
+    height: fit-content;
+    display: -webkit-box;
+    -webkit-line-clamp: 5; 
+    -webkit-box-orient: vertical;
+    line-clamp: 4;
+    /* Add this line even though it's not standard */
+    box-orient: vertical;
+    text-overflow: ellipsis;
+    margin-top: 13px;
+    margin-bottom: 37px;
+}
+.ShowFullStorie{
+    height:fit-content !important;
+    overflow:visible !important; 
+    display: block !important; 
+    text-overflow: initial !important;
+    display: -webkit-box;
+    -webkit-line-clamp: none !important;
+    line-clamp:none;
+    -webkit-box-orient: initial !important;
+    white-space: normal !important;
+}
+.Alumni_storie button{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: var(--Steel-Blue);
+    background-color: var(--White-Smoke);
+}
+.LinkedInIcon{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family:var(--font-urbanist);
+    font-size: var(--font-subheader);
+    font-weight: 600;
+    line-height: 28px;
+    text-align: left;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    color: var(--Steel-Blue);
+}
+.LinkedInIcon span{
+    border-radius: 4px;
+    height: 25px;
+    width: 25px;
+    color: var(--White);
+    background-color: var(--Steel-Blue);
+}
+.buttonSwiper {
+    position: absolute;
+    padding: 22px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: bisque; */
+    top: 65px;
+    right: 124px;
+  }
+  .swiperButtonNext,.swiperButtonPrev,.customPagination ,.swiper-pagination-bullet{
+       top: unset !important;
+       bottom: unset !important;
+       left: unset !important;
+       right: unset !important;
+       width: auto !important;
+       position:unset !important;
+       
+  }
+  .swiperButtonNext,.swiperButtonPrev{
+       border: 1px solid var(--Prussian-Blue);
+       padding: 18px;
+       border-radius:100%;
+  }
+
+ .swiperButtonNext::after,.swiperButtonPrev::after{
+    color: var(--Prussian-Blue);
+    font-size:20px;
+ }
+
+ .customPagination{
+    position: absolute;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+ }
+ .customPagination, .swiper-pagination-bullet
+   { 
+        color: var(--Light-Grey); 
+    }
+  .customPagination, .swiper-pagination-bullet-active {
+      color: var(--Prussian-Blue);
+}
+
+@media (max-width:1440px) {
+    .Alumni_profile{
+        /* background-color: rgb(0, 255, 76); */
+        height: 280px;
+        padding: 37px 0px;
+
+    }
+   .Alumni_storie{
+    width: 516px;
+   }
+    .Alumni_storie p{
+        width: fit-content;
+        height: 160px;
+    }
+    .Alumni_storie img{
+        width: 20px !important;
+        height: 20px !important;
+    }
+}
+
+
+@media (max-width:1392px) {
+    
+    .StoriesOfSuccess_Card{
+        /* flex-direction: column; */
+        gap: 25px;
+    }
+    .Alumni_storie{
+        /* width:65vw; */
+    }
+    .Alumni_storie{
+        position: relative;
+    }
+    .Alumni_storie button{
+        position: absolute;
+        display: flex;
+        right: 0%;
+        bottom: 4px;
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 26px;
+        text-align: left;
+
+    }
+}
+@media (max-width:1000px) {
+   
+    .StoriesOfSuccess_Card{
+        gap: 15px;
+    }
+    .StoriesOfSuccess_Card img{
+        width: 127px;
+        height: 127px;  
+    }
+    .Alumni_profile{
+        /* background-color: rgb(0, 255, 76); */
+        height: 127px;
+        padding: 37px 0px;
+
+    }
+    .Alumni_profile{
+        padding: 10px 0px !important;
+    }
+    .Alumni_profile h5{
+        line-height: 22px;
+    }
+    .Alumni_profile h4{
+        line-height: 20px;
+    }
+}
+@media (max-width:825px) {
+    .buttonSwiper{
+        display: none;
+    }
+    .customPagination{
+        gap: 4px;
+   } 
+   .StoriesOfSuccess{
+    width: 100%;
+    padding: 30px 25px;
+}
+.StoriesOfSuccess_Card{
+    margin-top: 40px;
+}
+}
+@media (max-width:653px) {
+    .Alumni_storie{
+        width:85vw;
+    }
+}
+@media (max-width:598px) {
+    .StoriesOfSuccess h6{
+        font-size: 16px;
+        font-weight: 400;
+        text-align: left;
+    }
+    .StoriesOfSuccess h4{
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 42px;
+        text-align: left;
+    }
+    .divStyle{
+        margin-left: 2px;
+        width: 164px;
+        margin-top: 19px;
+    }
+    .Alumni_storie{
+        width:80vw;
+    }
+}
+
+@media(max-width: 800px) {
+    .StoriesOfSuccess_Card{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media(max-width: 400px) {
+    .StoriesOfSuccess_Card img {
+        width: 115px;
+        height: 115px;
+    }
+    .Alumni_profile h5 {
+        font-size: 18px;
+    }
+
+    .Alumni_profile h6 {
+        font-size: 12px;
+    }
+
+    .Alumni_storie p {
+        font-size: 15px;
+        padding-right: 32px;
+    }
+
+    .Alumni_storie button {
+        
+        padding-right: 24px;
+    }
+}

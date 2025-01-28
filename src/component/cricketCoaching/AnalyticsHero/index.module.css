@@ -1,0 +1,766 @@
+.container {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.boxContent {
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+  width: 100%;
+  height: 48px;
+  background-color: rgba(2, 52, 125, 1) !important;
+}
+
+.container_analytics {
+  width: 100%;
+  display: flex;
+}
+.analytics_left_side {
+  width: fit-content;
+}
+.mentorImage {
+  width: 50%;
+  margin-top: 72px;
+  display: flex;
+  height: 579px;
+  height: fit-content;
+}
+.registerline {
+  font-family: var(--font-figtree);
+  font-size: var(--font-bodytext);
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  height: 32px;
+
+  color: #ffffff;
+}
+.title {
+  font-family: var(--font-urbanist);
+  font-size: var(--section-title);
+  font-weight: 700;
+  line-height: 50px;
+  color: #000000;
+  width: 548px;
+  height: 100px;
+  margin-left: 124px;
+  margin-top: 116px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  width: 463px;
+  margin-left: 124px;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  color: #000000;
+  font-family: var(--font-figtree) !important;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 15px;
+}
+
+.certificate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 379px;
+  height: 88px;
+  margin-left: 124px;
+  padding: 8px 12px 8px 12px;
+  border-radius: 8px;
+  border: 1px;
+  border: 1px solid rgba(228, 228, 228, 1);
+  margin-top: 32px;
+}
+
+.certificate img {
+  width: 80px;
+  height: 60px;
+}
+
+.certificate p {
+  width: 267px;
+  height: 72px;
+  color: rgba(0, 0, 0, 1);
+  font-family: var(--font-figtree);
+  font-size: var(--small-font-size);
+  font-weight: 400;
+  line-height: 18px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.actions {
+  display: flex;
+  width: 379px;
+  height: 48px;
+  gap: 14px;
+  margin-top: 32px;
+  margin-left: 124px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.joinButton {
+  width: fit-content;
+  height: 48px;
+  border: 1px solid #1266ab;
+  padding: 8px 24px 8px 24px;
+  gap: 10px;
+  border-radius: 4px;
+  background-color: #1266ab;
+  color: rgba(255, 255, 255, 1);
+  font-family: var(--font-figtree);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  cursor: pointer;
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+
+.downloadButton {
+  width: 194px;
+  /* width: fit-content; */
+  height: 48px;
+  padding: 8px 24px 8px 24px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  border: 1px solid rgba(18, 102, 171, 1);
+  font-family: var(--font-figtree);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  cursor: pointer;
+  color: #1266ab;
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+
+@media (min-width: 1300px) and (max-width: 1420px) {
+  /* .title{
+    font-size: 30px;
+    margin-top:40px;
+  } */
+  .mentorImage {
+    width: 46%;
+    margin-top: 77px;
+    display: flex;
+    height: 579px;
+    height: fit-content;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1300px) {
+  .title {
+    font-size: 30px;
+    margin-top: 40px;
+  }
+  .mentorImage {
+    width: 41%;
+    margin-top: 70px;
+    display: flex;
+    height: 579px;
+    height: fit-content;
+  }
+}
+
+@media (min-width: 1080px) and (max-width: 1279px) {
+  .title {
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 80px;
+  }
+  .mentorImage {
+    width: 38%;
+    margin-top: 150px;
+    display: flex;
+    /* height: 579px;  */
+    height: fit-content;
+  }
+
+  .container_analytics {
+    flex-direction: row;
+  }
+  /* .title{
+    font-size: 30px;
+    margin-top: 60px;
+    margin-left: 80px;
+    
+   } */
+  .features {
+    margin-left: 80px;
+  }
+  .actions {
+    margin-left: 80px;
+  }
+  .certificate {
+    margin-left: 80px;
+  }
+}
+
+@media (max-width: 1079px) {
+  .container_analytics {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .analytics_left_side {
+    width: 100%;
+  }
+  .mentorImage {
+    width: 100%;
+    display: flex;
+    height: 579px;
+    height: fit-content;
+  }
+}
+
+/* 
+@media (max-width: 650px) {
+  .container {
+    overflow: hidden;
+    height: fit-content;
+    padding-top: 0px;
+  }
+ 
+  .container_analytics {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .analytics_left_side {
+    width: 100%;
+  }
+  .analytics_left_side h2 {
+    width: 90%;
+  }
+  .mentorImage {
+    width: 98%;
+    display: flex;
+    height: 579px;
+    margin-top: 0px;
+    padding: 0px 25px;
+    padding-top: 25px;
+  }
+  .boxContent {
+    width: 100vw;
+    padding: 8px 92px;
+  }
+  .registerline {
+    width: 330px;
+  }
+  .registerline_smalldevice {
+    display: none;
+  }
+}
+ */
+
+ @media (max-width: 780px) {
+
+  .title {
+    width: 490px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 40px;
+    font-size: 38px;
+  }
+
+  .features {
+    margin-left: 80px;
+    width: 90%;
+  }
+  .features li {
+    font-size: 18px;
+    align-items: flex-start;
+  }
+  .actions {
+    margin-left: 80px;
+  }
+  .certificate{
+    margin-left: 80px;
+    width: 400px;
+    height:100px;
+  }
+  
+.certificate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 400px;
+  height: 100px;
+  margin-left: 80px;
+  padding: 8px 12px 8px 12px;
+  border-radius: 8px;
+  border: 1px;
+  border: 1px solid rgba(228, 228, 228, 1);
+  margin-top: 32px;
+}
+
+.certificate img {
+  width: 80px;
+  height: 60px;
+}
+
+.certificate p {
+  width: 267px;
+  height: 72px;
+  color: rgba(0, 0, 0, 1);
+  font-family: var(--font-figtree);
+  font-size: var(--small-font-size);
+  font-weight: 400;
+  line-height: 18px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+.mentorImage {
+  width: 90%;
+  display: flex;
+  height: 579px;
+  margin-top: 0px;
+  padding: 0px 25px;
+  padding-top: 20px;
+  margin-left: 20px;
+}
+
+ }
+
+
+
+
+ @media (max-width: 750px) {
+  .container {
+    overflow: hidden;
+    height: fit-content;
+    padding-top: 0px;
+  }
+  .container_analytics {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .title {
+    width: 340px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 40px;
+    font-size: 38px;
+  }
+
+  .features {
+    margin-left: 80px;
+  }
+  .features li {
+    font-size: 18px;
+  }
+  .actions {
+    margin-left: 80px;
+  }
+  .certificate{
+    margin-left: 80px;
+    width: 400px;
+    height:100px;
+  }
+  .certificate img {
+    width: 80px;
+    height: 60px;
+  }
+  
+  .certificate p {
+    width: 295px;
+    height: 72px;
+    font-size: 14px;
+  }  
+  .analytics_left_side {
+    width: 100%;
+  }
+  .analytics_left_side h2 {
+    width: 90%;
+  }
+  .mentorImage {
+    width: 94%;
+    display: flex;
+    height: 579px;
+    margin-top: 0px;
+    padding: 0px 25px;
+    padding-top: 20px;
+  }
+  .boxContent {
+    width: 100vw;
+    padding: 8px 92px;
+  }
+  .registerline {
+    width: 330px;
+  }
+  .registerline_smalldevice {
+    display: none;
+  }
+}
+
+
+
+
+
+
+@media (max-width: 600px) {
+  .container {
+    overflow: hidden;
+    height: fit-content;
+    padding-top: 0px;
+  }
+  .container_analytics {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .title {
+    width: 340px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 40px;
+    font-size: 33px;
+  }
+
+  .features {
+    margin-left: 80px;
+  }
+  .actions {
+    margin-left: 80px;
+  }
+  .certificate{
+    margin-left: 80px;
+  }
+
+  .analytics_left_side {
+    width: 100%;
+  }
+  .analytics_left_side h2 {
+    width: 90%;
+  }
+  .mentorImage {
+    width: 98%;
+    display: flex;
+    height: 579px;
+    margin-top: 0px;
+    padding: 0px 25px;
+    padding-top: 25px;
+  }
+  .boxContent {
+    width: 100vw;
+    padding: 8px 92px;
+  }
+  .registerline {
+    width: 330px;
+  }
+  .registerline_smalldevice {
+    display: none;
+  }
+}
+
+@media (max-width: 550px) {
+  .container {
+    width: 100vw;
+    height: fit-content;
+  }
+  .analytics_left_side {
+    padding-top: 24px;
+  }
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 4px;
+    margin-top: 4px;
+  }
+
+  .boxContent {
+    width: 100vw;
+  }
+  .boxContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    padding: 0px;
+    width: 100%;
+    background-color: #02347d !important;
+  }
+  .boxContent p {
+    white-space: nowrap;
+  }
+
+  .registerline {
+    width: 247px;
+    line-height: 32px;
+    margin-left: 0px;
+    margin: 0;
+    text-align: center;
+  }
+
+  .title {
+    width: 380px;
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 30px;
+    line-height: 44px;
+  }
+  .features {
+    list-style: none;
+    padding: 0;
+    margin-left: 25px;
+    margin-bottom: 10px;
+  }
+  .features li {
+    font-size: 16px;
+  }
+  .certificate {
+    margin-top: 10px;
+    margin-left: 25px;
+    margin-bottom: 20px;
+  }
+  .actions {
+    margin-left: 25px;
+    margin-top: 20px;
+  }
+
+  .certificate {
+    margin-left: 25px;
+    margin-top: 24px;
+  }
+
+  .mentorImage {
+    width: 380px;
+    height: 304px;
+    top: 0px;
+    position: relative;
+    left: 25px;
+  }
+}
+
+@media (min-width: 400px) and (max-width: 433px) {
+  .title {
+    width: 380px;
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 29px;
+    line-height: 44px;
+  }
+  .features {
+    list-style: none;
+    padding: 0;
+    margin-left: 25px;
+    margin-bottom: 10px;
+  }
+  .features li {
+    font-size: 14px;
+  }
+}
+
+@media (max-width:1060px) {
+  .title{
+    width: 95vw;
+    margin-left: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .boxContent {
+    width: 100vw;
+  }
+
+  .title {
+    width: 380px;
+
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 28px;
+    line-height: 44px;
+  }
+  .features {
+    font-size: 14px;
+  }
+
+  .actions {
+    width: fit-content;
+    margin-left: 25px;
+    margin-top: 20px;
+  }
+
+  .certificate {
+    width: 365px;
+  }
+
+  .certificate img {
+    width: 80px;
+    height: 60px;
+  }
+
+  .certificate p {
+    width: 267px;
+    height: 72px;
+  }
+}
+
+@media (min-width: 370px) and (max-width: 390px) {
+  .title {
+    width: 380px;
+    height: 80px;
+    margin-left: 25px;
+    margin-top: 0px;
+    font-size: 23px;
+    line-height: 38px;
+  }
+  .features li {
+    font-size: 12px;
+    margin-top: 0px;
+  }
+
+  .certificate {
+    width: 330px;
+  }
+
+  .certificate img {
+    width: 70px;
+    height: 50px;
+  }
+
+  .certificate p {
+    width: 267px;
+    height: 72px;
+    font-size: 12px;
+  }
+
+  .actions {
+    display: flex;
+    width: 330px;
+    height: 48px;
+    gap: 14px;
+    margin-top: 32px;
+    margin-left: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .joinButton {
+    width: 171px;
+    height: 48px;
+    border: 1px solid #1266ab;
+    padding: 12px 10px 11px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .downloadButton {
+    width: 194px;
+    height: 48px;
+    padding: 12px 10px 11px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+  .mentorImage {
+    width: 331px;
+    height: 278px;
+    top: 0px;
+    position: relative;
+    left: 20px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 370px) {
+  .boxContent {
+    width: 100vw;
+  }
+
+  .title {
+    width: 380px;
+    height: 80px;
+    margin-left: 25px;
+    margin-top: 0px;
+    font-size: 23px;
+    line-height: 38px;
+  }
+  .features {
+    font-size: 11px;
+    margin-top: 0px;
+  }
+
+  .certificate {
+    width: 294px;
+  }
+
+  .certificate img {
+    width: 70px;
+    height: 50px;
+  }
+
+  .certificate p {
+    width: 267px;
+    height: 72px;
+    font-size: 9px;
+  }
+  .actions {
+    display: flex;
+    width: 294px;
+    height: 48px;
+    gap: 14px;
+    margin-top: 32px;
+    margin-left: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .joinButton {
+    width: 171px;
+    height: 48px;
+    border: 1px solid #1266ab;
+    padding: 12px 10px 11px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .downloadButton {
+    width: 194px;
+    height: 48px;
+    padding: 12px 10px 11px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+  .mentorImage {
+    width: 331px;
+    height: 278px;
+    top: 0px;
+    position: relative;
+    left: 0px;
+  }
+}

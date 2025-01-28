@@ -1,0 +1,87 @@
+import styles from "./index.module.css";
+import icons from "../../../icons/icons";
+import { useState } from "react";
+const Curriculum = () => {
+  const [showmore, setshowmore] = useState(false);
+  return (
+    <div className={styles.container1}>
+      <div className={styles.header_container}>
+        <div>
+          <h3 className={styles.subtitle}>Explore the Curriculum</h3>
+          <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
+        </div>
+        <div>
+          <button className={styles.downloadbutton}>Download Brouchure</button>
+        </div>
+      </div>
+      <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
+        <div className={styles.session1}>
+          <h3 className={styles.sessionTitle}>Session 1</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>Laws regarding: Bat and Ball</li>
+            <li className={styles.list}>Pitch and Stumps</li>
+            <li className={styles.list}>Maintenance of playing area</li>
+            {/* <li className={styles.list}>Data Visualization</li> */}
+          </ul>
+          <h3 className={styles.sessionTitle}>Session 2</h3>
+
+          <ul className={`${styles.lists} ${styles.colrepo}`}>
+            <li className={styles.list}>Extra deliveries: Wide-ball</li>
+          </ul>
+          <ul className={styles.lists}>
+            <li className={`${styles.list} ${styles.newcolrepo}`}>
+              Team Reports
+            </li>
+
+            <li className={styles.list}>
+            No-ball
+            </li>
+            <li className={styles.list}>Byes</li>
+            <li className={styles.list}>Leg Byes</li>
+          </ul>
+          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>
+            Appeals and Dismissals: Bowled
+            </li>
+            <li className={styles.list}>
+            Caught
+            </li>
+            <li className={styles.list}>
+            Hit Wicket
+            </li>
+            <li className={styles.list}>
+            Hit the ball twice
+            </li>
+          </ul>
+        </div>
+
+        <div className={styles.session4}>
+          {" "}
+          <h3 className={styles.sessionTitle}>Session 4</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>Appeals and Dismissals: LBW</li>
+            <li className={styles.list}>Run Out</li>
+          </ul>
+        </div>
+        {showmore ? (
+          <button
+            className={styles.readmore}
+            onClick={() => setshowmore(!showmore)}
+          >
+            Read Less <span>{icons.ArrowUpIcon}</span>
+          </button>
+        ) : (
+          <button
+            className={styles.readmore}
+            onClick={() => setshowmore(!showmore)}
+          >
+            Read More <span>{icons.ArrowDownIcon}</span>
+          </button>
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default Curriculum;

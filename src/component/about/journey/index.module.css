@@ -1,0 +1,355 @@
+.journey_wrapper {
+    padding: 80px 110px;
+    height: 1400px;
+}
+
+.Journey_first_title {
+    font-family: var(--font-urbanist);
+    font-size: 20px;
+    font-weight: 400;
+    /* margin-bottom: 24px; */
+    line-height: 28px;
+    margin-bottom: 8px;
+}
+
+.Journey_Second_title {
+    font-family: var(--font-urbanist);
+   font-size: 40px;
+   font-weight: 700;
+   line-height: 50px;
+   color: rgba(0, 0, 0, 1);
+}
+
+.journey_second_section {
+    margin-top: 45px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.data_title {
+    font-size: 24px;
+    color: rgba(0, 0, 0, 1);
+    font-family: var(--font-figtree);
+    font-weight: 600;
+    line-height: 32px;
+    margin-bottom: 12px;
+}
+
+.data_desc {
+    font-size: 18px;
+    color: rgba(0, 0, 0, 1);
+    font-family: var(--font-figtree);
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.first_container {
+    width: 430px;
+    height: 188px;
+    background-color: rgba(247, 249, 250, 1);
+    border-radius: 12px;
+    position: absolute;
+    left: 25px;
+    top: 0;
+    border: 1px solid rgba(228, 228, 228, 1);
+}
+
+.second_container {
+    width: 430px;
+    height: 299px;
+    background-color: rgba(247, 249, 250, 1);
+    border-radius: 12px;
+    position: absolute;
+    right: 20px;
+    top: 80px;
+    border: 1px solid rgba(228, 228, 228, 1);
+}
+
+.data_wrapper {
+    padding: 24px;
+}
+
+.third_container {
+    width: 430px;
+    height: 188px;
+    background-color: rgba(247, 249, 250, 1);
+    border-radius: 12px;
+    position: absolute;
+    left: 25px;
+    top: 280px;
+    border: 1px solid rgba(228, 228, 228, 1);
+}
+
+.fourth_container {
+    width: 430px;
+    height: 430px;
+    background-color: rgba(247, 249, 250, 1);
+    border-radius: 12px;
+    position: absolute;
+    right: 20px;
+    top: 490px;
+    border: 1px solid rgba(228, 228, 228, 1);
+}
+
+.fifth_container {
+    width: 430px;
+    height: 440px;
+    background-color: rgba(247, 249, 250, 1);
+    border-radius: 12px;
+    position: absolute;
+    left: 25px;
+    /* bottom: 0px; */
+    top: 720px;
+    border: 1px solid rgba(228, 228, 228, 1);
+}
+
+@media(max-width: 1260px) {
+    .journey_wrapper {
+        padding: 24px;
+        height: 100%;
+    }
+
+    .Journey_first_title {
+        font-size: 16px;
+    }
+
+    .Journey_Second_title {
+        font-size: 30px;
+    }
+
+    .journey_desktop_img {
+        display: none;
+    }
+
+    .journey_second_section {
+        margin-top: 45px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .first_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .second_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .third_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .fourth_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .fifth_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .data_title {
+        font-size: 16px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 12px;
+    }
+    
+    .data_desc {
+        font-size: 14px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 400;
+        line-height: 32px;
+    }
+    .journey_mobile_img {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+}
+
+@media(max-width: 840px) {
+    .journey_wrapper {
+        padding: 24px;
+        height: 100%;
+    }
+
+    .Journey_first_title {
+        font-size: 16px;
+    }
+
+    .Journey_Second_title {
+        font-size: 30px;
+    }
+
+    .journey_desktop_img {
+        display: none;
+    }
+
+    .journey_second_section {
+        margin-top: 45px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .first_container {
+        width: 95%;
+        position: static;
+    }
+
+    .second_container {
+        width: 95%;
+        position: static;
+    }
+
+    .third_container {
+        width: 95%;
+        position: static;
+    }
+
+    .fourth_container {
+        width: 95%;
+        position: static;
+    }
+
+    .fifth_container {
+        width: 95%;
+        position: static;
+    }
+
+    .data_title {
+        font-size: 16px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 12px;
+    }
+    
+    .data_desc {
+        font-size: 14px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 400;
+        line-height: 32px;
+    }
+
+    .journey_mobile_img {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+}
+
+@media(max-width: 420px) {
+    .journey_wrapper {
+        padding: 24px;
+        height: 100%;
+    }
+
+    .Journey_first_title {
+        font-size: 16px;
+    }
+
+    .Journey_Second_title {
+        font-size: 20px;
+    }
+
+    .journey_desktop_img {
+        display: none;
+    }
+
+    .journey_second_section {
+        margin-top: 45px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .first_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .second_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .third_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .fourth_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .fifth_container {
+        width: 95%;
+        position: static;
+        height: 100%;
+    }
+
+    .data_title {
+        font-size: 16px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 600;
+        line-height: 32px;
+        margin-bottom: 12px;
+    }
+    
+    .data_desc {
+        font-size: 14px;
+        color: rgba(0, 0, 0, 1);
+        font-family: var(--font-figtree);
+        font-weight: 400;
+        line-height: 32px;
+    }
+    .journey_mobile_img {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+}
+
+@media(min-width: 1260px) {
+    .journey_mobile_img {
+        display: none;
+    }
+}
+
