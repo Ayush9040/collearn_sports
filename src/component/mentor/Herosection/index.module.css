@@ -42,11 +42,14 @@
 }
 
 .hero_buttons {
+  margin-top: 32px;
   display: flex;
+  gap: 32px;
+  /* display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 16px;
-  margin: 20px auto;
+  margin: 20px auto; */
 }
 
 /* .btn_primary,
@@ -86,32 +89,65 @@
   background-color: #1266ab;
   color: #fff;
 } */
-
+.btn_primary, .btn_secondary{
+  width: fit-content;
+  padding: 8px 24px 8px 24px;
+  border-radius: 4px;
+  font-weight: 400;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
 /* Primary button styles */
 .hero_content1 .btn_primary {
-  background-color: #1266ab !important;
-  color: #ffffff !important;
-  border: 1px solid #1473c3 !important;
-  transition: background-color 0.3s ease, transform 0.2s ease !important;
+  background-color: var(--Sapphire-Blue);
+  color: var(--White);
+  font-family:var(--font-figtree);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 32px;
+  text-align: left;
 }
 
 .hero_content1 .btn_primary:hover {
-  background-color: #105a88 !important;
-  transform: scale(1.05) !important;
+  background-color: #3a65b2; /* Change the background on hover */
+  transform: scale(1.05); /* Slightly scale the button */
 }
 
 /* Secondary button styles */
 .hero_content1 .btn_secondary {
-  background-color: transparent !important;
-  color: #1473c3 !important;
-  border: 1px solid #1473c3 !important;
-  transition: background-color 0.3s ease, transform 0.2s ease !important;
+  color: var(--Sapphire-Blue);
+  border: 1px solid var(--Sapphire-Blue);
+  background-color: var(--White);
+  font-family:var(--font-figtree);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
 }
 
 .hero_content1 .btn_secondary:hover {
-  background-color: #1473c3 !important;
-  color: white !important;
-  transform: scale(1.05) !important;
+  background-color: #ffff; /* Change the background on hover */
+transform: scale(1.05); /* Slightly scale the button */
+}
+
+.SportsCareerStart_button1,.SportsCareerStart_button2{
+ 
+}
+
+.SportsCareerStart_button1{
+  
+}
+
+.SportsCareerStart_button1:hover {
+ 
+}
+
+.SportsCareerStart_button2{
+  
+}
+.SportsCareerStart_button2:hover {
+
 }
 
 /* Responsive Media Queries */

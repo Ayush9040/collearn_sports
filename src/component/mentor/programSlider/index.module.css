@@ -47,7 +47,7 @@
 .explorebutton{
     background-color: var(--Sapphire-Blue);
     color: var(--White);
-    /* width:179px; */
+    width:179px;
     height:48px;
     border: none;
     outline: none;
@@ -61,12 +61,18 @@
     text-align: left;
     cursor: pointer;
 }
+
+.explorebutton:hover {
+    background-color:  #4c79dc; /* Darker shade for hover effect */
+    transform: scale(1.05); /* Slight scaling effect */
+}
+
 .BookSeatButton{
-    /* width:179px; */
+    width:179px;
     height:48px;
     padding: 8px 24px ;
     margin: 24px 0px;
-    /* display: none; */
+    display: none;
     font-family: var(--font-figtree) !important;
     font-size: var(--font-para);
     font-weight: 700;
@@ -78,6 +84,7 @@
     color: var(--Sapphire-Blue);
     cursor: pointer;
 }
+
 
 .ProgramSlider_instructor { 
     display: flex;

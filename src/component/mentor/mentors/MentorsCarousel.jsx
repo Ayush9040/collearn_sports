@@ -89,15 +89,26 @@ import mentor_3 from "../../../assets/mentor_3.svg";
 import mentor_4 from "../../../assets/mentor_4.svg"; 
 import mentor_5 from "../../../assets/mentor_5.svg";
 import mentor_6 from "../../../assets/mentor_6.svg";
-// import mentor_8 from "../../../assets/mentor_8.png";
-// import mentor_9 from "../../../assets/mentor_9.png";
-// import mentor_10 from "../../../assets/mentor_10.png";
-// import mentor_12 from "../../../assets/mentor_12.png";
-// import mentor_11 from "../../../assets/mentor_11.png";
-// import mentor_13 from "../../../assets/mentor_13.svg";
-// import mentor_14 from "../../../assets/mentor_14.png";
-// import mentor_15 from "../../../assets/mentor_15.png";
-// import mentor_17 from "../../../assets/mentor_17.png";
+import mentor_7 from "../../../assets/mentor_7.svg";
+import mentor_8 from "../../../assets/mentor_8.svg";
+import mentor_9 from "../../../assets/mentor_9.svg";
+import mentor_10 from "../../../assets/mentor_10.svg";
+import mentor_11 from "../../../assets/mentor_11.svg";
+import mentor_12 from "../../../assets/mentor_12.svg";
+import mentor_13 from "../../../assets/mentor_13.svg";
+import mentor_14 from "../../../assets/mentor_14.svg";
+import mentor_15 from "../../../assets/mentor_15.svg";
+import mentor_16 from "../../../assets/mentor_16.svg";
+import mentor_17 from "../../../assets/mentor_17.svg";
+import mentor_18 from "../../../assets/mentor_18.svg";
+import mentor_19 from "../../../assets/mentor_19.svg";
+import mentor_20 from "../../../assets/mentor_20.svg";
+import mentor_21 from "../../../assets/mentor_21.svg";
+import mentor_22 from "../../../assets/mentor_22.svg";
+import mentor_23 from "../../../assets/mentor_23.svg";
+import mentor_24 from "../../../assets/mentor_24.svg";
+import mentor_25 from "../../../assets/mentor_25.svg";
+import mentor_26 from "../../../assets/mentor_26.svg";
 import leftArrow from "../../../assets/left_arrow.svg";
 import rightArrow from "../../../assets/right_arrow.svg";
 import abhay_mentor from '../../../assets/abhay_mentor.png'
@@ -155,9 +166,89 @@ const mentorsData = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Susan Dsilva",
+    name: "Sriharsha K",
+    title: "T20 International Cricket Umpire",
+    image: mentor_7,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Amit Sinha",
+    title: "Social Media Manager | Meraki Sport and Entertainment, Koninklijke Nederlandse Cricket Bond (KNCB), SunRisers Hyderabad",
+    image: mentor_8,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Roshan Shetty",
+    title: "International Sports Commentator & TV Presenter | Founder & Director : Sportytude",
+    image: mentor_9, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Srisha Bhalle",
+    title: "ICC Level II Coach | Director - Da One Sports",
+    image: mentor_10, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Abhay Sharma",
+    title: "India U19 World Cup Winners Coach (2018)",
+    image: mentor_11, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Gaurav Sharma",
+    title: "Group Head - Social Media, Ting, SportsPundit, Santosh Trophy, Ericsson, T-Mobile",
+    image: mentor_12, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Aakash D K",
+    title: "Founder's Office - COO's Desk",
+    image: mentor_13,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Anand Balakrishnan",
+    title: "Senior Athlete Manager | Go Sports, ex-Vedanta Limited, Kalam Sports",
+    image: mentor_14,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Sayanta Sengupta",
+    title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
+    image: mentor_15,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Debayan Sen",
+    title: "ex-ESPN, Zee, ESPN STAR",
+    image: mentor_16,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Susan D'silva",
     title: "Ex HR head of Upgrad",
-    image: mentor_3,
+    image: mentor_17,
     linkedin: "LinkedIn",
     // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
     linkedinPic: LinkedinPicture,
@@ -165,90 +256,77 @@ const mentorsData = [
   {
     name: "Zoshua Colah",
     title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",
-    image: mentor_4, // Replace with actual image path
+    image: mentor_18, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Saravana Sabari Rajan",
+    title: "Co-Founder, Fisto Sports",
+    image: mentor_19, // Replace with actual image path
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Liam Bain - Guest Lecture ",
+    title: "Commentator | Presenter | Content Writer",
+    image: mentor_20,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Pranav Khandale ",
+    title: "Team Manager | Raigad Royals, Spolto",
+    image: mentor_21,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "A Navateja Reddy ",
+    title: "Sports Analyst | Kadamba Technologies",
+    image: mentor_22,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Ujjwal Bhalla ",
+    title: "Sports Management Consultant | Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games ",
+    image: mentor_23,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Rohan Cariappa ",
+    title: "Commentator, Actor, Social Media influencer",
+    image: mentor_24,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Vaswar Gosh ",
+    title: "IFTWC, SportsCast India, All India Federation",
+    image: mentor_25,
+    linkedin: "LinkedIn",
+    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Nikhil Kulkarni ",
+    title: "Voice commentator, Sports anchor, Text commentator",
+    image: mentor_26,
     linkedin: "LinkedIn",
     // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
     linkedinPic: LinkedinPicture,
   },
   
-  // {
-  //   name: "Rajaraman G - Guest Lecture",
-  //   title: "Sports Communication Professional, Ex The Hindu",
-  //   image: mentor_7,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // {
-  //   name: "Roshan Shetty",
-  //   title: "International Sports Commentator & TV Presenter | Founder & Director : Sportytude",
-  //   image: mentor_8, // Replace with actual image path
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // // {
-  // //   name: "Rica Roy - Guest Lecture",
-  // //   title: "Sports Editor, NDTV",
-  // //   image: mentor_9,
-  // //   linkedin: "LinkedIn",
-  // //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  // //   linkedinPic: LinkedinPicture,
-  // // },
-  // {
-  //   name: "Liam Bain - Guest Lecture ",
-  //   title: "Commentator | Presenter | Content Writer",
-  //   image: mentor_10,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // {
-  //   name: "Saravana Sabari Rajan",
-  //   title: "Co-Founder, Fisto Sports",
-  //   image: mentor_11, // Replace with actual image path
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // {
-  //   name: "Sriharsha K",
-  //   title: "T20 International Cricket Umpire",
-  //   image: mentor_12,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // {
-  //   name: "Sayanta Sengupta ",
-  //   title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
-  //   image: mentor_13,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  
-  // {
-  //   name: "Aakash D K",
-  //   title: "Founder's Office - COO's Desk",
-  //   image: mentor_15,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // {
-  //   name: "Nimesh Sharma ",
-  //   title: "Sports Marketer | Sports Events Curator",
-  //   image: mentor_17,
-  //   linkedin: "LinkedIn",
-  //   // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-  //   linkedinPic: LinkedinPicture,
-  // },
-  // // {
-  // //   name: "Zoshua Colah",
-  // //   title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",
-  // //   image: mentor4,
-  // // },
+ 
 ];
 
 const MentorsCarousel = () => {
