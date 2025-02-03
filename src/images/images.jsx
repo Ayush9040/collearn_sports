@@ -94,6 +94,11 @@ import Kshiteej_Kulkarni from '../assets/Kshiteej Kulkarni.png';
 import Sayem_Hosen from '../assets/Sayem Hosen.png';
 import Bi_quote from '../assets/bi_quote.svg';
 import longArrow from '../assets/longArrow.svg';
+import infosysSpringboard from '../assets/infosysSpringboard.svg';
+// import NSDC from '../assets/NSDC.svg';
+import pravartak from '../assets/pravartak.svg';
+
+
 
 export {
     CollearnLogo,
@@ -192,4 +197,6 @@ export {
     Sayem_Hosen,
     Bi_quote,
     longArrow,
+    infosysSpringboard,
+    pravartak,
 }

@@ -29,260 +29,108 @@
   margin-top: 8px;
 
 }
-.MentorsCarouselHeader{
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
 .mentorsWrapper {
-  padding-top: 40px;
-  width: 100%;
-  height: max-content;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 24px;
-  border: 1px 0px 0px 0px;
-}
-
-.linkedinbox {
-  display: flex;
-  align-items: center;
-  width: 115px;
-  height: 28px;
-  gap: 12px;
-  /* margin-top: 28px; */
-  padding-left: 8px;
-  margin-bottom: 12px;
-}
-
-.linkedin {
-  font-family: var(--font-urbanist);
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 28px;
-  text-align: left;
-  text-decoration-line: underline;
-  text-decoration-style: solid;
-  text-underline-position: from-font;
-  text-decoration-skip-ink: none;
-  color: rgba(0, 118, 178, 1);
-}
-
-.linkedin:hover {
-  text-decoration: none;
-}
-.linkedinPic {
-  width: 28px;
-  height: 28px;
+  padding-top: 40px;
 }
 
 .card {
-  width: 345px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1);
   display: flex;
   flex-direction: column;
-  background-color:#F7F9FA;
-  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
-  gap: 5px;
-  overflow: hidden;
-  
+  height: 100%;
 }
-.MentorsCarouselContent{
-  padding:16px 8px;
-}
-
-
 
 .image {
   width: 100%;
-  height: 328px;
+  aspect-ratio: 1;
   object-fit: cover;
 }
 
+.MentorsCarouselContent {
+  padding: 16px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
 .name {
-  font-size: 16px;
-  font-weight: bold;
-  color: #000000;
   font-family: var(--font-urbanist);
   font-size: 18px;
   font-weight: 700;
-  line-height: 26px;
-  text-align: left;
-  gap: 0px;
+  line-height: 1.2;
+  color: #000000;
+  margin: 0 0 8px 0;
 }
 
 .title {
   font-family: var(--font-figtree);
-
-  font-weight: 400;
-  line-height: 20px;
-  text-align: left;
   font-size: 14px;
-  color: #000000;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #4B5563;
+  margin: 0;
+  flex-grow: 1;
 }
 
- .controls {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
-
-.arrow {
-  width: 50px;
-  height: 50px;
+.linkedinbox {
+  padding: 0 16px 16px;
   display: flex;
   align-items: center;
-  justify-content: center;
-  background: none;
-  border: 2px solid #1266ab;
-  color: #1266ab;
-  font-size: 18px;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: background-color 0.3s, color 0.3s;
+  gap: 8px;
 }
 
-.arrow:hover {
-  background-color: #1266ab;
-  color: #ffffff;
-} 
-
-@media (max-width:1400px) {
-.titles{
-  margin-top: 8px;
-}
-.image {
-  width: 100%;
-  /* height: 290px; */
-  object-fit: cover;
-}
+.linkedinPic {
+  width: 20px;
+  height: 20px;
+  display: block;
 }
 
-@media (max-width:1300px) {
-  .titles{
-    margin-top: 8px;
-  }
-  .image {
-    width: 100%;
-    height: 259px;
-  }
-  .mentorsWrapper{
-    width: 800px;
-  }
+.linkedin {
+  font-family: var(--font-urbanist);
+  line-height: 28px;
+  text-align: left;
+  color: #0077B5;
+  text-decoration: underline;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  white-space: nowrap;
+  color: rgba(0, 118, 178, 1);
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+.linkedin:hover {
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .mentorsWrapper {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
   }
   
-
-@media (max-width:1000px) {
-  .carousel{
-    padding: 56px 25px;
+  .MentorsCarouselContent {
+    padding: 12px 12px 8px;
   }
-
-  .controls{
-    display: none;
+  
+  .linkedinbox {
+    padding: 0 12px 12px;
   }
- 
-  .mentorsWrapperScroll{
-    width: 96vw;
-    overflow: scroll;
-    padding-top: 40px;
+  
+  .name {
+    font-size: 14px;
   }
-  .mentorsWrapperScroll::-webkit-scrollbar{
-    display: none;
-  }
-  .mentorsWrapper{
-    padding-top: 0px;
-    width:820px;
-    gap: 8px;
-    height: max-content;
-  }
-  .card{
-    width:351px !important;
-  }
-  .image{
-    width:100% !important;
-    height: 177px;
-  }
-  .name{
+  
+  .title {
     font-size: 12px;
-    font-weight: 600;
-    line-height: 14.4px;
-    text-align: left;
-  }
-  .title{
-    width:35% !important ;
-    font-size: 10px;
-    font-weight: 400;
-    line-height: 12px;
-    text-align: left;
-  }
-
-  .linkedin {
-    font-size: 12px;
-  }
-  .MentorsCarouselContent{
-    width:351px;
-    padding: 9px;
-    display: flex;
-    flex-direction: column;
-    gap:4px;
-  }
-  .mentorsWrapper {
-    margin-bottom: 60px;
-  }
-}
-
-@media (max-width:789px) {
-  .carousel{
-    padding:0px;
-    padding-left: 25px;
-    margin-top: 60px;
-  }
-  .mentorsWrapperScroll{
-    width: 100%;
-    margin:0px;
-  }
- }
-
-@media (max-width:600px) {
-  .titles{
-      font-size: 30px;
-      font-weight: 700;
-      line-height: 42px;
-      text-align: left;
-  }
-  .subtitle{
-      font-size: 16px;
-      font-weight: 400;
-      line-height: 24px;
-      text-align: left;
-  }
-  .mentorsWrapper{
-    width: 820px;
-  }
-}
-
-@media (max-width:400px) {
-  .titles{
-    font-size: 28px;
-  }
-  .image{
-    width:98% !important;
-    height: 177px;
-    padding: 4px !important;
-  }
-  .mentorsWrapper{
-    width: 800px;
-  }
-}
-
-@media (max-width: 800px) {
-  .mentorsWrapper {
-    width: 100%;
-  }
-
-  .card {
-    width: 47% !important;
   }
 }

@@ -46,6 +46,12 @@
     line-height: 32px;
     text-align: left;
 }
+
+.SportsCareerStart_button1:hover {
+    background-color: #3a65b2; /* Change the background on hover */
+    transform: scale(1.05); /* Slightly scale the button */
+  }
+
 .SportsCareerStart_button2{
     color: var(--Sapphire-Blue);
     border: 1px solid var(--Sapphire-Blue);
@@ -56,6 +62,11 @@
     line-height: 32px;
     text-align: left;
 }
+.SportsCareerStart_button2:hover {
+  background-color: #ffff; /* Change the background on hover */
+  transform: scale(1.05); /* Slightly scale the button */
+}
+
 
 @media (max-width:700px) {
     .SportsCareerStart{

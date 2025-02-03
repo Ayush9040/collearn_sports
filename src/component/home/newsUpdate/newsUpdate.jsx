@@ -14,7 +14,7 @@ const NewsUpdate=()=>{
     }
     const RecentNews=[
         {link: 'https://thebridge.in/sports-market/gujarat-sports-startup-conclave-sports-ed-platform-collearn-10-lacs-pitchbook-competition-45163',img:News1,news:'Sports-ed platform CoLLearn bags top prize at Pitchbook Competition'},
-        {link: 'https://www.herzindagi.com/hindi/inspiration/herzindagi-womenpreneur-awards-2023-srishty-jain-founder-of-collearn-education-article-223774', img:News2,news:'Shrishti Jain makes teaching and learning skills special, An unprecede... '},
+        {link: 'https://www.herzindagi.com/hindi/inspiration/herzindagi-womenpreneur-awards-2023-srishty-jain-founder-of-collearn-education-article-223774', img:News2,news:'Srishty Jain makes teaching and learning skills special, An unprecede... '},
         { link: 'https://economictimes.indiatimes.com/tech/startups/first-cohort-of-google-for-startups-accelerator-for-indian-women-founders-concludes/articleshow/98482691.cms', img:CL_1,news:'First cohort of Google for Startups Accelerator for Indian female founde...'},
         { link: 'https://yourstory.com/2023/03/google-announces-first-cohort-women-founders-india', img:SJ_1,news:'Google concludes first cohort of Indian women founder accelerator'},
     ]

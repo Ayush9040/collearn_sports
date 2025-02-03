@@ -64,6 +64,12 @@
     text-align: left;
     cursor: pointer;
 }
+
+.explorebutton:hover {
+    background-color:  #4c79dc; /* Darker shade for hover effect */
+    transform: scale(1.05); /* Slight scaling effect */
+}
+
 .BookSeatButton{
     width:179px;
     height:48px;

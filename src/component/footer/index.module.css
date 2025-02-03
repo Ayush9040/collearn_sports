@@ -29,7 +29,7 @@
     padding-bottom:15px;
 }
 
-.CollearnFooter_media{
+/* .CollearnFooter_media{
     padding-top: 25px;
     display: flex;
     align-items: center;
@@ -61,7 +61,42 @@
     background-color: var(--White);
     color: var(--Black);
     border-radius: 100%; 
+} */
+
+.CollearnFooter_media span,
+.CollearnFooter_media img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  margin-right: 10px; /* Space between icons */
+  height: 24px; /* Adjust the height as needed */
+  width: auto;  /* Maintain aspect ratio */
 }
+
+/* Remove margin on the last icon (Instagram) if necessary */
+.CollearnFooter_media span:last-child {
+  margin-right: 0;
+}
+
+/* Hover effect for the X icon */
+.CollearnFooter_media img:hover {
+  transform: scale(1.1);  /* Slight zoom on hover */
+  opacity: 0.8;           /* Faded effect */
+  filter: brightness(0.8); /* Slight darkening effect */
+}
+
+/* Hover effect for the Facebook icon */
+.CollearnFooter_media .FacebookIcon:hover {
+  transform: scale(1.1);  /* Slight zoom on hover */
+  opacity: 0.8;           /* Faded effect */
+  color: #3b5998;         /* Facebook color */
+}
+
+/* Hover effect for Instagram icon */
+.CollearnFooter_media span:hover {
+  transform: scale(1.1);  /* Slight zoom on hover */
+  opacity: 0.8;           /* Faded effect */
+  color: #e4405f;         /* Instagram color */
+}
+
 .CollearnFooter_location{
     display: flex;
 }

@@ -102,6 +102,23 @@
     line-height: 32px;
     text-align: left;
 }
+
+.ReadArticle_btn, .ReadArticle_btn_2 {
+    background-color: var(--Sapphire-Blue);
+    color: var(--White);
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.ReadArticle_btn:hover, .ReadArticle_btn_2:hover {
+    background-color: #4c79dc; /* Darker Blue */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
 .NewsUpdate_recent_image{
     width: 35%;
     display: flex;

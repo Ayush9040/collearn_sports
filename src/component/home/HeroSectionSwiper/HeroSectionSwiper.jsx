@@ -3,15 +3,15 @@ import { useState, useEffect } from 'react';
 import {  A11y } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import {Collearn_Short_Logo} from '../../../images/images';
-import HB_1 from '../../../assets/HB_1.png'
-import HB_2 from '../../../assets/HB_2.png'
-import HB_3 from '../../../assets/HB_3.png'
-import HB_4 from '../../../assets/HB_4.png'
-import HB_5 from '../../../assets/HB_5.png'
-import HB_6 from '../../../assets/HB_6.png'
-import HB_7 from '../../../assets/HB_7.png'
-import HB_8 from '../../../assets/HB_8.png'
-import HB_9 from '../../../assets/HB_9.png'
+import HB_1 from '../../../assets/HB_1.svg'
+import HB_2 from '../../../assets/HB_2.svg'
+import HB_3 from '../../../assets/HB_3.svg'
+import HB_4 from '../../../assets/HB_4.svg'
+import HB_5 from '../../../assets/HB_5.svg'
+import HB_6 from '../../../assets/HB_6.svg'
+import HB_7 from '../../../assets/HB_7.svg'
+import HB_8 from '../../../assets/HB_8.svg'
+import HB_9 from '../../../assets/HB_9.svg'
 
 // Import Swiper styles
 import 'swiper/css';

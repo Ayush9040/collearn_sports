@@ -75,6 +75,23 @@
     clip-path: circle(50% at 50% 50%);
 }
 
+.live_btn, .live_btn_2 {
+    background-color: var(--Sapphire-Blue);
+    color: var(--White);
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.live_btn:hover, .live_btn_2:hover {
+    background-color:  #4c79dc; /* Darker Blue */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+
 @media (max-width:1253px) {
      .LiveWebinarIntro{
         flex-direction: column;

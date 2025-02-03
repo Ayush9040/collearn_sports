@@ -43,6 +43,40 @@ flex-shrink: 0;
 width: auto; /* Make sure slides are not shrinking */
 margin: auto; /* Center slides in the flex container */
 }
+
+.CareerPlanCard_learn_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.CareerPlanCard_learn_button:hover {
+  transform: scale(1.05);
+}
+
+/* For "Download Now" button */
+.CareerPlanCard_learn_button p,
+.CareerPlanCard_learn_button a {
+  color: #02347D;
+  transition: color 0.3s ease;
+}
+
+.CareerPlanCard_learn_button:hover p,
+.CareerPlanCard_learn_button:hover a {
+  color: #fff;
+}
+
+/* For "Learn More" button, keep text color change only */
+.CareerPlanCard_learn_button.learnMore:hover p,
+.CareerPlanCard_learn_button.learnMore:hover a {
+  color: #02347D;
+  text-decoration: underline; /* Optional underline effect */
+}
+
 .CareerPlan_Cards{
   padding: 48px 0px;
 }

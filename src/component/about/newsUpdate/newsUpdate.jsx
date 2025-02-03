@@ -30,7 +30,7 @@ const NewsUpdate=()=>{
         
     ]
     const RecentNews2=[
-        {img:News2,news:'Shrishti Jain makes teaching and learning skills special, An unprecede... '},
+        {img:News2,news:'Srishty Jain makes teaching and learning skills special, An unprecede... '},
         {img:about6,news:'CoLLearn partners with Officiating Collective'},
         {img:about7,news:'Google to nurture 20 startups by Indian women founders'},
         {img:about8,news:'Collearn Fosters A Partnership With Australias Officiating Collective'},

@@ -188,6 +188,22 @@
   background: #02347D !important;
 }
 
+.readMore {
+  color: #0066cc; /* Default color */
+  text-decoration: none; /* Remove underline */
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.3s, transform 0.3s; /* Smooth transition */
+}
+
+.readMore:hover {
+  color: #005bb5; /* Darker color on hover */
+  text-decoration: underline; /* Add underline */
+  transform: translateX(4px); /* Subtle move effect */
+}
+
+
 @media (max-width:1440px) {
     .Alumni_profile{
         /* background-color: rgb(0, 255, 76); */

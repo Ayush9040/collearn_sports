@@ -1,4 +1,4 @@
-/* Ensure the footer container fits within the global width */
+Ensure the footer container fits within the global width
 .CollearnFooter_container {
   width: 100%; /* Takes the full width of the parent container */
   max-width: 1440px;
@@ -67,6 +67,8 @@
   color: var(--Black);
   border-radius: 100%;
 }
+
+
 .CollearnFooter_location {
   display: flex;
 }

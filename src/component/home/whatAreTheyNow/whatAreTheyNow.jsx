@@ -4,7 +4,7 @@ import {  A11y } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import WTN_1 from '../../../assets/WTN_1.png'
 import WTN_2 from '../../../assets/WTN_2.png'
-import WTN_3 from '../../../assets/WTN_3.png'
+import WTN_3 from '../../../assets/WTN_3.svg'
 import WTN_4 from '../../../assets/WTN_4.png'
 import WTN_5 from '../../../assets/WTN_5.png'
 import WTN_6 from '../../../assets/WTN_6.png'
