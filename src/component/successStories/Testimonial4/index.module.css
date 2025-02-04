@@ -36,6 +36,11 @@
   border-color: rgba(18, 102, 171, 1);
   margin-bottom: 80px;
 }
+
+.btn_secondary:hover{
+  background-color: #ffff; /* Change the background on hover */
+  transform: scale(1.05); /* Slightly scale the button */
+}
 .subtitle {
   font-family: var(--font-urbanist);
   font-size: 20px;
@@ -148,6 +153,12 @@
 }
 .readMore{
   color: rgba(0, 0, 0, 0.7);
+}
+
+.readMore:hover {
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .linkedinbox {

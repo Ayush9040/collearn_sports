@@ -12,7 +12,7 @@ import RiddhiKandoli from "../../../assets/RiddhiKandoi_Linkedin.png";
 import PratikDash from "../../../assets/PratikDash_Linkedin.png";
 import AshishMehrotra from "../../../assets/AshishMehrotra_Linkedin.png";
 import HemanthRajkumar from '../../../assets/HemanthRajkumar_Linkedin.png';
-import  ChetanRaj from '../../../assets/Chetanraj_Linkedin.png';
+import ChetanRaj from '../../../assets/Chetanraj_Linkedin.png';
 import RoshanSuvarna from "../../../assets/RoshanSuvarna_Linkedin.png";
 import AdityaKulyelekhar from '../../../assets/AdityaKukalyekar_Linkedin.png'
 import KshitijKumar from '../../../assets/KshitijKumar_Linkedin.png'
@@ -20,7 +20,7 @@ import PranavKhandele from '../../../assets/PranavKhandale_Linkedin.png'
 import SayemHosen from '../../../assets/SayemHosen_Linkedin.png'
 import OmkarGaonkar from '../../../assets/OmkarGaonkar_Linkedin.png'
 import SudharshanSridharan from '../../../assets/SudharshanSridharan_Linkedin.png'
-import LinkedinPicture   from '../../../assets/linkedin_logo.png'
+import LinkedinPicture from '../../../assets/linkedin_logo.png'
 import real_stories_linkedin1 from '../../../assets/real_stories_linkedin1.jpg'
 import Aaniqa_real_stories_2 from '../../../assets/Aaniqa_real_stories_2.jpg';
 import Swati_bhatia_3 from '../../../assets/Swati_bhatia_3.jpg'
@@ -50,7 +50,7 @@ const testimonials = [
   //     name: "OkechukwuJamal",
   //     title: "Nigeria Cricket Federation, Team Performance Analyst",
   //     feedback:
-  //       "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
+  //       "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
   //     linkedin: "LinkedIn",
   //     linkedinURL: "https://www.linkedin.com/in/okechukwujamal/",
   //     profilePic: OkechukwuJamal,
@@ -86,7 +86,7 @@ const testimonials = [
   //   profilePic: Swati_bhatia_3,
   //   linkedinPic: LinkedinPicture,
   // },
-    
+
   // {
   //   name: "Tanvi Takane",
   //   title: "KheloMore Tukrani, Sports Analyst",
@@ -100,7 +100,7 @@ const testimonials = [
   //   name: "Riddhi Kandoli",
   //   title: "Transnational Institute of Sports and Management",
   //   feedback:
-  //     "I would like to share my learning experience with CoLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
+  //     "I would like to share my learning experience with CoLLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
   //   linkedin: "LinkedIn",
   //   profilePic: RiddhiKandoli,
   //   linkedinPic: LinkedinPicture,
@@ -127,7 +127,7 @@ const testimonials = [
   //   name: "Hemanth Rajkumar",
   //   title: "Sports Management Professional",
   //   feedback:
-  //     "I’m delighted to inform you that I successfully completed CoLearn’s Sports Analytics Course.",
+  //     "I’m delighted to inform you that I successfully completed CoLLearn’s Sports Analytics Course.",
   //   linkedin: "LinkedIn",
   //   profilePic: HemanthRajkumar,
   //   linkedinPic: LinkedinPicture,
@@ -136,7 +136,7 @@ const testimonials = [
   //   name: "Chetan Raj",
   //   title: "Sports Event Management",
   //   feedback:
-  //     "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLearn.",
+  //     "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLLearn.",
   //   linkedin: "LinkedIn",
   //   profilePic: ChetanRaj,
   //   linkedinPic: LinkedinPicture,
@@ -145,7 +145,7 @@ const testimonials = [
     name: "Roshan Suvarna",
     title: "Sports Analyst",
     feedback:
-      "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLearn.",
+      "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLLearn.",
     linkedin: "LinkedIn",
     profilePic: RoshanSuvarna,
     linkedinPic: LinkedinPicture,
@@ -154,7 +154,7 @@ const testimonials = [
     name: "Aditya Kulyelekhar",
     title: "Assistant Editor - Sports India TV",
     feedback:
-      "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLearn.",
+      "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLLearn.",
     linkedin: "LinkedIn",
     profilePic: AdityaKulyelekhar,
     linkedinPic: LinkedinPicture,
@@ -172,7 +172,7 @@ const testimonials = [
   //   name: "Pranav Khandele",
   //   title: "Sports Analyst",
   //   feedback:
-  //     "Last few months have been pretty exciting with CoLearn. Thanks to Gaurav Sundararaman and Rohan Shetty for their guidance.",
+  //     "Last few months have been pretty exciting with CoLLearn. Thanks to Gaurav Sundararaman and Rohan Shetty for their guidance.",
   //   linkedin: "LinkedIn",
   //   profilePic:PranavKhandele,
   //   linkedinPic: LinkedinPicture,
@@ -208,8 +208,8 @@ const testimonials = [
 
 const TestimonialsCarousel2 = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
-const [modalOpen, setModalOpen] = useState(false);
-const [selectedTestimonial, setSelectedTestimonial] = useState(null);
+  const [modalOpen, setModalOpen] = useState(false);
+  const [selectedTestimonial, setSelectedTestimonial] = useState(null);
 
 
   const handleNext = () => {
@@ -222,27 +222,27 @@ const [selectedTestimonial, setSelectedTestimonial] = useState(null);
     );
   };
 
-const openModal = (testimonial) => {
-  setSelectedTestimonial(testimonial);
-  setModalOpen(true);
-};
+  const openModal = (testimonial) => {
+    setSelectedTestimonial(testimonial);
+    setModalOpen(true);
+  };
 
-const closeModal = () => {
-  setModalOpen(false);
-  setSelectedTestimonial(null);
-};
+  const closeModal = () => {
+    setModalOpen(false);
+    setSelectedTestimonial(null);
+  };
 
   return (
     <div className={styles.fullcontainer}>
-    <div className={styles.container}>
-      {/* <h3 className={styles.subtitle}>Discover the Impact of our Programs</h3> */}
+      <div className={styles.container}>
+        {/* <h3 className={styles.subtitle}>Discover the Impact of our Programs</h3> */}
 
-      {/* <div className={styles.singlecontainer}> */}
-      {/* <h3 className={styles.title1}>Real Stories, Real Success</h3> */}
+        {/* <div className={styles.singlecontainer}> */}
+        {/* <h3 className={styles.title1}>Real Stories, Real Success</h3> */}
 
-         {/* Button */}
-          
-         {/* <div className={styles.controls}> */}
+        {/* Button */}
+
+        {/* <div className={styles.controls}> */}
         {/* <button className={`${styles.arrow} ${styles.left}`} onClick={handlePrev}>
           <img src={LeftArrow} alt="Previous" />
         </button>
@@ -251,7 +251,7 @@ const closeModal = () => {
         </button> */}
         {/* </div> */}
 
-       {/* </div> */}
+        {/* </div> */}
 
 
 
@@ -262,129 +262,122 @@ const closeModal = () => {
 
 
 
-      <div className={styles.carousel}>
-        <div
-          className={styles.cards}
-          style={{ "--current-index": currentIndex }}
-        >
-          {testimonials.map((testimonial, index) => (
-            <div
-              key={index}
-              className={`${styles.card} ${
-                index === currentIndex ? styles.active : styles.inactive
-              }`}
-            >
+        <div className={styles.carousel}>
+          <div
+            className={styles.cards}
+            style={{ "--current-index": currentIndex }}
+          >
+            {testimonials.map((testimonial, index) => (
+              <div
+                key={index}
+                className={`${styles.card} ${index === currentIndex ? styles.active : styles.inactive
+                  }`}
+              >
 
-            <div className={styles.profiledetailcontainer}>  
-              <img
-                src={testimonial.profilePic}
-                alt={`${testimonial.name}'s profile`}
-                className={styles.profilePic}
-              />
-            <div className={styles.profileinfo}>  
-              <p className={styles.name}>{testimonial.name}</p>
-              <p className={styles.title}>{testimonial.title}</p>
-             </div> 
+                <div className={styles.profiledetailcontainer}>
+                  <img
+                    src={testimonial.profilePic}
+                    alt={`${testimonial.name}'s profile`}
+                    className={styles.profilePic}
+                  />
+                  <div className={styles.profileinfo}>
+                    <p className={styles.name}>{testimonial.name}</p>
+                    <p className={styles.title}>{testimonial.title}</p>
+                  </div>
 
-          </div>    
+                </div>
                 {/* Horizontal Line */}
                 <hr className={styles.linedivider} />
-                  
+
+                <p className={styles.feedback}>
+                  {testimonial.feedback.slice(0, 163)}...
+                  <a
+                    className={styles.readMore}
+                    onClick={(e) => {
+                      e.preventDefault(); // Prevent default navigation behavior of <a> tags
+                      openModal(testimonial);
+                    }}
+                    href="#"
+                  >
+                    Read More
+                  </a>
+                </p>
+                <div className={styles.linkedinbox}>
+                  <img
+                    src={testimonial.linkedinPic}
+                    alt="LinkedIn Logo"
+                    className={styles.linkedinPic}
+                  />
+                  <a
+                    href={testimonial.linkedinURL}
+                    className={styles.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {testimonial.linkedin}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
 
 
-<p className={styles.feedback}>
-  {testimonial.feedback.slice(0, 163)}...
-  <a
-    className={styles.readMore}
-    onClick={(e) => {
-      e.preventDefault(); // Prevent default navigation behavior of <a> tags
-      openModal(testimonial);
-    }}
-    href="#"
-  >
-    Read More
-  </a>
-</p>
+        {/* Modal */}
+        {modalOpen && selectedTestimonial && (
+          <div className={styles.modalOverlay} onClick={closeModal}>
+            <div
+              className={styles.modal}
+              style={{ width: "1251px", height: "358px" }}
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button className={styles.closeButton} onClick={closeModal}>
+                ✖
+              </button>
+
+              <div className={styles.modalprofiledetailcontainer}>
+                <img
+                  src={selectedTestimonial.profilePic}
+                  alt={`${selectedTestimonial.name}'s profile`}
+                  className={styles.modalProfilePic}
+                />
+
+                <div className={styles.modalprofileinfo}>
+                  <h4 className={styles.modalName}>{selectedTestimonial.name}</h4>
+                  <p className={styles.modalTitle}>{selectedTestimonial.title}</p>
+                </div>
+              </div>
+
+
+              <hr className={styles.modallinedivider} />
+              <p className={styles.modalFeedback}>{selectedTestimonial.feedback}</p>
 
 
               <div className={styles.linkedinbox}>
-              <img
-                src={testimonial.linkedinPic}
-                alt="LinkedIn Logo"
-                className={styles.linkedinPic}
-              />
-              <a
-                href={testimonial.linkedinURL}
-                className={styles.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {testimonial.linkedin}
-              </a>
+                <img
+                  src={selectedTestimonial.linkedinPic}
+                  alt="LinkedIn Logo"
+                  className={styles.linkedinPic}
+                />
+                <a
+                  href={selectedTestimonial.linkedinURL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.linkedin}
+                >
+
+                  {selectedTestimonial.linkedin}
+                </a>
               </div>
+
+
             </div>
-          ))}
-        </div>
-      </div>
+          </div>
 
-       
-      
+        )}
 
-  {/* Modal */}
-  {modalOpen && selectedTestimonial && (
-    <div className={styles.modalOverlay} onClick={closeModal}>
-      <div
-        className={styles.modal}
-        style={{ width: "1251px", height: "358px" }}
-        onClick={(e) => e.stopPropagation()}
-      >
-        <button className={styles.closeButton} onClick={closeModal}>
-          ✖
-        </button>
-
-        <div className={styles.modalprofiledetailcontainer}> 
-        <img
-          src={selectedTestimonial.profilePic}
-          alt={`${selectedTestimonial.name}'s profile`}
-          className={styles.modalProfilePic}
-        />
-
-      <div className={styles.modalprofileinfo}>  
-        <h4 className={styles.modalName}>{selectedTestimonial.name}</h4>
-        <p className={styles.modalTitle}>{selectedTestimonial.title}</p>
-       </div>
-       </div>
-
-
-        <hr className={styles.modallinedivider} />
-        <p className={styles.modalFeedback}>{selectedTestimonial.feedback}</p>
-
-
-        <div className={styles.linkedinbox}>
-        <img
-            src={selectedTestimonial.linkedinPic}
-            alt="LinkedIn Logo"
-            className={styles.linkedinPic}
-          />
-        <a
-          href={selectedTestimonial.linkedinURL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.linkedin}
-        >
-         
-          {selectedTestimonial.linkedin}
-        </a>
-        </div>
-        
-
-      </div>
-    </div>
-    
-  )}
-
- {/* Dots */}
-      {/* <div className={styles.dots}>
+        {/* Dots */}
+        {/* <div className={styles.dots}>
         {testimonials.map((_, index) => (
           <span
             key={index}
@@ -395,12 +388,12 @@ const closeModal = () => {
           ></span>
         ))}
       </div> */}
+      </div>
+      <div className={styles.hero_buttons}>
+        {/* <button className={styles.btn_primary}>Get Started!</button> */}
+        <button className={styles.btn_secondary}>Read More</button>
+      </div>
     </div>
-    <div className={styles.hero_buttons}>
-              {/* <button className={styles.btn_primary}>Get Started!</button> */}
-              <button className={styles.btn_secondary}>Read More</button>
-            </div>
-     </div>
   );
 };
 
@@ -438,7 +431,7 @@ export default TestimonialsCarousel2;
 //     name: "Okechukwu Jamal",
 //     title: "Nigeria Cricket Federation, Team Performance Analyst",
 //     feedback:
-//       "Finally got certified as a Sport Analyst by CoLearn under the guidance and mentorship of Gaurav Sundararaman. I have always wanted to tow the line...",
+//       "Finally got certified as a Sport Analyst by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. I have always wanted to tow the line...",
 //     linkedin: "LinkedIn",
 //     linkedinURL: "https://www.linkedin.com/in/okechukwujamal/",
 //     profilePic: OkechukwuJamal,

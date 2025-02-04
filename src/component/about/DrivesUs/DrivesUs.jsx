@@ -13,7 +13,7 @@ const DrivesUs = () => {
             <div className={styles.Drive_wrapper_Top}>
                 <div className={styles.mission}>
                     <h4 className={styles.mission_head}>Our Mission</h4>
-                    <p className={styles.mission_desc}>We are on a mission to provide opportunities for pursuing passion through non-traditional cohort-based courses delivered by world-renowned industry experts.</p>
+                    <p className={styles.mission_desc}>To provide outcome-based end-to-end  learning in sports with the  help of hybrid  tech enabled  courses, world-class  faculties, curated curriculum, internships  and placement support.</p>
                 </div>
 
                 <div className={styles.vision}>
