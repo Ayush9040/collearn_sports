@@ -29,7 +29,8 @@
 .StoriesOfSuccess_Card{
     height:fit-content;
     border-radius: 12px;
-    background-color: var(--White-Smoke);
+    /* background-color: var(--White-Smoke); */
+    background-color: #1473C380;
     border: 1px solid var(--Platinum);
     margin: 60px 0px;
     margin-bottom:20px;
@@ -112,8 +113,9 @@
     border: none;
     outline: none;
     cursor: pointer;
-    color: var(--Steel-Blue);
-    background-color: var(--White-Smoke);
+    background: none;
+    /* color: var(--Steel-Blue);
+    background-color: var(--White-Smoke); */
 }
 .LinkedInIcon{
     display: flex;
@@ -128,6 +130,9 @@
     text-decoration-style: solid;
     color: var(--Steel-Blue);
 }
+.LinkedInIcon:hover {
+    text-decoration: none;
+  }
 .LinkedInIcon span{
     border-radius: 4px;
     height: 25px;
@@ -165,6 +170,23 @@
     color: var(--Prussian-Blue);
     font-size:20px;
  }
+
+ .button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    /* background-color: none; */
+    color: #02347D;
+  }
+  
+  .button:hover {
+    transform: scale(1.05);
+  }
+  
 
  .customPagination{
     position: absolute;
@@ -209,6 +231,7 @@
     .StoriesOfSuccess_Card{
         /* flex-direction: column; */
         gap: 25px;
+        background-color: var(--White-Smoke);
     }
     .Alumni_storie{
         /* width:65vw; */
@@ -233,6 +256,7 @@
    
     .StoriesOfSuccess_Card{
         gap: 15px;
+        background-color: var(--White-Smoke);
     }
     .StoriesOfSuccess_Card img{
         width: 127px;
@@ -267,6 +291,7 @@
 }
 .StoriesOfSuccess_Card{
     margin-top: 40px;
+    background-color: var(--White-Smoke);
 }
 }
 @media (max-width:653px) {
@@ -300,6 +325,7 @@
     .StoriesOfSuccess_Card{
         flex-direction: column;
         gap: 15px;
+        background-color: var(--White-Smoke);
     }
 }
 

@@ -84,7 +84,10 @@
     color: var(--Sapphire-Blue);
     cursor: pointer;
 }
-
+.BookSeatButton:hover{
+    background-color: #ffff; /* Change the background on hover */
+    transform: scale(1.05); /* Slightly scale the button */
+}
 
 .ProgramSlider_instructor { 
     display: flex;

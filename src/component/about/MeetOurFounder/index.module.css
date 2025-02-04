@@ -1,19 +1,67 @@
 .img_wrapper {
-    width: 322px;
-    height: 422px;
+    /* width: 322px;
+    height: 422px; */
+    flex: 1;
+    max-width: 40%;   
 }
 
 .img {
+   /* width: 100%;
+   height: 100%; */
    width: 100%;
-   height: 100%;
+   height: auto;
+   border-radius: 8px;
 }
 
 .About_hero_Wrapper {
-   display: flex;
+   /* display: flex;
    justify-content: space-around;
    align-items: center;
-   padding: 40px 0px;
-}
+   padding: 40px 0px; */
+   background-color: #F7F9FA;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 2rem;
+      max-width: 85%;  /* Reduced from whatever the original width was */
+      margin: 0 auto;
+      padding: 2rem;      /* Reduced padding */
+  }
+  
+  .AboutHero_content {
+      flex: 1;
+      max-width: 60%;    /* Control the width of the text content */
+  }
+  
+  .meet_text {
+      font-size: 1rem;   /* Slightly smaller font */
+      color: #666;
+      margin-bottom: 0.5rem;
+  }
+  
+  .AboutHero_heading {
+      font-size: 2rem;   /* Adjusted heading size */
+      margin-bottom: 1rem;
+  }
+  
+  .AboutHero_desc {
+      font-size: 0.9rem; /* Slightly smaller description text */
+      line-height: 1.5;
+      margin-bottom: 1rem;
+  }
+  
+  .img_wrapper {
+      flex: 1;
+      max-width: 40%;    /* Control the width of the image */
+  }
+  
+  .img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+  }
+  
+
 
 .AboutHero_heading {
    font-family: var(--font-urbanist);
@@ -40,6 +88,30 @@
    font-size: 18px;
    font-weight: 400;
    line-height: 32px;
+}
+
+.linkedin_link {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   text-decoration: none;
+   color: #0077B5;
+   margin-top: 16px;
+}
+
+.linkedin_logo {
+   width: 24px;
+   height: 24px;
+}
+
+.linkedin_text {
+   font-family: var(--font-urbanist);
+   font-size: 20px;
+   font-weight: 600;
+}
+
+.linkedin_link:hover {
+   text-decoration: underline;
 }
 
 @media(max-width: 840px) {
