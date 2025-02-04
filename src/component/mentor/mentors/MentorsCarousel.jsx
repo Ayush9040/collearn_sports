@@ -102,7 +102,7 @@ import mentor_16 from "../../../assets/mentor_16.svg";
 import mentor_17 from "../../../assets/mentor_17.svg";
 import mentor_18 from "../../../assets/mentor_18.svg";
 import mentor_19 from "../../../assets/mentor_19.svg";
-import mentor_20 from "../../../assets/mentor_20.svg";
+import mentor_20 from "../../../assets/mentor_19.svg";
 import mentor_21 from "../../../assets/mentor_21.svg";
 import mentor_22 from "../../../assets/mentor_22.svg";
 import mentor_23 from "../../../assets/mentor_23.svg";
@@ -360,15 +360,19 @@ const MentorsCarousel = () => {
       </div>
        <div className={styles.mentorsWrapperScroll}>
           <div className={styles.mentorsWrapper}>
-            {mentorsData.map((mentor, index) => (
+            {}
+            {mentorsData?.map((mentor, index) => (
+           
+              
               <div
                 key={index}
                 className={`${styles.card} ${
                   index === currentIndex ? styles.active : styles.inactive
                 }`}
               >
+                   
                 <img
-                  src={mentor.image}
+                  src={mentor?.image}
                   alt={mentor.name}
                   className={styles.image}
                 />

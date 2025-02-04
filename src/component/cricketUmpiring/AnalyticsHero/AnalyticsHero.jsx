@@ -67,7 +67,7 @@ document.body.appendChild(s);
                           </li>
                           <li>
                       <img src={mentorship} alt="Mentorship Icon" className={styles.icon} />
-                      6 months Mentorship & Career Assistance
+                      6 Months Mentorship & Career Assistance
                     </li>
                     <li>
                       <img
@@ -99,12 +99,13 @@ document.body.appendChild(s);
                   
               </div>
                 
-
+<a href="#ourmentors">
           <img
                   className={styles.mentorImage}
                   src={mentor_b_4}
                   alt="Gaurav Sundararaman"
                 />  
+                </a>
 {/* 
                 <div className={styles.mentorPhoto}>
                   <div className={styles.img_wrapper}>

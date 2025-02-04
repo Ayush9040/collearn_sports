@@ -97,12 +97,13 @@ const AnalyticsHero1 = () => {
                   
               </div>
                 
-
+<a href="#ourmentors" style={{display:"block"}}>
           <img
                   className={styles.mentorImage}
                   src={AnalyticMentor}
                   alt="Gaurav Sundararaman"
                 />  
+                </a>
        </div>
   </div>
   )};
