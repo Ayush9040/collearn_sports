@@ -1,5 +1,5 @@
 import styles from "./index.module.css";
-import NeedMoreHelp1 from "../Help/NeedMoreHelp";
+// import NeedMoreHelp1 from "../Help/NeedMoreHelp";
 
 
 const DrivesUs = () => {
@@ -27,9 +27,9 @@ const DrivesUs = () => {
                 </div>
             </div>
 
-            <div className={styles.Drive_wrapper_bottom_sec}>
+            {/* <div className={styles.Drive_wrapper_bottom_sec}>
                 <NeedMoreHelp1 />
-            </div>
+            </div> */}
 
         </div>
     )

@@ -80,7 +80,16 @@ const StoriesOfSuccess = () => {
                                     <h5>{data.name}</h5>
                                     <h6>{data.role}</h6>
                                 </div>
-                                <div className={style.LinkedInIcon}><span>{icons.LinkedInIcon}</span>LinkedIn</div>
+                                {/* <div className={style.LinkedInIcon}><span>{icons.LinkedInIcon}</span>LinkedIn</div> */}
+                                <a
+                                    href="https://www.linkedin.com/posts/paresh-mahapatra-4b3285153_as-someone-who-has-always-had-a-passion-for-activity-7253447711302078464-7hKD?utm_source=share&utm_medium=member_desktop"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className={style.LinkedInIcon}
+                                >
+                                    <span>{icons.LinkedInIcon}</span>LinkedIn
+                                </a>
+
                             </div>
                         </div>
                         <div className={style.Alumni_storie}>

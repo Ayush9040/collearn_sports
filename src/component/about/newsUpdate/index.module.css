@@ -4,7 +4,7 @@
     top: 3030px;
     gap: 0px;
     opacity: 0px;
-    background-color:#fff;
+    background-color:#EEECE3;
     padding: 96px 0px;
 }
 .NewsUpdate_para{
@@ -115,6 +115,34 @@
     line-height: 32px;
     text-align: left;
 }
+.btn_wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.SportsCareerStart_button2 {
+    padding: 10px 24px;
+    border-radius: 4px;
+    background-color: #2563eb;
+    color: white;
+    border: 2px solid #2563eb;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.SportsCareerStart_button2:hover {
+    background-color: #ffff;
+    color: #2563eb;
+    transform: translateY(-2px);
+    
+}
+
+.SportsCareerStart_button2 span {
+    margin-left: 4px;
+}
+
 .NewsUpdate_recent_image{
     width: 35%;
     display: flex;
