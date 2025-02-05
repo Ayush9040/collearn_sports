@@ -47,7 +47,11 @@ const NeedMoreHelp1 = () => {
 
         <div className={styles.buttons}>
           <button className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}>Talk to a Counsellor</button>
-          <button className={styles.secondaryButton}>Download Brochure</button>
+          <button className={styles.secondaryButton}>  <a
+                href="https://drive.google.com/drive/folders/1hXYDte2PeWFuvtfhon0gdTOmeoGmD2SJ?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >Download Brochure</a></button>
         </div>
 
         <div className={styles.logo}>

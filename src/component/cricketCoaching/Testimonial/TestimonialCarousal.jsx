@@ -47,7 +47,7 @@ const testimonials = [
     name: "OkechukwuJamal",
     title: "Nigeria Cricket Federation, Team Performance Analyst",
     feedback:
-      "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
+      "Finally, I am thrilled to share that I got certified as a Sports Analyst by Collearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank Collearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
     linkedin: "LinkedIn",
     linkedinURL: "https://www.linkedin.com/in/okechukwujamal/",
     profilePic: OkechukwuJamal,
@@ -67,7 +67,7 @@ const testimonials = [
     name: "Riddhi Kandoli",
     title: "Transnational Institute of Sports and Management",
     feedback:
-      "I would like to share my learning experience with CoLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
+      "I would like to share my learning experience with Collearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
     linkedin: "LinkedIn",
     profilePic: RiddhiKandoli,
     linkedinPic: LinkedinPicture,
@@ -94,7 +94,7 @@ const testimonials = [
     name: "Hemanth Rajkumar",
     title: "Sports Management Professional",
     feedback:
-      "I’m delighted to inform you that I successfully completed CoLearn’s Sports Analytics Course.",
+      "I’m delighted to inform you that I successfully completed Collearn's Sports Analytics Course.",
     linkedin: "LinkedIn",
     profilePic: HemanthRajkumar,
     linkedinPic: LinkedinPicture,
@@ -103,7 +103,7 @@ const testimonials = [
     name: "Chetan Raj",
     title: "Sports Event Management",
     feedback:
-      "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLearn.",
+      "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by Collearn.",
     linkedin: "LinkedIn",
     profilePic: ChetanRaj,
     linkedinPic: LinkedinPicture,
@@ -112,7 +112,7 @@ const testimonials = [
     name: "Roshan Suvarna",
     title: "Sports Analyst",
     feedback:
-      "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLearn.",
+      "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with Collearn.",
     linkedin: "LinkedIn",
     profilePic: RoshanSuvarna,
     linkedinPic: LinkedinPicture,
@@ -121,7 +121,7 @@ const testimonials = [
     name: "Aditya Kulyelekhar",
     title: "Assistant Editor - Sports India TV",
     feedback:
-      "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLearn.",
+      "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and Collearn.",
     linkedin: "LinkedIn",
     profilePic: AdityaKulyelekhar,
     linkedinPic: LinkedinPicture,
@@ -139,7 +139,7 @@ const testimonials = [
     name: "Pranav Khandele",
     title: "Sports Analyst",
     feedback:
-      "Last few months have been pretty exciting with CoLearn. Thanks to Gaurav Sundararaman and Rohan Shetty for their guidance.",
+      "Last few months have been pretty exciting with Collearn. Thanks to Gaurav Sundararaman and Rohan Shetty for their guidance.",
     linkedin: "LinkedIn",
     profilePic:PranavKhandele,
     linkedinPic: LinkedinPicture,

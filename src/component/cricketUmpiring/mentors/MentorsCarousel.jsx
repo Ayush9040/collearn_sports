@@ -100,6 +100,7 @@ const mentorsData = [
     title: "T20 International Cricket Umpire, Western Province Cricket Club",
     image: Sriharsha_Finland_2, // Replace with actual image path
   },
+  
   // {
   //   name: "Rica Roy",
   //   title: "Sports Editor, NDTV",
@@ -140,7 +141,7 @@ const MentorsCarousel = () => {
       <div className={styles.MentorsCarouselHeader}>
           <div>
               <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
-              <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
+              <h2 className={styles.titles}>Meet Your Expert Mentor{mentorsData.length >1 ? "s":null}</h2>
           </div>
           <div className={styles.controls}>
             <button onClick={handlePrev} className={styles.arrow}>

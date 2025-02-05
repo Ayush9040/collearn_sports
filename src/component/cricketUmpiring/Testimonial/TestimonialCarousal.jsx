@@ -50,7 +50,7 @@ const testimonials = [
     name: "Sagar Raghavendra",
     title: "Senior Analyst at Dell EMC",
     feedback:
-    "Hello sriharsha sir / CoLearn Team, It's was really amazing to be part of umpire course I really learnt a lot, being a differently able person I don't know if I get an opportunity or not but the course and my certificate and the colearn team made me more comfortable and gave me very good plat form. so thanks a lot for giving me this opportunity. ",
+    "Hello sriharsha sir / CoLLearn Team, It's was really amazing to be part of umpire course I really learnt a lot, being a differently able person I don't know if I get an opportunity or not but the course and my certificate and the CoLLearn team made me more comfortable and gave me very good plat form. so thanks a lot for giving me this opportunity. ",
     linkedin: "LinkedIn",
     linkedinURL: "https://www.linkedin.com/posts/sagar-raghavendra-76282969_hello-sriharsha-sir-colearn-team-its-activity-6738837895844630528-FRKI/",
     profilePic: Sagar_raghavendra,

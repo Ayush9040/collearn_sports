@@ -45,15 +45,15 @@ const faqData = [
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program spans six months. During this period, you'll have the opportunity to officiate in practical matches and even participate in practice matches at the Karnataka Institute of Cricket in Bangalore. Food and accommodation during your stay in Bangalore will be taken care of.",
+      "The mentorship program spans six months. During this period, you'll have the opportunity to officiate in practical matches and even participate in practice matches at the Karnataka Institute of Cricket in Bengaluru. Food and accommodation during your stay in Bengaluru will be taken care of.",
   },
   {
-    question: "What exams will I be prepared for during the mentorship program?",
+    question: "What exams will I be preparing for during the mentorship program ?",
     answer: "We will prepare you for various umpiring exams, including those conducted by the District, State Cricket Associations & BCCI in India, as well as international exams such as Cricket South Africa Level 1, 2, and 3 umpiring exams. Our goal is to equip you with the knowledge and skills needed to excel in umpiring at various levels."
   },
   {
     question:
-      " Is there a community or network of umpires I can be a part of?",
+      "Is there a community or network of umpires that I can be part of ? ",
     answer:
       "Yes, as a participant in our program, you'll become a part of a vibrant community of active umpires. This community actively discusses umpiring scenarios and delves into the 42 laws of cricket, fostering continuous learning and improvement.",
   },
@@ -67,13 +67,13 @@ const faqData = [
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you can pay the fee and register. ",
+      "To enroll in our program, you have to first appear for an online aptitude test and then clear the next round of personal interview with an Umpire. In the event of your selection our team will inform you about the further process.",
   },
   {
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide Certificate in collaboration with NSDC and collearn and our program provides you with the training and preparation needed to excel in umpiring. We offer guidance and mentorship to help you succeed in various umpiring exams, both at the state and international levels.",
+      "Yes, we do provide Certificate in collaboration with NSDC and Collearn and our program provides you with the training and preparation needed to excel in umpiring. We offer guidance and mentorship to help you succeed in various umpiring exams, both at the state and international levels.",
   },
   {
     question:

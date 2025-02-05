@@ -54,7 +54,8 @@ const Partners = () => {
   return (
     <>
     <div className={styles.Partners}>
-         <h5>CoLearn &apos;s Placement Partners</h5>
+         <h5>CoLLearn's alumni work at
+         </h5>
          <div className={styles.scrollWrapper}>
             <div className={styles.scrollingContent}>
             {partners.map((partner,index)=>(  <img key={index} src={partner.logo} alt={partner.name} className={styles.logo} />))}

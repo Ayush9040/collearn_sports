@@ -148,7 +148,7 @@
        bottom: unset !important;
        left: unset !important;
        right: unset !important;
-       width: auto !important;
+       /* width: auto !important; */
        position:unset !important;
        /* background: #02347D; */
        
@@ -156,6 +156,8 @@
   .swiperButtonNext,.swiperButtonPrev{
        border: 2px solid var(--Prussian-Blue);
        padding: 18px;
+       width: 44px;
+       height: 44px;
        border-radius:100%;
   }
 

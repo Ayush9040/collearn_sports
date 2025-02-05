@@ -31,7 +31,6 @@ const App=()=>{
          <Route path="/mentor" exact element={<Mentor />} />
          <Route path="/aboutUs" exact element={<About />} />
          <Route path="/cricketCoaching" exact element={<CricketCoaching />} />
-         <Route path="/cricketCoaching" exact element={<CricketCoaching />} />
          <Route path="/sportsCommentary" exact element={<SportsCommentary />} />
          <Route path="/eventManagement" exact element={<Event />} />
          <Route path="/socialMedia" exact element={<Media />} />
