@@ -147,6 +147,7 @@ const testimonials = [
     feedback:
       "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLLearn.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/roshan-suvarna_team-analytics-experience-activity-7042537153423097856-tzxw?utm_source=share&utm_medium=member_desktop",
     profilePic: RoshanSuvarna,
     linkedinPic: LinkedinPicture,
   },
@@ -156,6 +157,7 @@ const testimonials = [
     feedback:
       "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLLearn.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/aditya-kukalyekar-9a949b109_sportsanalytics-dataanalytics-cricket-activity-6807220902166630400-1wHc?utm_source=share&utm_medium=member_desktop",
     profilePic: AdityaKulyelekhar,
     linkedinPic: LinkedinPicture,
   },
@@ -165,6 +167,7 @@ const testimonials = [
     feedback:
       "I am glad to share that I have completed the course on Sports Analytics with Gaurav Sundararaman. I got a different perspective on how sports.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/kshitij-kumar-818b27158_sports-analytics-activity-6786987753776279552-NALs?utm_source=share&utm_medium=member_desktop",
     profilePic: KshitijKumar,
     linkedinPic: LinkedinPicture,
   },

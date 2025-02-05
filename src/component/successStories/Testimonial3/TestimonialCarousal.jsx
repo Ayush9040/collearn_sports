@@ -120,6 +120,7 @@ const testimonials = [
     feedback:
       "I am glad to share that I have completed Sports Analytics Course by Gaurav Sundararaman. The course structure was very interactive and hands-on assignments gave me insight.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/ashish-mehrotra-18797057_sportsanalytics-analytics-thankyou-activity-7042739373984858112-jWc-?utm_source=share&utm_medium=member_desktop",
     profilePic: AshishMehrotra,
     linkedinPic: LinkedinPicture,
   },
@@ -129,6 +130,7 @@ const testimonials = [
     feedback:
       "I’m delighted to inform you that I successfully completed CoLLearn’s Sports Analytics Course.",
     linkedin: "LinkedIn",
+    linkedinURL:"",
     profilePic: HemanthRajkumar,
     linkedinPic: LinkedinPicture,
   },
@@ -138,6 +140,7 @@ const testimonials = [
     feedback:
       "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLLearn.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/chetan-raj-90462922b_sports-analytics-course-activity-7046842355471056896-jL9U?utm_source=share&utm_medium=member_desktop",
     profilePic: ChetanRaj,
     linkedinPic: LinkedinPicture,
   },

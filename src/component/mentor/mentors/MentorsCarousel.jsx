@@ -133,7 +133,7 @@ const mentorsData = [
     title: "Former Indian cricketer | Team Director - South Delhi Superstarz",
     image: mentor_2,
     wikipedia: "Wikipedia",
-    wikipediaURL: "https://www.wikipedia.org/wiki/Sarandeep_Singh",
+    wikipediaURL: "https://en.wikipedia.org/wiki/Sarandeep_Singh",
     wikipediaPic: WikipediaPicture,
   },
   {
@@ -221,7 +221,7 @@ const mentorsData = [
     title: "Founder's Office - COO's Desk",
     image: mentor_13,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/aakash-d-k-385273202",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -229,7 +229,7 @@ const mentorsData = [
     title: "Senior Athlete Manager | Go Sports, ex-Vedanta Limited, Kalam Sports",
     image: mentor_14,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/anand-balakrishnan-97332723b",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -237,7 +237,7 @@ const mentorsData = [
     title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
     image: mentor_15,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/sayanta-sengupta-0970791b1",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -245,7 +245,7 @@ const mentorsData = [
     title: "ex-ESPN, Zee, ESPN STAR",
     image: mentor_16,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "inkedin.com/in/debayan-sen-2027532",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -253,7 +253,7 @@ const mentorsData = [
     title: "Ex HR head of Upgrad",
     image: mentor_17,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/susandsilva",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -261,7 +261,7 @@ const mentorsData = [
     title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",
     image: mentor_18, // Replace with actual image path
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/zoshuacolah",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -269,7 +269,7 @@ const mentorsData = [
     title: "Co-Founder, Fisto Sports",
     image: mentor_19, // Replace with actual image path
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/sabari85	",
     linkedinPic: LinkedinPicture,
   },
   // {
@@ -285,7 +285,7 @@ const mentorsData = [
     title: "Commentator | Presenter | Content Writer",
     image: mentor_21,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/liam-bain-682b84195",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -301,7 +301,7 @@ const mentorsData = [
     title: "Sports Analyst | Kadamba Technologies",
     image: mentor_23,
     linkedin: "LinkedIn",
-    linkedinURL: "https://www.linkedin.com/in/a-navateja-reddy-1644b2178/",
+    linkedinURL: "linkedin.com/in/a-navateja-reddy-1644b2178",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -309,7 +309,7 @@ const mentorsData = [
     title: "Sports Management Consultant | Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games ",
     image: mentor_24,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+     linkedinURL: "linkedin.com/in/ujjwal-bhalla-73a8418",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -317,7 +317,7 @@ const mentorsData = [
     title: "Commentator, Actor, Social Media influencer",
     image: mentor_25,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/a-navateja-reddy-1644b2178",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -325,7 +325,7 @@ const mentorsData = [
     title: "IFTWC, SportsCast India, All India Federation",
     image: mentor_26,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/vaswar-ghosh-0b78b71a8",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -333,7 +333,7 @@ const mentorsData = [
     title: "Voice commentator, Sports anchor, Text commentator",
     image: mentor_27,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "linkedin.com/in/nikkulkarni",
     linkedinPic: LinkedinPicture,
   },
   

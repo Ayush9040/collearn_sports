@@ -93,6 +93,7 @@ const testimonials = [
     feedback:
       "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/tanvi-takane-b5270843_cricket-analytics-certificate-data-insight-activity-7169674673956368384-X6JE?utm_source=share&utm_medium=member_desktop",
     profilePic: TanviTakane,
     linkedinPic: LinkedinPicture,
   },
@@ -102,6 +103,7 @@ const testimonials = [
     feedback:
       "I would like to share my learning experience with CoLLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/riddhi-kandoi-386a0b26a_i-would-like-to-share-my-learning-experience-activity-7048713803227615232-2Afl?utm_source=share&utm_medium=member_desktop",
     profilePic: RiddhiKandoli,
     linkedinPic: LinkedinPicture,
   },
@@ -111,6 +113,7 @@ const testimonials = [
     feedback:
       "2002: Sourav Ganguly waved his T-shirt from Lord’s balcony as Yuvraj Kaif and Yuvraj Singh scored match-breaking innings and helped India clinch the series against England.",
     linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/pratik-dash-b620b2144_sports-analytics-course-by-gaurav-sundararaman-activity-7096396609290170368--TTB?utm_source=share&utm_medium=member_desktop",
     profilePic: PratikDash,
     linkedinPic: LinkedinPicture,
   },

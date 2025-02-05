@@ -10,7 +10,8 @@
   min-height: 418px;
   text-align: center;
   align-items: center;
-  background: #eeece3;
+  /* background: #eeece3; */
+  background-color: #FFFFFF;
   padding: 80px 30px;
   display: flex;
     flex-direction: column;
