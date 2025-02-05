@@ -132,11 +132,11 @@ const AchievementCard = () => {
       <div className={styles.container}>
         <div className={styles.contentSection}>
           <h3 className={styles.subtitle}>Your Path to Success</h3>
-          <h2 className={styles.title}>What You &apos;ll Achieve</h2>
+          <h2 className={styles.title}>You 'll to You will</h2>
 
           <div className={styles.stats}>
             <div className={styles.statItem}>
-              <span className={styles.rating}>4.9 ★</span>
+              <span className={styles.rating}>4.9/5</span>
               <p>Company Rating</p>
             </div>
             <div className={styles.statItem}>

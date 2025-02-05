@@ -10,8 +10,8 @@ const faqData = [
       "Days: Monday to Friday . Timings: 10:00 AMto 5:00 PM[IST]. Mentorship & Placement Assistance Duration: 6 Months.",
   },
   {
-    question: "Will this course be Onile or On field ?",
-    answer: "On-field training in Gurgaon. For candidates unable to attend physically, an online option can be provided.",
+    question: "Will this course be Online or On field ?",
+    answer: "On-field training would be conducted in Gurgaon. For candidates unable to attend physically, an online option can be provided.",
   },
   // {
   //   question: "Will the recordings of the sessions/classes be shared?",

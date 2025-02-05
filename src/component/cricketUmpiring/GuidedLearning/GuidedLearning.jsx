@@ -253,7 +253,7 @@ const GuidedLearning = () => {
             icon: realworldapp,
             title: "On-Field Umpiring Experience",
             description:
-              "Gain hands-on practice through our immersive program in Bangalore, where you work on live match scenarios and refine decision-making skills through real-world umpiring practice.",
+              "Gain hands-on practice through our immersive program in Bengaluru, where you work on live match scenarios and refine decision-making skills through real-world umpiring practice.",
           },
           {
             icon: career,

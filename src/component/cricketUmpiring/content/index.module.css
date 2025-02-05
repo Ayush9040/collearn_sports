@@ -127,6 +127,9 @@
   background-color: none;
 }
 
+.downloadBrochure{
+  all: unset;
+}
 .downloadButton {
   padding: 10px 20px;
   font-family: var(--font-figtree);

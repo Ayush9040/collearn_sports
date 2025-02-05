@@ -46,8 +46,7 @@ const CertificateSection = () => {
                   <img src={nsdc_imaginefuture} alt="NSDC Logo" className={styles.logo} />
                   <p className={styles.text}>
                     This course is recognized by the National Skill Development
-                    Corporation. You will receive a certificate cobranded by NSDC and
-                    Skill India on successful completion.
+                    Corporation. You will receive a certificate cobranded by NSDC Skill India and CoLLearn.
                     </p>
                 </div>
                  <div className={styles.leftparabutton}>
@@ -58,7 +57,7 @@ const CertificateSection = () => {
                           qualify for financial aid and secure your spot in the program.
                         </p>
                         <div className={styles.actions}>
-                          <button className={styles.getStartedButton}>Take Test</button>
+                          <button className={` ${styles.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Take Test</button>
                           <button className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>
                             Talk to a Counsellor
                           </button>

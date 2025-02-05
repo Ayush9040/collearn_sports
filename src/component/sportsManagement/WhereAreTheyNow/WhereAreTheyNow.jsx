@@ -41,7 +41,7 @@ import joy_sc from '../../../assets/joy_sc.jpg'
 const sliderData = [
   {
     name: "Apurva Popat",
-    course: "Sports Analytics Course",
+    course: "sports management program",
     company: "Inspire Institute of Sport",
     role: "Data Consultant",
     logo: company1,
@@ -59,7 +59,7 @@ const sliderData = [
     name: "Aakash D K",
     course: "Sports Analytics Course",
 
-    role: "COO - Founder’s Office",
+    role: "COO Desk - Founder's Office",
     logo: company3,
     image: alumini3,
   },
@@ -80,7 +80,7 @@ const sliderData = [
   {
     name: "Deep Gadhia",
     course: "Sports Analytics Course",
-    role: "Analyst",
+    role: "Editorial Analyst at Disney Star and ESPN Cricinfo",
     logo: company6,
     image: alumini6,
   },
@@ -162,7 +162,7 @@ const WhereAreTheyNow = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}>CoLLearn Alumni</h3>
+        <h3 className={styles.subheading}>Collearn's Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
           {/* <div className={styles.slider}>

@@ -38,7 +38,7 @@ const SportsCareerStart=(props)=>{
         <p>Ready to transform your passion for sports into a successful career? Join our expert-led courses and gain the skills you need to excel in the sports industry.
              Start your journey today!</p>
              <div className={style.SportsCareerStart_button}>
-                <button  className={style.SportsCareerStart_button1}>Get Started!</button>
+                <button  className={`${style.SportsCareerStart_button1} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Get Started!</button>
                 <button  className={`${style.SportsCareerStart_button2} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
              </div>
         </div>

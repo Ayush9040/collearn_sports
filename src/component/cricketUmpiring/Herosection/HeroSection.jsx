@@ -3,7 +3,7 @@ import style from './index.module.css'
 const HeroSection1 = () => {
 
   const addClassToButton = () => {
-          const button = document.querySelector(`.${styles.downloadButton}`); 
+          const button = document.querySelector(`.${style.downloadButton}`); 
       
           let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
             widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
@@ -40,8 +40,8 @@ const HeroSection1 = () => {
           courses and gain the skills you need to excel in the sports industry. Start your journey
           today!
           </p>
-        <div className={style.hero_buttons}>
-          <button className={style.btn_primary}>Get Started!</button>
+        <div className={` ${style.hero_buttons} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}>
+          <button className={style.btn_primary} onClick={addClassToButton}>Get Started!</button>
           <button className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
         </div>
       </div>

@@ -196,7 +196,7 @@ const MentorsCarousel = () => {
                                 className={styles.linkedinPic}
                               />
                               <a
-                                href={mentor.linkedinURL}
+                                href={mentor?.linkedinURL}
                                 className={styles.linkedin}
                                 target="_blank"
                                 rel="noopener noreferrer"
