@@ -139,7 +139,7 @@ html {
   display: flex;
   gap: 4rem;
   width: max-content;
-  animation: scroll 50s linear infinite;
+  animation: scroll 48s linear infinite;
 }
 
 .scrollingContent::after {
