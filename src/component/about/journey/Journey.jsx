@@ -77,17 +77,28 @@ const Journey = () => {
                         <p className={styles.data_title}>2024: Accreditation from Ministry of Government India</p>
                         <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
-                            <p className={styles.data_desc}>CoLLearn founder Srishty Jain is proud to be a winner of the 40under40 list by BW Education and BW Businessworld, celebrating our innovation and transformative impact in the education sector.</p>
+                            <p className={styles.data_desc}>CoLLearn became the only sports company to receive accreditation from the National Skill Development Corporation (NSDC) under the Ministry of Government India.</p>
                         </div>
                         <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
-                            <p className={styles.data_desc}>CoLLearn became the only sports company to receive accreditation from the National Skill Development Corporation (NSDC) under the Ministry of Government India.</p>
+                            <p className={styles.data_desc}>CoLLearn founder Srishty Jain is proud to be a winner of the 40under40 list by BW Education and BW Businessworld, celebrating our innovation and transformative impact in the education sector.</p>
                         </div>
                     </div>
                 </div>
 
-
-                
+                <div className={styles.sixth_container}>
+                    <div className={styles.data_wrapper}>
+                        <p className={styles.data_title}>2025 Has Just Started...</p>
+                        <div className={styles.rocket_text_wrapper}>
+                            <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
+                            <p className={styles.data_desc}>Partnered with Infosys Springfield for launching Sports Internship Program - Digital Technologies and their Adoption in Sports, training 500+ sports enthusiasts.</p>
+                        </div>
+                        <div className={styles.rocket_text_wrapper}>
+                            <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
+                            <p className={styles.data_desc}>CoLLearn and ITM Rosapark joined forces to launch a Sports Management Program, introducing ITM's Future-TECH 'Mentoring Sports Management and ITM Thrust as & CoLLearn.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     )

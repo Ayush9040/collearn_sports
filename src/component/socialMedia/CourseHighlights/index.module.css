@@ -154,8 +154,8 @@ ul li::marker {
   left: 50px;
 }
 
-.show-more-button:hover {
-  background-color: #e9e9e9;
+.showMoreButton:hover {
+  color: #1c2131;
 }
 
 .collapsed {

@@ -174,7 +174,6 @@
 } */
 
 
-
 .container {
   width: 100%;
   height: max-content;
@@ -243,6 +242,16 @@
 .tabButton.active {
   background: rgba(2, 52, 125, 1);
   color: rgba(255, 255, 255, 1);
+}
+.tabButton.active:hover {
+  background: rgba(2, 52, 125, 1);
+  color: rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+}
+
+.tabButton:hover{
+  background-color: rgba(247, 249, 250, 1);
+  transform: scale(1.05);
 }
 
 .content {
