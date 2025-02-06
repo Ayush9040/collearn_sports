@@ -179,7 +179,6 @@
   border-radius: 4px;
   cursor: pointer;
 }
-
 .joinButton {
   width: fit-content;
   height: 48px;
@@ -202,6 +201,10 @@
   justify-content: center; */
 }
 
+.joinButton:hover {
+  background-color: #3a65b2; /* Change the background on hover */
+  transform: scale(1.05);
+}
 .downloadButton {
   width: 194px;
   /* width: fit-content; */
@@ -223,6 +226,13 @@
   align-items: center;
   justify-content: center; */
 }
+
+.downloadButton:hover {
+  background-color: #ffff; /* Change the background on hover */
+  transform: scale(1.05);
+}
+
+
 
 @media (min-width: 1300px) and (max-width: 1420px) {
   /* .title{

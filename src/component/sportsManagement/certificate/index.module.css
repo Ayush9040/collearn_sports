@@ -109,6 +109,7 @@
   gap: 24px;
 }
 
+
 .getStartedButton {
   font-family: var(--font-figtree);
   font-size: 16px;
@@ -129,7 +130,8 @@
 }
 
 .getStartedButton:hover {
-  background-color: none;
+  background-color: #3a65b2; /* Change the background on hover */
+  transform: scale(1.05);
 
 }
 
@@ -153,7 +155,8 @@
 }
 
 .downloadButton:hover {
-  background-color: none;
+  background-color: rgba(255, 255, 255, 1) ; /* Change the background on hover */
+  transform: scale(1.05);
 }
 
 .imageSection {
