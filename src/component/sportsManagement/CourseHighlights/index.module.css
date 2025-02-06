@@ -108,10 +108,11 @@ ul li::marker {
 }
 
 .image {
-  width: 521px;
-        height: 669px;
-        margin-top: 50px;
-        margin-left: 39px;
+  width: 513px;
+  height: 513px;
+  margin-top: 140px;
+  margin-left: 38px;
+  border-radius: 20px;
 }
 
 .accordionContainer {
@@ -147,15 +148,14 @@ ul li::marker {
   font-family: var(--font-figtree);
   position: relative;
   left: 30px;
-  cursor: pointer;
 }
 .icon {
   position: relative;
   left: 50px;
 }
 
-.show-more-button:hover {
-  background-color: #e9e9e9;
+.showMoreButton:hover {
+  color: #1c2131;
 }
 
 .collapsed {
@@ -167,6 +167,7 @@ ul li::marker {
   height: 640px;
   transition: height 0.3s ease-in-out;
 }
+
 
 
 @media (min-width: 1350px) and (max-width: 1380px) {

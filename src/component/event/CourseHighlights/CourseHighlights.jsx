@@ -138,7 +138,7 @@ const AchievementCard = () => {
 
           <div className={styles.stats}>
             <div className={styles.statItem}>
-              <span className={styles.rating}>4.9 ★</span>
+              <span className={styles.rating}>4.9/5</span>
               <p>Course Rating</p>
             </div>
             <div className={styles.statItem}>
