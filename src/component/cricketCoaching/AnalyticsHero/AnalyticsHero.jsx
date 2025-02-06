@@ -113,13 +113,17 @@ const AnalyticsHero1 = () => {
           </div>
         </div>
 
-        <a href="#ourmentors">
+        {/* <a href="#ourmentors" className="mentorHover">
+          </a> */}
+          
           <img
-            className={styles.mentorImage}
             src={cricket_coach_1}
             alt="Gaurav Sundararaman"
+            className={`${styles.mentorImage} cursor`}
+            onClick={() => {
+              document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
+            }}
           />
-        </a>
       </div>
     </div>
   );

@@ -1,4 +1,3 @@
-
 import styles from "./index.module.css";
 import live from "../../../assets/live.svg";
 import mentorship from "../../../assets/mentorship.svg";
@@ -6,13 +5,12 @@ import certificate from "../../../assets/certificateicon.svg";
 import nsdc from "../../../assets/nsdc_imagine future.svg";
 import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
-import mentor_logo_2 from "../../../assets/mentor_logo_2.png"
-import mentor_b_2 from '../../../assets/mentor_b_2.svg'
+import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
+import mentor_b_2 from "../../../assets/mentor_b_2.svg";
 
 const AnalyticsHero1 = () => {
-
   const addClassToButton = () => {
-    const button = document.querySelector(`.${styles.joinButton}`); 
+    const button = document.querySelector(`.${styles.joinButton}`);
 
     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
       widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
@@ -24,12 +22,14 @@ const AnalyticsHero1 = () => {
       buttonbgColor: "#4c79dc", // Button background color
       buttonTextColor: "#FFF", // Button text color
       //referrer: "http://localhost:8000" // Update to match your domain or localhost URL
-  });
+    });
 
-  var s=document.createElement("script"); 
-s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
-document.body.appendChild(s); 
-    
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
+    document.body.appendChild(s);
+
     // Select the button using its class
     // if (button) {
     //   button.classList.add("npfWidget-fa8d07853144ca84bf26c589c41b9a9f"); // Add the specified class
@@ -42,8 +42,7 @@ document.body.appendChild(s);
 
   return (
     <div className={styles.container}>
-
-        {/* <div className={styles.boxContent}>
+      {/* <div className={styles.boxContent}>
           <p className={styles.registerline}>
             <span className={styles.desktopView}>
               <span className={styles.registerline_smalldevice}>
@@ -53,59 +52,77 @@ document.body.appendChild(s);
             </span>
           </p>
         </div> */}
-        <div className={styles.container_analytics}>
-                <div className={styles.analytics_left_side}>
-                    <h2 className={styles.title}>
-                          India’s Ultimate Live Sports Journalism Training Program
-                        </h2>
+      <div className={styles.container_analytics}>
+        <div className={styles.analytics_left_side}>
+          <h2 className={styles.title}>
+            India’s Ultimate Live Sports Journalism Training Program
+          </h2>
 
-                      <ul className={styles.features}>
-                          <li>
-                            <img src={live} alt="Live Sessions Icon" className={styles.icon} />
-                            Over 16 LIVE Sessions for Hands-on Learning
-                          </li>
-                          <li>
-                      <img src={mentorship} alt="Mentorship Icon" className={styles.icon} />
-                      6 Months Mentorship and Placement Assistance
-                    </li>
-                    <li>
-                      <img
-                        src={certificate}
-                        alt="Certificate Icon"
-                        className={styles.icon}
-                      />
-                      Signed Certificate Endorsed by NSDC and CoLLearn
-                    </li>
-                  </ul>
+          <ul className={styles.features}>
+            <li>
+              <img
+                src={live}
+                alt="Live Sessions Icon"
+                className={styles.icon}
+              />
+              Over 16 LIVE Sessions for Hands-on Learning
+            </li>
+            <li>
+              <img
+                src={mentorship}
+                alt="Mentorship Icon"
+                className={styles.icon}
+              />
+              6 Months Mentorship and Placement Assistance
+            </li>
+            <li>
+              <img
+                src={certificate}
+                alt="Certificate Icon"
+                className={styles.icon}
+              />
+              Joint Certificate Endorsed by NSDC and CoLLearn
+            </li>
+          </ul>
 
-                  <div className={styles.actions}>
-                    <button className={`${styles.joinButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Join the Program</button>
-                    <button className={styles.downloadButton}>Download Brochure</button>
-                  </div> 
+          <div className={styles.actions}>
+            <button
+              className={`${styles.joinButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+              onClick={addClassToButton}
+            >
+              Join the Program
+            </button>
+            <button className={styles.downloadButton}>
+              <a
+                href="https://drive.google.com/drive/folders/1hJdfmR5Gov6YQ5oc_oBNLSkmfu_hriOR?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >
+                Download Brochure
+              </a>
+            </button>
+          </div>
 
+          <div className={styles.certificate}>
+            <img src={nsdc} alt="NSDC Logo" />
+            <p className={styles.nsdcpara}>
+              This course is recognized by the National Skill Development
+              Corporation. You will receive a certificate cobranded by NSDC and
+              Skill India on successful completion.
+            </p>
+          </div>
+        </div>
 
+        <img
+          className={`${styles.mentorImage} cursor`}
+          onClick={() => {
+            document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
+          }}
+          src={mentor_b_2}
+          alt="Gaurav Sundararaman"
+        />{" "}
 
-                  <div className={styles.certificate}>
-                    <img src={nsdc} alt="NSDC Logo" />
-                    <p className={styles.nsdcpara}>
-                      This course is recognized by the National Skill Development
-                      Corporation. You will receive a certificate cobranded by NSDC and
-                      Skill India on successful completion.
-                    </p>
-                  </div>
-
-
-                  
-              </div>
-                
-
-          <img
-                  className={styles.mentorImage}
-                  src={mentor_b_2}
-                  alt="Gaurav Sundararaman"
-                />  
-
-                {/* <div className={styles.mentorPhoto}>
+        {/* <div className={styles.mentorPhoto}>
                   <div className={styles.img_wrapper}>
                     <img src={Sayanta_Sengupta} />
                   </div>
@@ -117,12 +134,9 @@ document.body.appendChild(s);
                     <img src={mentor_logo_2} />
                   </div>
                 </div> */}
-       </div>
-  </div>
-  )};
-
+      </div>
+    </div>
+  );
+};
 
 export default AnalyticsHero1;
-
-
-

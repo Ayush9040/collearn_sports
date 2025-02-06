@@ -15,7 +15,7 @@ const Curriculum = () => {
                 href="https://drive.google.com/drive/folders/1C5c1v0To8Z2J2RbmJKLHyB43ElqwC-LV?usp=sharing"
                 target="_blank"
                 className={'downloadBrochure'}
-              >Download Brouchure</a></button>
+              >Download Brochure</a></button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>

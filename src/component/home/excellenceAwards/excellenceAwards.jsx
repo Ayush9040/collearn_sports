@@ -75,7 +75,7 @@ const ExcellenceAwards = () => {
                 loading='lazy' 
                 alt='CompanyLogo'
               />
-              <p>{data.detail}</p>
+              <p className='line-clamp-2'>{data.detail}</p>
             </div>
           ))}
         </div>
@@ -88,7 +88,7 @@ const ExcellenceAwards = () => {
                 loading='lazy' 
                 alt='CompanyLogo'
               />
-              <p>{data.detail}</p>
+              <p className='line-clamp-2'>{data.detail}</p>
             </div>
           ))}
         </div>

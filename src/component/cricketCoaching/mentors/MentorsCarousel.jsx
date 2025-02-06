@@ -93,14 +93,17 @@ import abhay_mentor from '../../../assets/abhay_mentor.png'
 import sarandeep_mentor from '../../../assets/sarandeep_mentor.png'
 import sirsha_mentor from '../../../assets/sirsha_mentor.png'
 import LinkedinPicture   from '../../../assets/linkedin_logo.png'
-
+   
+// Gaurav Sundararaman        https://www.linkedin.com/in/gaurav-sundararaman-81b3295/
+// Susan D'Silva        linkedin.com/in/susandsilva
+      
 const mentorsData = [
   {
     name: "Abhay Sharma",
     title: "India U19 World Cup winning coach (2018), and a renowned coach for batting and fielding with National Cricket Academy.",
     image: abhay_mentor, // Replace with actual image path
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL:"https://en.wikipedia.org/wiki/Abhay_Sharma",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -108,7 +111,7 @@ const mentorsData = [
     title: "Former Indian cricketer, Team Director - South Delhi Superstarz in Delhi Premier league and Chief Mentor - Delhi Senior Men’s team.",
     image: sarandeep_mentor,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "https://en.wikipedia.org/wiki/Sarandeep_Singh",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -116,7 +119,7 @@ const mentorsData = [
     title: "Performance Analyst, SRH, ex-ESPN Cricinfo",
     image: mentor1,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: " http://linkedin.com/in/srisha-bhalle-raghavendra-4414a6b9",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -124,7 +127,7 @@ const mentorsData = [
     title: "Ex HR head of Upgrad",
     image: mentor3,
     linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+    linkedinURL: "https://www.linkedin.com/in/susandsilva/",
     linkedinPic: LinkedinPicture,
   },
   // {

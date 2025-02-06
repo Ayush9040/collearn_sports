@@ -41,7 +41,7 @@ const sliderData = [
   {
     name: "Anurag Banerjee",
     course: "Sports Commentary",
-    company: "All India Football federation",
+    company: "All India Football Federation",
     // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
     logo: logo_1_sc,
     image: Anurag_Banerjee,
@@ -49,7 +49,7 @@ const sliderData = [
   {
     name: "Joy Roy",
     course: "Sports Commentary",
-    company: "Indian deaf cricket",
+    company: "Indian Deaf Cricket",
     // role: "Content (Sports)",
     logo: logo_2_sc,
     image: joy_sc,

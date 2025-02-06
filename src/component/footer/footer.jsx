@@ -21,6 +21,9 @@ const Footer = () => {
   const handleFb = () => {
     window.open("https://www.facebook.com/TheCollearn/", "_blank");
   };
+  const handleLn = () => {
+    window.open("https://www.linkedin.com/company/collearn/", "_blank");
+  };
 
   const handleIn = () => {
     window.open("https://www.instagram.com/collearn/", "_blank");
@@ -83,6 +86,10 @@ const Footer = () => {
         {/* Facebook icon (with onClick handler) */}
         <span className={style.FacebookIcon} onClick={handleFb}>
           {icons.FacebookIcon}
+        </span>
+        {/* Facebook icon (with onClick handler) */}
+        <span className={style.LinkedInIcon} onClick={handleLn}>
+          {icons.LinkedInIcon}
         </span>
 
         {/* Instagram icon (with onClick handler) */}
