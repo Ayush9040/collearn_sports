@@ -1,63 +1,119 @@
 import styles from "./index.module.css";
 import icons from "../../../icons/icons";
 import { useState } from "react";
+// const Curriculum = () => {
+//   const [showmore, setshowmore] = useState(false);
+//   return (
+//     <div className={styles.container1}>
+//       <div className={styles.header_container}>
+//         <div>
+//           <h3 className={styles.subtitle}>Explore the Curriculum</h3>
+//           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
+//         </div>
+//         <div>
+//           <button className={styles.downloadbutton}>Download Brouchure</button>
+//         </div>
+//       </div>
+//       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
+//         <div className={styles.session1}>
+//           <h3 className={styles.sessionTitle}>Session 1</h3>
+//           <ul className={styles.lists}>
+//             <li className={styles.list}>Overview of Sports Management and Career Opportunities </li>
+//             <li className={styles.list}>Understanding the Sports Ecosystem</li>
+//             <li className={styles.list}>Role of a Sports Manager and Key Responsibilities </li>
+//             {/* <li className={styles.list}>Ethics and Governance in Sports Management </li> */}
+//           </ul>
+//           <h3 className={styles.sessionTitle}>Session 2</h3>
+
+//           <ul className={`${styles.lists} ${styles.colrepo}`}>
+//             <li className={styles.list}>Brand Building in Sports: Case Studies</li>
+//           </ul>
+//           <ul className={styles.lists}>
+//             <li className={`${styles.list} ${styles.newcolrepo}`}>
+//               Team Reports
+//             </li>
+
+//             <li className={styles.list}>
+//             Sponsorship Acquisition 
+//             </li>
+//             <li className={styles.list}>Social Media and Digital Marketing</li>
+//             <li className={styles.list}>Fan Engagement and Experience Management</li>
+//           </ul>
+//           <h3 className={styles.sessionTitle}>Session 3</h3>
+//           <ul className={styles.lists}>
+//             <li className={styles.list}>
+//             Planning and Logistics of Sporting Events
+//             </li>
+//             <li className={styles.list}>
+//             Venue and Facility Management
+//             </li>
+//             <li className={styles.list}>
+//             Marketing and Promoting Sporting Events 
+//             </li>
+//             <li className={styles.list}>
+//             Post-Event Evaluation and Reporting
+//             </li>
+//           </ul>
+//         </div>
+
+//         <div className={styles.session4}>
+//           {" "}
+//           <h3 className={styles.sessionTitle}>Session 4</h3>
+//           <ul className={styles.lists}>
+//             <li className={styles.list}>Financial Planning and Budgeting</li>
+//             <li className={styles.list}>Economic Impact of Major Sports Events</li>
+//             <li className={styles.list}>Understanding Player Contracts, Transfers</li>
+//             <li className={styles.list}>Risk Management and Legal Considerations</li>
+//           </ul>
+//         </div>
+
+
 const Curriculum = () => {
   const [showmore, setshowmore] = useState(false);
+  
   return (
     <div className={styles.container1}>
       <div className={styles.header_container}>
         <div>
           <h3 className={styles.subtitle}>Explore the Curriculum</h3>
-          <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
+          <h2 className={styles.title}>Comprehensive, Hands-on Learning</h2>
         </div>
         <div>
           <button className={styles.downloadbutton}>Download Brouchure</button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
-        <div className={styles.session1}>
+        {/* First Column */}
+        <div className={styles["session-column"]}>
           <h3 className={styles.sessionTitle}>Session 1</h3>
           <ul className={styles.lists}>
-            <li className={styles.list}>Overview of Sports Management and Career Opportunities </li>
+            <li className={styles.list}>Overview of Sports Management and Career Opportunities</li>
             <li className={styles.list}>Understanding the Sports Ecosystem</li>
-            <li className={styles.list}>Role of a Sports Manager and Key Responsibilities </li>
-            {/* <li className={styles.list}>Ethics and Governance in Sports Management </li> */}
-          </ul>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
-
-          <ul className={`${styles.lists} ${styles.colrepo}`}>
-            <li className={styles.list}>Brand Building in Sports: Case Studies</li>
-          </ul>
-          <ul className={styles.lists}>
-            <li className={`${styles.list} ${styles.newcolrepo}`}>
-              Team Reports
-            </li>
-
-            <li className={styles.list}>
-            Sponsorship Acquisition 
-            </li>
-            <li className={styles.list}>Social Media and Digital Marketing</li>
-            <li className={styles.list}>Fan Engagement and Experience Management</li>
-          </ul>
-          <h3 className={styles.sessionTitle}>Session 3</h3>
-          <ul className={styles.lists}>
-            <li className={styles.list}>
-            Planning and Logistics of Sporting Events
-            </li>
-            <li className={styles.list}>
-            Venue and Facility Management
-            </li>
-            <li className={styles.list}>
-            Marketing and Promoting Sporting Events 
-            </li>
-            <li className={styles.list}>
-            Post-Event Evaluation and Reporting
-            </li>
+            <li className={styles.list}>Role of a Sports Manager and Key Responsibilities</li>
           </ul>
         </div>
 
-        <div className={styles.session4}>
-          {" "}
+        {/* Second Column */}
+        <div className={styles["session-column"]}>
+          <h3 className={styles.sessionTitle}>Session 2</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>Brand Building in Sports: Case Studies</li>
+            <li className={styles.list}>Sponsorship Acquisition</li>
+            <li className={styles.list}>Social Media and Digital Marketing</li>
+            <li className={styles.list}>Fan Engagement and Experience Management</li>
+          </ul>
+
+          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>Planning and Logistics of Sporting Events</li>
+            <li className={styles.list}>Venue and Facility Management</li>
+            <li className={styles.list}>Marketing and Promoting Sporting Events</li>
+            <li className={styles.list}>Post-Event Evaluation and Reporting</li>
+          </ul>
+        </div>
+
+        {/* Third Column */}
+        <div className={styles["session-column"]}>
           <h3 className={styles.sessionTitle}>Session 4</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Financial Planning and Budgeting</li>
