@@ -139,7 +139,7 @@ html {
   display: flex;
   gap: 4rem;
   width: max-content;
-  animation: scroll 48s linear infinite;
+  animation: scroll 30s linear infinite;
 }
 
 .scrollingContent::after {
@@ -151,6 +151,7 @@ html {
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-50%);
   }
@@ -160,6 +161,7 @@ html {
   object-fit: contain;
   max-height: 80px;
   display: block;
+  max-width: 80px;
 }
 
 
@@ -167,5 +169,71 @@ html {
   overflow: hidden;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
+}
+
+.ExcellenceAwards {
+  background-color: var(--Alabaster);
+  padding: 80px 124px;
+}
+
+.ExcellenceAwards>.container {
+  margin-top: 24px;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 345px));
+  justify-content: center;
+}
+
+.ExcellenceAwards h5 {
+  width: fit-content;
+  font-family: var(--font-urbanist);
+  font-size: var(--font-subheader);
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+}
+
+.ExcellenceAwards h4 {
+  width: fit-content;
+  font-family: var(--font-urbanist);
+  font-size: var(--section-title);
+  font-weight: 700;
+  line-height: 50px;
+  text-align: left;
+}
+
+.ExcellenceAwards_card img {
+  width: 50px;
+}
+
+.ExcellenceAwards_card {
+  display: flex;
+  gap: 1rem;
+  background-color: var(--White);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--White-Smoke);
+  min-height: calc(78px + 32px);
+  max-width: 345px;
+}
+
+.ExcellenceAwards_card p {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-bodytext);
+  font-weight: 500;
+  line-height: 26px;
+  text-align: left;
+}
+
+@media (max-width:1204px) {
+  .ExcellenceAwards {
+    padding: 4rem 30px;
+  }
+
+  .rectangularbox,
+  ._rectangularbox_1bel3_27,._rectangularbox_o3qyy_27 {
+    overflow: hidden !important;
+  }
+
 }

@@ -56,6 +56,9 @@
       height: fit-content;
   }
 } */
+.scrollingContent {
+  animation: scroll 5s linear infinite !important;
+}
 
 .Partners {
   width: 100%;
