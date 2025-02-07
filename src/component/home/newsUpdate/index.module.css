@@ -219,7 +219,7 @@
         width: 270px;
         height: 100%;
         /* clip-path: circle(46.3% at 52% 59%); */
-        
+        object-fit: cover;
         clip-path: circle(46.3% at 52% 59%);
         -webkit-clip-path: circle(46.3% at 52% 59%); 
    }

@@ -1,4 +1,7 @@
-
+.d_flex{
+    display: flex;
+    align-items: center;
+}
 .CollearnFooter_container{
     display: flex;
     gap: 100px;

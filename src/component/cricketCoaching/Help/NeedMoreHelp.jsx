@@ -42,13 +42,17 @@ const NeedMoreHelp1 = () => {
      
         <h2 className={styles.title}>Need More Help?</h2>
         <p className={styles.description}>
-          Dive deeper into our Sports Analytics course by downloading the brochure or
+          Dive deeper into our Cricket Coach course by downloading the brochure or
           talking to our counsellor.
         </p>
 
         <div className={styles.buttons}>
           <button className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
-          <button className={styles.secondaryButton}>Download Brochure</button>
+          <button className={styles.secondaryButton}><a
+                href="https://drive.google.com/drive/folders/1hjx_CWG4KfwWuG8valudoWcPYh0T2gBw?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >Download Brochure</a></button>
         </div>
 
         <div className={styles.logo}>

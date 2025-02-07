@@ -34,8 +34,8 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "GauravShinkar",
-    title: "Rise Worldwide, Senior Data Analyst",
+    name: "Gaurav Shinkar",
+    title: "Rise Worldwide, Senior Data Analyst - sports",
     feedback:
     "I am glad to share that I have successfully completed the course on Sports Analytics under the guidance of Gaurav Sundararaman, Senior Data Analyst at ESPN. This comprehensive course was designed to provide in-depth knowledge of the sports industry, focusing on key analytical frameworks and crucial factors to consider when studying the field. The assignments were structured to replicate real-world scenarios, enabling me to gain practical insights into Sports Analytics, which made the learning process thrilling and enriching.The mentorship provided was exceptional, and I am especially thankful to Gaurav Sundararaman for his expertise and Srishty Jain for her guidance in exploring job opportunities and building a professional network in the sports industry. This course has enhanced my skills and prepared me for better opportunities in this field.",
     linkedin: "LinkedIn",
@@ -56,7 +56,7 @@ const testimonials = [
     
   {
     name: "Tanvi Takane",
-    title: "KheloMore Tukrani, Sports Analyst",
+    title: "Performance Analyst - Kolhapur Tuskers",
     feedback:
       "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
     linkedin: "LinkedIn",

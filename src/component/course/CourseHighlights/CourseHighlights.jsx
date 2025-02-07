@@ -112,7 +112,7 @@ const AchievementCard = () => {
   const accordionData = [
     "Interactive Learning: Hands-on projects and assignments with Kadamba Technologies and Ludimos B.V.",
     "Data Management: Master data lifecycle, collection, and management in sports.",
-    "Performance Analytics: Analyze performance across cricket, tennis, and football using key performance indicators (KPIs).",
+    "Performance Analytics: Analyze performance across cricket, tennis, and football using Key Performance Indicators (KPIs).",
     "Data Insights & Visualization: Learn to interpret data, generate insights, and present them to sports stakeholders.",
     "Real-World Case Study: Work on a detailed case study led by Madan Raj, CEO of Ludimos, analyzing match footage and generating reports.",
     "Career Opportunities: Explore job roles, global opportunities, and insights into the Indian sports analytics market.",
@@ -129,11 +129,11 @@ const AchievementCard = () => {
       <div className={styles.container}>
         <div className={styles.contentSection}>
           <h3 className={styles.subtitle}>Your Path to Success</h3>
-          <h2 className={styles.title}>What You will Achieve</h2>
+          <h2 className={styles.title}>You 'll to You will</h2>
 
           <div className={styles.stats}>
             <div className={styles.statItem}>
-              <span className={styles.rating}>4.9 ★</span>
+              <span className={styles.rating}>4.9 /5</span>
               <p>Program Rating</p>
             </div>
             <div className={styles.statItem}>
@@ -145,7 +145,7 @@ const AchievementCard = () => {
               <p>Hours of Live Classes</p>
             </div>
             <div className={styles.statItem}>
-              <span className={styles.rating}>250+</span>
+              <span className={styles.rating}>150+</span>
               <p>Hiring Partners</p>
             </div>
             <div className={styles.statItem}>

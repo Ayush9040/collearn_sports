@@ -12,8 +12,8 @@ import ExcellenceAwards from '../../component/home/excellenceAwards/excellenceAw
 import HeroSectionSwiper from '../../component/home/HeroSectionSwiper/HeroSectionSwiper';
 const HomeLayout=()=>{
     const liveWebinarData={
-        event:'Live Webinar Update',
-        header:'Join our free webinar live with Harsha Bhogle',
+        event:'Webinar Update',
+        header:'Join our free webinar with Harsha Bhogle',
         topic:'Learn to analyze the art of live commentary with the man himself !',
         butonname:'Register Now',
         introimg:Harsha_bhogle,
@@ -24,9 +24,9 @@ const HomeLayout=()=>{
        <HeroSectionSwiper />
        <AlumniWorkAreas />
        <CareerPlan/>
-       <LiveWebinarIntro {...liveWebinarData}/>
+       {/* <LiveWebinarIntro {...liveWebinarData}/> */}
        <ExpertsInAction/>
-        <NewsUpdate/>
+        {/* <NewsUpdate/> */}
         <WhatAreTheyNow/>
         <StoriesOfSuccess/>
         <ExcellenceAwards/>

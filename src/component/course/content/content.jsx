@@ -53,7 +53,16 @@ const Content1 = () => {
         <div className={style.last_container}>
           <div className={style.actions}>
             <button className={style.getStartedButton}>Get Started</button>
-            <button className={style.downloadButton}>Download Brochure</button>
+            <button className={style.downloadButton}>
+              {" "}
+              <a
+                href="https://drive.google.com/drive/folders/1hXYDte2PeWFuvtfhon0gdTOmeoGmD2SJ?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >
+                Download Brochure
+              </a>
+            </button>
           </div>
 
           <div className={style.company3}>

@@ -41,7 +41,7 @@ import styles from "./index.module.css";
 
 const LiveSessions1 = () => {
   const sessionData = [
-    "Why Sports Analytics? Passion or Compulsion",
+    "Why Sports Management? Passion or Compulsion",
     "Application of Performance Analytics in Sports",
     "Data Lifecycle and Management",
   ];

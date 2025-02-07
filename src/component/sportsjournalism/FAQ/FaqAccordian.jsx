@@ -75,7 +75,7 @@ const faqData = [
     question:
       "Are there any scholarships available?",
     answer:
-      "Yes, we provide scholarships based on your performance in the Selection process. We also offer flexible payment options in the form of EMIs.",
+      "Yes, we provide scholarships based on your performance in the selection process. We also offer flexible payment options in the form of EMIs.",
   },
   {
     question:

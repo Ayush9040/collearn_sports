@@ -11,19 +11,23 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brouchure</button>
+          <button className={styles.downloadbutton}> <a
+                href="https://drive.google.com/drive/folders/1hJdfmR5Gov6YQ5oc_oBNLSkmfu_hriOR?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >Download Brochure</a></button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
         <div className={styles.session1}>
-          <h3 className={styles.sessionTitle}>Session 1</h3>
+          <h3 className={styles.sessionTitle}>Module 1</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Overview of Sports Journalism</li>
             <li className={styles.list}>Why should one be a Sports Journalist</li>
             <li className={styles.list}>Examples of good Sports Journalists</li>
             {/* <li className={styles.list}>Data Visualization</li> */}
           </ul>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
+          <h3 className={styles.sessionTitle}>Module 2</h3>
 
           <ul className={`${styles.lists} ${styles.colrepo}`}>
             <li className={styles.list}>Basics of News Writing and Reporting</li>
@@ -40,7 +44,7 @@ const Curriculum = () => {
             <li className={styles.list}>Case study</li>
             <li className={styles.list}>Practical assignment in class</li>
           </ul>
-          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <h3 className={styles.sessionTitle}>Module 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>
             Live tweeting from stadiums for teams
@@ -59,7 +63,7 @@ const Curriculum = () => {
 
         <div className={styles.session4}>
           {" "}
-          <h3 className={styles.sessionTitle}>Session 4</h3>
+          <h3 className={styles.sessionTitle}>Module 4</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Basics of Mobile Journalism</li>
             <li className={styles.list}>Sensationalism in Journalism</li>

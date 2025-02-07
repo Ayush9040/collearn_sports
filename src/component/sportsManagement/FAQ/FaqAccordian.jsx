@@ -36,7 +36,7 @@ Mentorship & Placement Assistance Duration: 6 Months (post classes). Also includ
     question:
       "Will I be getting any certificate after the completion of course and project?",
     answer:
-      "OYes, you will be getting the Certificate of Completion endorsed by IITM Pravartak and CoLLearn after attending the course.",
+      "Yes, you will be getting the Certificate of Completion endorsed by IITM Pravartak and CoLLearn after attending the course.",
   },
   {
     question:

@@ -1012,7 +1012,7 @@
        bottom: unset !important;
        left: unset !important;
        right: unset !important;
-       width: auto !important;
+       /* width: auto !important; */
        position:unset !important;
        
   }
@@ -1020,6 +1020,8 @@
        border: 2px solid var(--Prussian-Blue);
        padding: 18px;
        border-radius:100%;
+       width: 44px;
+       height: 44px;
   }
 
  .swiperButtonNext::after,.swiperButtonPrev::after{

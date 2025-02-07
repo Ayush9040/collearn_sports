@@ -82,7 +82,11 @@ document.body.appendChild(s);
 
                   <div className={styles.actions}>
                     <button className={`${styles.joinButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Join the Program</button>
-                    <button className={styles.downloadButton}>Download Brochure</button>
+                    <button className={styles.downloadButton}><a
+                href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
+                target="_blank"
+                className={'downloadBrochure'}
+              >Download Brochure</a></button>
                   </div> 
 
 

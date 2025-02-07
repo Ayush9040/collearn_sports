@@ -103,19 +103,19 @@ const mentorsData = [
     title: "Sports Presenter & Commentator | Worked with ICC, Star Sports, and Pro Kabaddi ",
     image: Roshan_sc, // Replace with actual image path
   },
-  {
-    name: "Anmol",
-    title: "EssentiallySports, Moto GP",
-    image: Anmol_1,
-  },
+  // {
+  //   name: "Anmol",
+  //   title: "EssentiallySports, Moto GP",
+  //   image: Anmol_1,
+  // },
   {
     name: "Nikhil Kulkarni",
-    title: "Voice commentator, Sports anchor, Text commentator",
+    title: "Voice Commentator, Sports Anchor, Text Commentator",
     image: Nikhil_1,
   },
   {
     name: "Debayan Sen",
-    title: "ex-ESPN, Zee, ESPN STAR",
+    title: "ex-ESPN, Zee, ESPN star",
     image: Debayan_1,
   },
   // {

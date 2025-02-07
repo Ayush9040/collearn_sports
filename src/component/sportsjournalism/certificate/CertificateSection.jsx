@@ -58,7 +58,7 @@ document.body.appendChild(s);
                           qualify for financial aid and secure your spot in the program.
                         </p>
                         <div className={styles.actions}>
-                          <button className={styles.getStartedButton}>Take Test</button>
+                          <button className={` ${styles.getStartedButton}  npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Take Test</button>
                           <button className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>
                             Talk to a Counsellor
                           </button>

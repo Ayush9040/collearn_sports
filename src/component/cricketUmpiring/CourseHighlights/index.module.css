@@ -108,8 +108,9 @@ ul li::marker {
 }
 
 .image {
-  width: 513px;
-  height: 513px;
+  /* width: 513px;
+  height: 513px; */
+  width: 100%;
   margin-top: 140px;
   margin-left: 38px;
   border-radius: 20px;

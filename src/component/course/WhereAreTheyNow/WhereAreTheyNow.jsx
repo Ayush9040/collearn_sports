@@ -48,7 +48,7 @@ const sliderData = [
     name: "Aakash D K",
     course: "Sports Analytics Course",
 
-    role: "COO - Founder’s Office",
+    role: "COO Desk - Founder's Office",
     logo: company3,
     image: alumini3,
   },
@@ -69,7 +69,7 @@ const sliderData = [
   {
     name: "Deep Gadhia",
     course: "Sports Analytics Course",
-    role: "Analyst",
+    role: "Editorial Analyst at Disney Star and ESPN Cricinfo",
     logo: company6,
     image: alumini6,
   },

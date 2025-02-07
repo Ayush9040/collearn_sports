@@ -11,19 +11,23 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brouchure</button>
+          <button className={styles.downloadbutton}> <a
+                href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
+                target="_blank"
+                className={'downloadBrochure'}
+              >Download Brochure</a></button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
         <div className={styles.session1}>
-          <h3 className={styles.sessionTitle}>Session 1</h3>
+          <h3 className={styles.sessionTitle}>Module 1</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Introduction to LIVE Sports Commentary and Presenting</li>
             <li className={styles.list}>Identifying and developing the skillsets for a successful Sports Broadcaster</li>
             {/* <li className={styles.list}>Examples of good Sports Journalists</li> */}
             {/* <li className={styles.list}>Data Visualization</li> */}
           </ul>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
+          <h3 className={styles.sessionTitle}>Module 2</h3>
 
           <ul className={`${styles.lists} ${styles.colrepo}`}>
             <li className={styles.list}>Unraveling the secrets of LIVE 'Play-by-Play Commentary'</li>
@@ -40,7 +44,7 @@ const Curriculum = () => {
             <li className={styles.list}>Case study</li>
             <li className={styles.list}>Practical assignment in class</li> */}
           </ul>
-          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <h3 className={styles.sessionTitle}>Module 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>
             Identifying the game situations for Voice Modulation
@@ -59,7 +63,7 @@ const Curriculum = () => {
 
         <div className={styles.session4}>
           {" "}
-          <h3 className={styles.sessionTitle}>Session 4</h3>
+          <h3 className={styles.sessionTitle}>Module 4</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Understanding the Sport - Commentator's Perspective</li>
             <li className={styles.list}>Inside Tricks and Rules to be a successful Sports Commentator | Presenter | Anchor</li>

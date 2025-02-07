@@ -2,50 +2,52 @@
 @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 
-:root{
-  --White:#FFFFFF;
-  --White-Smoke:#F7F9FA;
-  --Platinum:#E4E4E4;
-  --Light-Gray:#E6E6E6;
-  --Darker-Light-Gray:#ccc;
-  --Ash-Gray:#B5B6B7;
-  --Charcoal-Gray:#565757;
-  --Dim-Gray:#595959;
-  --color-gray-asparagus: #928981; 
-  --color-shadow: #776C62; 
-  --color-nickel: #99958E; 
+:root {
+  --White: #FFFFFF;
+  --White-Smoke: #F7F9FA;
+  --Platinum: #E4E4E4;
+  --Light-Gray: #E6E6E6;
+  --Darker-Light-Gray: #ccc;
+  --Ash-Gray: #B5B6B7;
+  --Charcoal-Gray: #565757;
+  --Dim-Gray: #595959;
+  --color-gray-asparagus: #928981;
+  --color-shadow: #776C62;
+  --color-nickel: #99958E;
   --color-silver-chalice: #ADAAA5;
-  --Alabaster:#EEECE3;
-  --Black:#000000;
-  --Semi_Transparent_Black:#00000080;
-  --Translucent_Black:#000000B2;
+  --Alabaster: #EEECE3;
+  --Black: #000000;
+  --Semi_Transparent_Black: #00000080;
+  --Translucent_Black: #000000B2;
   --Shadow-Black: rgba(0, 0, 0, 0.1);
-  --Sapphire-Blue:#1266AB;
-  --Bright-Navy-Blue:#1473C3;
-  --Steel-Blue:#0076B2;
+  --Sapphire-Blue: #1266AB;
+  --Bright-Navy-Blue: #1473C3;
+  --Steel-Blue: #0076B2;
   --color-light-steel-blue: #879EAD;
   --color-silver-sand: #9FB1BD;
-  --color-dark-cyan: #1A5866; 
+  --color-dark-cyan: #1A5866;
   --color-cadet-blue: #487985;
-  --Prussian-Blue:#02347D;
+  --Prussian-Blue: #02347D;
   --Amber: #FFB200;
-  --Red:#CF0005; 
+  --Red: #CF0005;
   --swiper-pagination-color: #02347D;
   --swiper-theme-color: #02347D;
-  --main-header:48px;
-  --section-title:40px;
+  --main-header: 48px;
+  --section-title: 40px;
   --font-largeheader: 28px;
-  --font-header:24px;
+  --font-header: 24px;
   --font-subheader: 20px;
-  --font-bodytext:18px;
+  --font-bodytext: 18px;
   --font-para: 16px;
-  --font-subpara:14px;
+  --font-subpara: 14px;
   --small-font-size: 12px;
   --font-urbanist: "Urbanist", sans-serif;
   --font-figtree: "Figtree", sans-serif;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -57,15 +59,29 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-input, button, textarea, select {
+input,
+button,
+textarea,
+select {
   font: inherit;
 }
 
-p, h1, h2, h3, h4, h5, h6 {
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   overflow-wrap: break-word;
 }
 
-#root, #__next {
+html {
+  scroll-behavior: smooth;
+}
+
+#root,
+#__next {
   isolation: isolate;
 }
 
@@ -86,16 +102,184 @@ p, h1, h2, h3, h4, h5, h6 {
 } */
 
 @media (max-width:600px) {
-  :root{
-    --main-header:36px;
-    --section-title:30px;
-    --font-header:16px;
-    --font-largeheader:16px;
-    --font-subheader:16px;
-    --font-bodytext:15px;
+  :root {
+    --main-header: 36px;
+    --section-title: 30px;
+    --font-header: 16px;
+    --font-largeheader: 16px;
+    --font-subheader: 16px;
+    --font-bodytext: 15px;
     --font-para: 14px;
-    --font-subpara:14px;
+    --font-subpara: 14px;
     --small-font-size: 12px;
   }
-  
+
+}
+
+.downloadBrochure {
+  all: unset;
+  display: block;
+}
+
+.cursor {
+  cursor: pointer !important;
+}
+
+.scrollWrapper {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  white-space: nowrap;
+}
+
+.scrollingContent {
+  display: flex;
+  gap: 4rem;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+.scrollingContent::after {
+  content: "";
+  display: flex;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.logo {
+  object-fit: contain;
+  max-height: 80px;
+  display: block;
+  max-width: 80px;
+}
+
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.ExcellenceAwards {
+  background-color: var(--Alabaster);
+  padding: 80px 124px;
+}
+
+.ExcellenceAwards>.container {
+  margin-top: 24px;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 345px));
+  justify-content: center;
+}
+
+.ExcellenceAwards h5 {
+  width: fit-content;
+  font-family: var(--font-urbanist);
+  font-size: var(--font-subheader);
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+}
+
+.ExcellenceAwards h4 {
+  width: fit-content;
+  font-family: var(--font-urbanist);
+  font-size: var(--section-title);
+  font-weight: 700;
+  line-height: 50px;
+  text-align: left;
+}
+
+.ExcellenceAwards_card img {
+  width: 50px;
+}
+
+.ExcellenceAwards_card {
+  display: flex;
+  gap: 1rem;
+  background-color: var(--White);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--White-Smoke);
+  min-height: calc(78px + 32px);
+  max-width: 345px;
+}
+
+.ExcellenceAwards_card p {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-bodytext);
+  font-weight: 500;
+  line-height: 26px;
+  text-align: left;
+}
+
+.NSDCCertificate p {
+  color: rgba(0, 0, 0, 1);
+  font-family: var(--font-figtree);
+  font-size: var(--small-font-size);
+  font-weight: 400;
+  line-height: 18px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.NSDCCertificate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 8px 12px;
+  border-radius: 8px;
+  border: 1px;
+  border: 1px solid rgba(228, 228, 228, 1);
+  margin-left: 124px;
+  margin-top: 32px;
+  max-width: 340px;
+}
+
+.NSDCCertificate img {
+  width: 85px;
+  object-fit: contain;
+}
+.pagination-spacing .swiper-pagination {
+  bottom: 0 !important;
+}
+
+
+@media (max-width:1204px) {
+  .ExcellenceAwards {
+    padding: 4rem 30px;
+  }
+
+  .NSDCCertificate {
+    margin: auto 18px;
+    margin-left: 80px;
+    margin-top: 32px;
+  }
+
+  .rectangularbox,
+  ._rectangularbox_1bel3_27,
+  ._rectangularbox_o3qyy_27 {
+    overflow: hidden !important;
+  }
+
+}
+@media (max-width:640px) {
+  .NSDCCertificate {
+    margin: auto 18px;
+    margin-top: 32px;
+  }
 }

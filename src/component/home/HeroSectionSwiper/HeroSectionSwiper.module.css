@@ -50,7 +50,7 @@
 .explorebutton{
     background-color: var(--Sapphire-Blue);
     color: var(--White);
-    width:179px;
+    /* width:179px; */
     height:48px;
     border: none;
     outline: none;

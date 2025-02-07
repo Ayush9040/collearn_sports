@@ -1,13 +1,10 @@
-
-
 import styles from "./index.module.css";
-import CollearnLogo from '../../../assets/CollearnLogo.png';
-import bigcircle from '../../../assets/help_Ellipse_bigcircle.svg'
-import smallcircle from '../../../assets/help_small_Ellipse.svg'
+import CollearnLogo from "../../../assets/CollearnLogo.png";
+import bigcircle from "../../../assets/help_Ellipse_bigcircle.svg";
+import smallcircle from "../../../assets/help_small_Ellipse.svg";
 const NeedMoreHelp1 = () => {
-
   const addClassToButton = () => {
-    const button = document.querySelector(`.${style.btn_secondary}`); 
+    const button = document.querySelector(`.${style.btn_secondary}`);
 
     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
       widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
@@ -19,12 +16,14 @@ const NeedMoreHelp1 = () => {
       buttonbgColor: "#4c79dc", // Button background color
       buttonTextColor: "#FFF", // Button text color
       //referrer: "http://localhost:8000" // Update to match your domain or localhost URL
-  });
+    });
 
-  var s=document.createElement("script"); 
-s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
-document.body.appendChild(s); 
-    
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
+    document.body.appendChild(s);
+
     // Select the button using its class
     // if (button) {
     //   button.classList.add("npfWidget-fa8d07853144ca84bf26c589c41b9a9f"); // Add the specified class
@@ -37,37 +36,46 @@ document.body.appendChild(s);
 
   return (
     <div className={styles.fullcontainer}>
-    <div className={styles.container}>
-          <div className={styles.rectangularbox}>
-     
-        <h2 className={styles.title}>Need More Help?</h2>
-        <p className={styles.description}>
-          Dive deeper into our Sports Analytics course by downloading the brochure or
-          talking to our counsellor.
-        </p>
+      <div className={styles.container}>
+        <div className={styles.rectangularbox}>
+          <h2 className={styles.title}>Need More Help?</h2>
+          <p className={styles.description}>
+            Dive deeper into our Sports Analytics course by downloading the
+            brochure or talking to our counsellor.
+          </p>
 
-        <div className={styles.buttons}>
-          <button className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
-          <button className={styles.secondaryButton}>Download Brochure</button>
+          <div className={styles.buttons}>
+            <button
+              className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+              onClick={addClassToButton}
+            >
+              Talk to a Counsellor
+            </button>
+            <button className={styles.secondaryButton}>
+              {" "}
+              <a
+                href="https://drive.google.com/drive/folders/1hJdfmR5Gov6YQ5oc_oBNLSkmfu_hriOR?usp=sharing"
+                target="_blank"
+                className={"downloadBrochure"}
+              >
+                Download Brochure
+              </a>
+            </button>
+          </div>
+
+          <div className={styles.logo}>
+            <img src={CollearnLogo} alt="COLLEARN Sports Logo" />
+          </div>
+          <img src={bigcircle} className={styles.bigcircle} alt=" bigcircle" />
+          <img
+            src={smallcircle}
+            className={styles.smallcircle}
+            alt=" smallcircle"
+          />
         </div>
-
-        <div className={styles.logo}>
-        <img src={CollearnLogo} alt="COLLEARN Sports Logo" />
-        
-
-             </div>
-             <img src={ bigcircle} className={styles.bigcircle} alt=" bigcircle" />
-             <img src={ smallcircle} className={styles.smallcircle} alt=" smallcircle" />
-       
-      </div>
-
-      
       </div>
     </div>
   );
 };
 
 export default NeedMoreHelp1;
-
-
-

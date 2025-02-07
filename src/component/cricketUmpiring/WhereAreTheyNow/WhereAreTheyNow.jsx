@@ -42,7 +42,7 @@ import Datrim_1 from '../../../assets/Datrim_1.jpg'
 import Gururaj_1 from '../../../assets/Gururaj_1.jpg'
 import mhc_1 from '../../../assets/mhc_1.jpg'
 import Kunal_1 from '../../../assets/Kunal_1.jpg'
-import hca_1 from '../../../assets/hca_1.jpg'
+import hca_1 from '../../../assets/hca_1.png'
 import Navateja_1 from '../../../assets/Navateja_1.jpg'
 import Nithini_hca from '../../../assets/Nithini_hca.jpg'
 
@@ -99,7 +99,7 @@ const sliderData = [
   {
     name: "Kunal Kalse",
     course: "Cricket Umpiring",
-    company: "Maharastra Cricket Association",
+    company: "Maharashtra Cricket Association",
     // role: "Executive Producer",
     logo: mhc_1,
     image: Kunal_1,
@@ -107,7 +107,7 @@ const sliderData = [
   {
     name: "Navateja",
     course: "Cricket Umpiring",
-    company: "Hyderbad Cricket Association",
+    company: "Hyderabad Cricket Association",
     // role: "Team Performance Analyst",
     logo: hca_1,
     image: Navateja_1,
@@ -115,7 +115,7 @@ const sliderData = [
   {
     name: "Nithini",
     course: "Cricket Umpiring",
-    company: "Hyderbad Cricket Association",
+    company: "Maharashtra Cricket Association",
     // role: "Executive Producer",
     logo: mhc_1,
     image: Nithini_hca,
@@ -261,7 +261,7 @@ const WhereAreTheyNow = () => {
 
        
           <div className={styles.rightSection}>
-            <p className={styles.placedText}>Now Placed In:</p>
+            <p className={styles.placedText}>Working  In</p>
             <hr className={styles.divider} />
             <img
               src={data.logo}

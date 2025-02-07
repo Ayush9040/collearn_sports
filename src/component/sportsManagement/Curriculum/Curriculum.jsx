@@ -79,9 +79,18 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning</h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brouchure</button>
+          <button className={styles.downloadbutton}>
+            <a
+              href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
+              target="_blank"
+              className={"downloadBrochure"}
+            >
+              Download Brochure
+            </a>
+          </button>
         </div>
       </div>
+  
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
         {/* First Column */}
         <div className={styles["session-column"]}>
@@ -92,7 +101,7 @@ const Curriculum = () => {
             <li className={styles.list}>Role of a Sports Manager and Key Responsibilities</li>
           </ul>
         </div>
-
+  
         {/* Second Column */}
         <div className={styles["session-column"]}>
           <h3 className={styles.sessionTitle}>Session 2</h3>
@@ -102,7 +111,7 @@ const Curriculum = () => {
             <li className={styles.list}>Social Media and Digital Marketing</li>
             <li className={styles.list}>Fan Engagement and Experience Management</li>
           </ul>
-
+  
           <h3 className={styles.sessionTitle}>Session 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Planning and Logistics of Sporting Events</li>
@@ -111,7 +120,7 @@ const Curriculum = () => {
             <li className={styles.list}>Post-Event Evaluation and Reporting</li>
           </ul>
         </div>
-
+  
         {/* Third Column */}
         <div className={styles["session-column"]}>
           <h3 className={styles.sessionTitle}>Session 4</h3>
@@ -122,24 +131,22 @@ const Curriculum = () => {
             <li className={styles.list}>Risk Management and Legal Considerations</li>
           </ul>
         </div>
-        {showmore ? (
-          <button
-            className={styles.readmore}
-            onClick={() => setshowmore(!showmore)}
-          >
-            Read Less <span>{icons.ArrowUpIcon}</span>
-          </button>
-        ) : (
-          <button
-            className={styles.readmore}
-            onClick={() => setshowmore(!showmore)}
-          >
-            Read More <span>{icons.ArrowDownIcon}</span>
-          </button>
-        )}
       </div>
+  
+      <button className={styles.readmore} onClick={() => setshowmore(!showmore)}>
+        {showmore ? (
+          <>
+            Read Less <span>{icons.ArrowUpIcon}</span>
+          </>
+        ) : (
+          <>
+            Read More <span>{icons.ArrowDownIcon}</span>
+          </>
+        )}
+      </button>
     </div>
   );
+  
 };
 
 export default Curriculum;
