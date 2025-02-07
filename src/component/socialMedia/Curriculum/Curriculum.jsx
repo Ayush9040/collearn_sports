@@ -11,7 +11,7 @@ import { useState } from "react";
 //           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
 //         </div>
 //         <div>
-//           <button className={styles.downloadbutton}>Download Brouchure</button>
+//           <button className={styles.downloadbutton}>Download Brochure</button>
 //         </div>
 //       </div>
 //       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
@@ -100,7 +100,7 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brouchure</button>
+          <button className={styles.downloadbutton}>Download Brochure</button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>

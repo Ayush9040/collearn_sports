@@ -89,6 +89,7 @@
 // export default Curriculum;
 
 
+
 import styles from "./index.module.css";
 import icons from "../../../icons/icons";
 import { useState } from "react";
