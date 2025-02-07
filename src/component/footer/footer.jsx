@@ -50,10 +50,13 @@ const Footer = () => {
         </div>
         <div className={style.CollearnFooter_detail}>
           <h4>Contact Us</h4>
-          <div className={`${style.CollearnFooter_location} ${style?.d_flex} `} style={{alignItems:"flex-start"}}>
+          <div
+            className={`${style.CollearnFooter_location} ${style?.d_flex} `}
+            style={{ alignItems: "flex-start" }}
+          >
             <span className={style.Icon}>{icons.LocationIcon}</span>
             <p>
-              Nextcoworks 3800/20/4, Axis Praha,<br></br> Bilekahalli Village,
+              Nextcoworks 3800/20/4, Axis Praha,<br></br> Bilekahalli,
               Begur Hobli, Bangalore <br></br>South - 560076
             </p>
           </div>
@@ -62,7 +65,9 @@ const Footer = () => {
           </p>
           <p className={` ${style?.d_flex}`}>
             <span className={style.Icon}>{icons.MailIcon}</span>
-            learn@thecollearn.com
+            <a href="mailto:learn@collearnsports.com" style={{ all: "unset" , cursor:"pointer"}}>
+              learn@collearnsports.com
+            </a>
           </p>
         </div>
         <div className={style.CollearnFooter_detail}>

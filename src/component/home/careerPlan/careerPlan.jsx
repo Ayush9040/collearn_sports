@@ -26,7 +26,7 @@ const CareerPlan = () => {
       mode: "Live Instructor Led",
       month: "6 Month Mentorship",
       point1:
-        "Learn live from Gaurav Sudararaman, team performance analyst at SRH.",
+        "Learn live from Gaurav Sundararaman, team performance analyst at SRH.",
       point2: "Build connections with celebrity mentors.",
       point3:
         "Receive personalized career advice to align your skills with in-demand sports analytics roles.",
