@@ -103,9 +103,9 @@ const AnalyticsHero1 = () => {
             </button>
           </div>
 
-          <div className={styles.certificate}>
+          <div className={"NSDCCertificate"}>
             <img src={nsdc} alt="NSDC Logo" />
-            <p className={styles.nsdcpara}>
+            <p>
               This course is recognized by the National Skill Development
               Corporation. You will receive a certificate cobranded by NSDC and
               Skill India on successful completion.
@@ -115,15 +115,17 @@ const AnalyticsHero1 = () => {
 
         {/* <a href="#ourmentors" className="mentorHover">
           </a> */}
-          
-          <img
-            src={cricket_coach_1}
-            alt="Gaurav Sundararaman"
-            className={`${styles.mentorImage} cursor`}
-            onClick={() => {
-              document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
-            }}
-          />
+
+        <img
+          src={cricket_coach_1}
+          alt="Gaurav Sundararaman"
+          className={`${styles.mentorImage} cursor`}
+          onClick={() => {
+            document
+              .getElementById("ourmentors")
+              ?.scrollIntoView({ behavior: "smooth" });
+          }}
+        />
       </div>
     </div>
   );
