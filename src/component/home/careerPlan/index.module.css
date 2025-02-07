@@ -1,8 +1,9 @@
-.CareerPlan_Container{
+.CareerPlan_Container {
   padding: 80px 96px;
   position: relative;
 }
-.header_box h5{
+
+.header_box h5 {
   width: fit-content;
   padding-left: 28px;
   font-size: var(--font-subheader);
@@ -11,22 +12,26 @@
   line-height: 28px;
   text-align: left;
 }
-.header_box h4{
+
+.header_box h4 {
   width: fit-content;
   padding-left: 28px;
   font-size: var(--section-title);
-  font-family:var(--font-urbanist);
+  font-family: var(--font-urbanist);
   font-weight: 700;
   line-height: 50px;
   text-align: left;
-  padding-bottom:12px;
+  padding-bottom: 12px;
 }
-.Bluetext_span{
+
+.Bluetext_span {
   color: var(--Sapphire-Blue);
 }
+
 .swiper-wrapper {
-display: flex;
-justify-content: center; /* Center the slides */
+  display: flex;
+  justify-content: center;
+  /* Center the slides */
 }
 
 .buttonArrangment {
@@ -34,14 +39,16 @@ justify-content: center; /* Center the slides */
   justify-content: center;
   align-items: center;
   position: absolute;
-  top:115px;
+  top: 115px;
   right: 124px;
 }
 
 .swiper-slide {
-flex-shrink: 0;
-width: auto; /* Make sure slides are not shrinking */
-margin: auto; /* Center slides in the flex container */
+  flex-shrink: 0;
+  width: auto;
+  /* Make sure slides are not shrinking */
+  margin: auto;
+  /* Center slides in the flex container */
 }
 
 .CareerPlanCard_learn_button {
@@ -74,44 +81,51 @@ margin: auto; /* Center slides in the flex container */
 .CareerPlanCard_learn_button.learnMore:hover p,
 .CareerPlanCard_learn_button.learnMore:hover a {
   color: #02347D;
-  text-decoration: underline; /* Optional underline effect */
+  text-decoration: underline;
+  /* Optional underline effect */
 }
 
-.CareerPlan_Cards{
+.CareerPlan_Cards {
   padding: 48px 0px;
 }
-.Certification{
-  height:fit-content;
+
+.Certification {
+  height: fit-content;
   width: 100%;
   padding: 44px 0px;
   border-radius: 12px;
   margin-top: 11px;
-  border: 2px solid var(--Light-Gray); 
+  border: 2px solid var(--Light-Gray);
   display: flex;
   flex-direction: column;
   gap: 11px;
   padding-left: 28px;
 }
-.Certification_Container{
-display: flex;
-align-items: center;
-gap:5%;
+
+.Certification_Container {
+  display: flex;
+  align-items: center;
+  gap: 5%;
 }
+
 .vertical_line {
-width:1px; 
-height: 100px; 
-background-color:var(--Platinum); 
-margin: 0;
-border: none;
+  width: 1px;
+  height: 100px;
+  background-color: var(--Platinum);
+  margin: 0;
+  border: none;
 }
-.Certification_header{
-display: flex;
-gap: 30px;
+
+.Certification_header {
+  display: flex;
+  gap: 30px;
 }
-.Certification_body{
-width: 60%;
+
+.Certification_body {
+  width: 60%;
 }
-.Certification_body h4{
+
+.Certification_body h4 {
   font-family: var(--font-urbanist);
   padding-left: 0%;
   font-size: 40px;
@@ -120,277 +134,323 @@ width: 60%;
   text-align: left;
   margin-bottom: 32px;
 }
-.Certification_body p,.Certification p{
-font-family: var(--font-figtree);
-font-size: var(--font-bodytext);
-font-weight: 400;
-line-height: 32px;
-text-align: left;
+
+.Certification_body p,
+.Certification p {
+  font-family: var(--font-figtree);
+  font-size: var(--font-bodytext);
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
 }
-.Certification_body p{
-font-size: 18px;
-font-weight: 400;
-line-height: 32px;
-text-align: left;
+
+.Certification_body p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
 }
-.Certification_para{
-display: none;
+
+.Certification_para {
+  display: none;
 }
 
 .divStyle {
-border: 1px solid var(--Amber);
-width: 140px;
-margin-left:28px;
+  border: 1px solid var(--Amber);
+  width: 140px;
+  margin-left: 28px;
 }
-.CareerPlanCard{
-width: 396px;
-height:max-content;
-border-radius: 12px ;
-border: 2px solid var(--Light-Gray);
+
+.CareerPlanCard {
+  width: 396px;
+  height: max-content;
+  border-radius: 12px;
+  border: 2px solid var(--Light-Gray);
 }
-.CareerPlanCard_point{
-font-size: var(--font-para);
-font-family:var(--font-figtree);
-font-weight: 400;
-line-height: 24px;
-text-align: left;
-padding-bottom: 18px;
-color: #000000B2;
-padding-right: 24px;
-display: flex;
-align-items:flex-start;
+
+.CareerPlanCard_point {
+  font-size: var(--font-para);
+  font-family: var(--font-figtree);
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  padding-bottom: 18px;
+  color: #000000B2;
+  padding-right: 24px;
+  display: flex;
+  align-items: flex-start;
 }
 
 .CareerPlanCard_point span {
-display: inline-block; 
-padding:4px;
-background-color:var(--Prussian-Blue);
-border-radius: 100%; 
-margin-top: 10px;
-margin-right:8px; 
-margin-left: 23px;
+  display: inline-block;
+  padding: 4px;
+  background-color: var(--Prussian-Blue);
+  border-radius: 100%;
+  margin-top: 10px;
+  margin-right: 8px;
+  margin-left: 23px;
 }
 
-.CareerPlanCard_points{
-height: 230px;
-overflow: scroll;
+.CareerPlanCard_points {
+  height: 230px;
+  overflow: scroll;
 }
-.CareerPlanCard_points::-webkit-scrollbar{
-display: none;
-}
-.CareerPlanCard_learn_button{
-display: flex;
-align-items: center;
-row-gap: 8px;
-justify-content: flex-end;
-padding-right: 20px;
-color: var(--Prussian-Blue);
-}
-.CareerPlanCard_learn_button p{
-font-size: var(--font-para);
-font-family:var(--font-figtree);
-font-weight: 400;
-line-height: 32px;
-text-align: left;
-}
-.CareerPlanCard_learn_button{
-margin-bottom: 20px;
-display: flex;
-gap: 10px;
 
-}
-.CareerPlanCard_header{
-display: flex;
-align-items: center;
-padding-left: 25px;
-}
-.CareerPlanCard_header h5{
-width: fit-content;
-padding: 27px 8px;
-font-size: var(--font-subheader);
-font-family:var(--font-urbanist);
-font-weight: 700;
-line-height: 26px;
-text-align: left;
-}
-.CareerPlanCard_schedule{
-padding: 20px 0px;
-border-top: 1px solid var(--Light-Gray);
-border-bottom: 1px solid var(--Light-Gray); ;
-display: grid;
-row-gap: 5px;
-grid-template-columns: auto auto ;
-padding-left:19px;
-margin-bottom:18px;
-}
-.CareerPlanCard_schedule_item{
-width: fit-content;
-display: flex;
-gap:8px;
-height: 36px;
-align-items: center;
-}
-.CareerPlanCard_schedule img{
-width: 32px;
-height: 32px;
-border-radius: 4px;
-background-color:var(--Prussian-Blue);
-color: var(--White);
-padding: 5px;
-}
-.CareerPlanCard_schedule_item h5{
-display: flex;
-width: 146px;
-white-space: wrap;
-font-size: var(--font-para);
-font-family:var(--font-figtree);
-font-weight: 400;
-line-height: 20px;
-text-align: left;
-padding: 0;
-margin: 0;
-}
-.showmoreClass{
-  overflow-y: scroll;
-}
-.showmoreClass::-webkit-scrollbar{
+.CareerPlanCard_points::-webkit-scrollbar {
   display: none;
 }
-.showlessClass{
+
+.CareerPlanCard_learn_button {
+  display: flex;
+  align-items: center;
+  row-gap: 8px;
+  justify-content: flex-end;
+  padding-right: 20px;
+  color: var(--Prussian-Blue);
+}
+
+.CareerPlanCard_learn_button p {
+  font-size: var(--font-para);
+  font-family: var(--font-figtree);
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+}
+
+.CareerPlanCard_learn_button {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+
+}
+
+.CareerPlanCard_header {
+  display: flex;
+  align-items: center;
+  padding-left: 25px;
+}
+
+.CareerPlanCard_header h5 {
+  width: fit-content;
+  padding: 27px 8px;
+  font-size: var(--font-subheader);
+  font-family: var(--font-urbanist);
+  font-weight: 700;
+  line-height: 26px;
+  text-align: left;
+}
+
+.CareerPlanCard_schedule {
+  padding: 20px 0px;
+  border-top: 1px solid var(--Light-Gray);
+  border-bottom: 1px solid var(--Light-Gray);
+  ;
+  display: grid;
+  row-gap: 5px;
+  grid-template-columns: auto auto;
+  padding-left: 19px;
+  margin-bottom: 18px;
+}
+
+.CareerPlanCard_schedule_item {
+  width: fit-content;
+  display: flex;
+  gap: 8px;
+  height: 36px;
+  align-items: center;
+}
+
+.CareerPlanCard_schedule img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background-color: var(--Prussian-Blue);
+  color: var(--White);
+  padding: 5px;
+}
+
+.CareerPlanCard_schedule_item h5 {
+  display: flex;
+  width: 146px;
+  white-space: wrap;
+  font-size: var(--font-para);
+  font-family: var(--font-figtree);
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+}
+
+.showmoreClass {
+  overflow-y: scroll;
+}
+
+.showmoreClass::-webkit-scrollbar {
+  display: none;
+}
+
+.showlessClass {
   overflow: hidden;
 }
 
 
- .customPagination ,.swiper-pagination-bullet{
-       top: unset !important;
-       bottom: unset !important;
-       left: unset !important;
-       right: unset !important;
-       width: auto !important;
-       position:unset !important;
-  }
-.customPagination{
+.customPagination,
+.swiper-pagination-bullet {
+  top: unset !important;
+  bottom: unset !important;
+  left: unset !important;
+  right: unset !important;
+  width: auto !important;
+  position: unset !important;
+}
+
+.customPagination {
   position: absolute;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  margin-top:22px;
+  margin-top: 22px;
   cursor: pointer;
 }
 
 .swiper-pagination-bullet-active {
-   background-color: var(--Prussian-Blue);
+  background-color: var(--Prussian-Blue);
 }
 
 @media (max-width:1430px) {
-  .Certification{
-    margin-top:22px;
+  .Certification {
+    margin-top: 22px;
   }
-  .CareerPlan_Cards{
+
+  .CareerPlan_Cards {
     padding-bottom: 0px;
   }
 }
+
 @media (max-width:1209px) {
-.Certification_body p{
-  display: none;
+  .Certification_body p {
+    display: none;
+  }
+
+  .Certification_para {
+    display: block;
+  }
 }
-.Certification_para{
-  display: block;
-}
-}
+
 @media (max-width:900px) {
-  .Certification{
+  .Certification {
     padding: 18px 19px;
   }
-  .Certification_body h4{
+
+  .Certification_body h4 {
     font-size: 24px;
-   line-height: 36px;
-   margin-bottom: 0px;
+    line-height: 36px;
+    margin-bottom: 0px;
   }
-  .Certification_header{
+
+  .Certification_header {
     display: flex;
     gap: 10px;
   }
-  .Certification_header img{
+
+  .Certification_header img {
     width: 61px;
   }
 
   .buttonArrangment {
     display: none;
   }
-} 
+}
 
 @media (max-width:671px) {
-  .underline_amber_month{
-      border-bottom:2px solid var(--Amber);
-    }
-    .CareerPlan_Container{
-      padding: 45px 25px;
-      padding-right: 0%;
+  .CareerPlanCard_learn_button {
+    padding: 0;
   }
-  .CareerPlan_Cards{
+
+  .underline_amber_month {
+    border-bottom: 2px solid var(--Amber);
+  }
+
+  .CareerPlan_Container {
+    padding: 45px 25px;
+    padding-right: 0%;
+  }
+
+  .CareerPlan_Cards {
     padding: 48px 0px;
     padding: 0px;
   }
-  .header_box{
+
+  .header_box {
     margin-right: 72px;
     margin-bottom: 19px;
   }
-  .divStyle{
+
+  .divStyle {
     width: 35%;
     margin-bottom: 40px;
-    margin-left:28px;
+    margin-left: 28px;
   }
+
   .CareerPlanCard_point span {
-    display: inline-block; 
-    padding:4px;
-    background-color:var(--Prussian-Blue);
-    border-radius: 100%; 
+    display: inline-block;
+    padding: 4px;
+    background-color: var(--Prussian-Blue);
+    border-radius: 100%;
     margin-top: 10px;
-    margin-right:10px; 
+    margin-right: 10px;
     margin-left: 19px;
-}
-.divStyle {
-  border: 1px solid var(--Amber);
-  width: 140px;
-  margin-left:0px;
-}
-.header_box h5{
-  padding-left:0px;
+  }
 
-}
-.header_box h4{
-  padding-left:0px;
-}
+  .divStyle {
+    border: 1px solid var(--Amber);
+    width: 140px;
+    margin-left: 0px;
+  }
 
-.Certification_component,.CareerPlan_Cards{
-  margin-right: 25px;
+  .header_box h5 {
+    padding-left: 0px;
+
+  }
+
+  .header_box h4 {
+    padding-left: 0px;
+  }
+
+  .Certification_component,
+  .CareerPlan_Cards {
+    margin-right: 25px;
+  }
 }
-} 
 
 @media (max-width:660px) {
-  .CareerPlanCard_schedule{
-      gap: 10px;
-  }  
-  .CareerPlanCard_schedule_item h5{
-      width: fit-content;
+  .CareerPlanCard_schedule {
+    gap: 10px;
   }
-  .header_box h4{
+
+  .CareerPlanCard_schedule_item h5 {
+    width: fit-content;
+  }
+
+  .header_box h4 {
     font-size: 30px;
     font-weight: 700;
     line-height: 42px;
     text-align: left;
     padding-bottom: 0%;
   }
-  .Certification_body h4{
+
+  .Certification_body h4 {
     font-size: 24px;
     font-weight: 700;
     line-height: 36px;
     text-align: left;
   }
-  .Certification_body p{
+
+  .Certification_body p {
     font-size: 12px;
     font-weight: 400;
     line-height: 20px;
@@ -398,28 +458,33 @@ margin: 0;
   }
 }
 
-@media  (max-width:360px) {
-  .CareerPlanCard_schedule_item h5{
-      line-height:20px;
+@media (max-width:360px) {
+  .CareerPlanCard_schedule_item h5 {
+    line-height: 20px;
   }
 }
 
 @media (max-width:442px) {
-  .Certification_component,.CareerPlan_Cards{
-      margin-right: 25px;
+
+  .Certification_component,
+  .CareerPlan_Cards {
+    margin-right: 25px;
   }
- 
-  .CareerPlanCard{
+
+  .CareerPlanCard {
     padding-right: 19px;
   }
-  .CareerPlanCard_schedule{
-    row-gap:20px;
+
+  .CareerPlanCard_schedule {
+    row-gap: 20px;
   }
 }
+
 @media(max-width: 400px) {
   .Certification {
     padding: 18px 12px;
   }
+
   .Certification_body h4 {
     font-size: 19px;
     line-height: 22px;
@@ -432,15 +497,17 @@ margin: 0;
 }
 
 @media (max-width:335px) {
-  .Certification_Container{
+  .Certification_Container {
     display: flex;
     flex-direction: column;
-    align-items:flex-start;
+    align-items: flex-start;
   }
-  .CareerPlanCard_header{
+
+  .CareerPlanCard_header {
     margin-top: 0%;
   }
-  .Certification_body h4{
+
+  .Certification_body h4 {
     margin-top: 20px;
     width: 80vw;
   }
@@ -456,26 +523,32 @@ margin: 0;
   justify-content: space-between;
 }
 
-.swiperButtonNext,.swiperButtonPrev,.customPagination ,.swiper-pagination-bullet{
+.swiperButtonNext,
+.swiperButtonPrev,
+.customPagination,
+.swiper-pagination-bullet {
   top: unset !important;
   bottom: unset !important;
   left: unset !important;
   right: unset !important;
   /* width: auto !important; */
-  position:unset !important;
-  
+  position: unset !important;
+
 }
-.swiperButtonNext,.swiperButtonPrev{
+
+.swiperButtonNext,
+.swiperButtonPrev {
   border: 2px solid var(--Prussian-Blue);
   padding: 18px;
-  border-radius:100%;
+  border-radius: 100%;
   width: 44px;
   height: 44px;
 }
 
-.swiperButtonNext::after,.swiperButtonPrev::after{
-color: var(--Prussian-Blue);
-font-size:23px;
+.swiperButtonNext::after,
+.swiperButtonPrev::after {
+  color: var(--Prussian-Blue);
+  font-size: 23px;
 }
 
 .wrapper_download {
@@ -504,15 +577,19 @@ font-size:23px;
     margin-bottom: 18px;
     margin-left: 19px;
   }
+
   .CareerPlanCard_points {
     padding-left: 7px;
   }
+
   .CareerPlanCard_point {
     padding-bottom: 7px;
   }
+
   .wrapper_download {
-    margin-top: 16px;
+    /* margin-top: 16px; */
   }
+
   .Certification {
     margin-top: 35px;
   }
@@ -524,7 +601,7 @@ font-size:23px;
   }
 }
 
-.customPagination span  {
+.customPagination span {
   /* background-color: orange; */
   margin: 0px !important;
   margin-right: -2px !important;

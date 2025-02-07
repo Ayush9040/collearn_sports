@@ -108,9 +108,9 @@ const AnalyticsHero1 = () => {
             </button>
           </div>
 
-          <div className={styles.certificate}>
+          <div className={"NSDCCertificate"}>
             <img src={nsdc} alt="NSDC Logo" />
-            <p className={styles.nsdcpara}>
+            <p >
               This course is recognized by the National Skill Development
               Corporation. You will receive a certificate cobranded by NSDC and
               Skill India on successful completion.
