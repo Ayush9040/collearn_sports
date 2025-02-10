@@ -10,7 +10,7 @@ import "swiper/css/pagination";
 
 import ANavatejaReddy from "../../../assets/ANavatejaReddy_Linkedin.png";
 import GauravShinkar from "../../../assets/GauravShinkar_Linkedin.png";
-import OkechukwuJamal from "../../../assets/OmkarGaonkar_Linkedin.png";
+import OkechukwuJamal from "../../../assets/OkechukwuJamal.png";
 import TanviTakane from "../../../assets/TanviTakane_Linkedin.png";
 import RiddhiKandoli from "../../../assets/RiddhiKandoi_Linkedin.png";
 import PratikDash from "../../../assets/PratikDash_Linkedin.png";
@@ -147,6 +147,7 @@ const testimonials = [
     linkedin: "LinkedIn",
     profilePic: PranavKhandele,
     linkedinPic: LinkedinPicture,
+    linkedinURL:"https://www.linkedin.com/posts/pranav-khandale-22167213_last-few-months-have-been-pretty-exciting-activity-6778339853491855360-r6ym"
   },
   {
     name: "Sayem Hosen",
@@ -156,6 +157,8 @@ const testimonials = [
     linkedin: "LinkedIn",
     profilePic: SayemHosen,
     linkedinPic: LinkedinPicture,
+    linkedinURL:"https://www.linkedin.com/posts/sayem-hosen-61065b17_sports-analytics-activity-6807361475615846400-OLwf?utm_source=share&utm_medium=member_desktop"
+
   },
   {
     name: "Omkar Gaonkar",
