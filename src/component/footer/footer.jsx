@@ -56,8 +56,11 @@ const Footer = () => {
           >
             <span className={style.Icon}>{icons.LocationIcon}</span>
             <p>
-              Nextcoworks 3800/20/4, Axis Praha,<br></br> Bilekahalli,
-              Begur Hobli, Bangalore <br></br>South - 560076
+              Nextcoworks 3800/20/4, Axis Praha,<br></br> Bilekahalli, Begur
+              Hobli, Bangalore <br></br>South - 560076 {" "} <br/>
+              <a href="https://maps.app.goo.gl/raRWjvLybm4nUxsf6" style={{all:"unset",cursor:"pointer"}}>
+                Get direction{" "}https://maps.app.goo.gl/raRWjvLybm4nUxsf6
+              </a>
             </p>
           </div>
           <p className={` ${style?.d_flex}`}>
@@ -65,7 +68,10 @@ const Footer = () => {
           </p>
           <p className={` ${style?.d_flex}`}>
             <span className={style.Icon}>{icons.MailIcon}</span>
-            <a href="mailto:learn@collearnsports.com" style={{ all: "unset" , cursor:"pointer"}}>
+            <a
+              href="mailto:learn@collearnsports.com"
+              style={{ all: "unset", cursor: "pointer" }}
+            >
               learn@collearnsports.com
             </a>
           </p>

@@ -27,7 +27,7 @@ const HomeLayout=()=>{
        <CareerPlan/>
        <LiveWebinarIntro {...liveWebinarData}/>
        <ExpertsInAction/>
-        {/* <NewsUpdate/> */}
+        <NewsUpdate/>
         <WhatAreTheyNow/>
         <StoriesOfSuccess/>
         <ExcellenceAwards/>
