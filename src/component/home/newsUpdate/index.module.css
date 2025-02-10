@@ -126,15 +126,14 @@
     /* width: 512px; */
     height: 384px;
 }
-.NewsUpdate_recent_image img{
-    /* clip-path: polygon(43% 0, 100% 0%, 100% 99%, 0% 100%); */
+/* .NewsUpdate_recent_image img{
     
     clip-path: polygon(43% 0, 100% 0%, 100% 99%, 0% 100%);
     -webkit-clip-path: polygon(43% 0, 100% 0%, 100% 99%, 0% 100%);
     height: fit-content;
     width: 575px;
     border-radius: 0px 12px 12px 0px;
-}
+} */
 .NewsUpdate_Cards{
     width: 100% !important;
     display: flex;
@@ -195,6 +194,7 @@
 @media (max-width:1440px) {
     .NewsUpdate_Cards{
         width: 100vw;
+        padding: 4px 0;
     }
     .NewsUpdate_Card{
         width: 272px;
@@ -215,14 +215,13 @@
        justify-content:right;
        padding-right: 10px;
     }
-   .NewsUpdate_recent_image img{
+   /* .NewsUpdate_recent_image img{
         width: 270px;
         height: 100%;
-        /* clip-path: circle(46.3% at 52% 59%); */
         object-fit: cover;
         clip-path: circle(46.3% at 52% 59%);
         -webkit-clip-path: circle(46.3% at 52% 59%); 
-   }
+   } */
    .NewsUpdate_recent_body h4{
     width: 95%;
 }
@@ -260,7 +259,7 @@
         padding: 24px 0px;
     }
     .NewsUpdate_recent{
-        padding-left: 16px;
+        /* padding-left: 16px; */
     }
     .NewsUpdate_header,.NewsUpdate_para{
         padding-left:27px;
@@ -431,11 +430,11 @@
         display: none;
     }
 
-    .NewsUpdate_recent_image img{
+    /* .NewsUpdate_recent_image img{
         width: 213px;
         height: 180px;
         clip-path: circle(52.3% at 51% 57%);
-    }
+    } */
 
     .NewsUpdate_recent_image {
         margin-top: 12px;
@@ -451,4 +450,25 @@
     .ReadArticle_btn_2 {
         display: none;
      }
+}
+
+.ArticleImg > img{
+    display: block;
+    aspect-ratio: 4 / 4;
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    border-radius: 500px;
+}
+.ArticleImg{
+
+}
+
+.NewsUpdate_Card{
+    transition: all 0.2s ease-in-out;
+}
+.NewsUpdate_Card:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: all 0.2s ease-in-out;
+    transform: translateY(-1px);
 }
