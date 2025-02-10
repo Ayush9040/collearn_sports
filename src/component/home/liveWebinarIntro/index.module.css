@@ -69,10 +69,14 @@
     width: 50%;
     display: flex;
     justify-content: center;
+    position: relative;
 }
 .LiveWebinarIntro_image img{
-    width: 383px;
-    clip-path: circle(50% at 50% 50%);
+    /* width: 383px; */
+    /* clip-path: circle(50% at 50% 50%); */
+    position: absolute;
+    width: 335px;
+    bottom: 0;
 }
 
 .live_btn, .live_btn_2 {

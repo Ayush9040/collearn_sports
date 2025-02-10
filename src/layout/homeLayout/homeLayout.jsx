@@ -10,13 +10,14 @@ import WhatAreTheyNow from '../../component/home/whatAreTheyNow/whatAreTheyNow';
 import StoriesOfSuccess from '../../component/home/storiesOfSuccess/storiesOfSuccess';
 import ExcellenceAwards from '../../component/home/excellenceAwards/excellenceAwards'
 import HeroSectionSwiper from '../../component/home/HeroSectionSwiper/HeroSectionSwiper';
+import Live_web from '../../../src/assets/Live_web.png'
 const HomeLayout=()=>{
     const liveWebinarData={
-        event:'Webinar Update',
-        header:'Join our free webinar with Harsha Bhogle',
-        topic:'Learn to analyze the art of live commentary with the man himself !',
+        event:'Live Webinar Update',
+        header:'Join our free live webinar with Gaurav Sundararaman',
+        topic:'Learn to analyze the art of sports analytics with the man himself!',
         butonname:'Register Now',
-        introimg:Harsha_bhogle,
+        introimg:Live_web,
     }
     return(
         <> 
@@ -24,7 +25,7 @@ const HomeLayout=()=>{
        <HeroSectionSwiper />
        <AlumniWorkAreas />
        <CareerPlan/>
-       {/* <LiveWebinarIntro {...liveWebinarData}/> */}
+       <LiveWebinarIntro {...liveWebinarData}/>
        <ExpertsInAction/>
         {/* <NewsUpdate/> */}
         <WhatAreTheyNow/>

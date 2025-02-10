@@ -98,7 +98,8 @@ document.body.appendChild(s);
                 <div className={style.CollearnHeader}>
                     <div className={style.CollearnHeader_nav_container}>
                     <img className={style.CollearnHeader_logo} loading='lazy' src={CollearnLogo} alt='loading' onClick={()=>navigate('/')}/>
-                    <p className={style.dropDown_container} ref={dropdownRef} onClick={toggleDropdown}><span className={style.courses_link}>Courses</span><span><span className={style.icon}>
+                    <p className={style.dropDown_container} ref={dropdownRef} onClick={toggleDropdown}><span className={style.courses_link}>Courses</span>
+                    <span><span className={style.icon}>
                   <img
                     src={downarrow}
                     alt="arrow"
