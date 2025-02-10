@@ -254,10 +254,36 @@ html {
   width: 85px;
   object-fit: contain;
 }
+
 .pagination-spacing .swiper-pagination {
   bottom: 0 !important;
 }
 
+.unfilledBtn {
+  height: 48px;
+  padding: 8px 24px ;
+  background-color: #ffffff;
+  border-radius: 4px;
+  border: 1px solid rgba(18, 102, 171, 1);
+  font-family: var(--font-figtree);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  cursor: pointer;
+  color: #1266ab;
+}
+
+.d-flex{
+  display: flex;
+  align-items: center;
+}
+.expertHeader.d-flex >button{
+  margin-left:auto;
+  margin-right: 6%;
+}
 
 @media (max-width:1204px) {
   .ExcellenceAwards {
@@ -277,9 +303,16 @@ html {
   }
 
 }
+
 @media (max-width:640px) {
   .NSDCCertificate {
     margin: auto 18px;
     margin-top: 32px;
+  }
+  .expertHeader.d-flex{
+    flex-direction: column;
+  }
+  .expertHeader.d-flex >button{
+    margin-right:auto;
   }
 }

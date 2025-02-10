@@ -1,5 +1,6 @@
 import style from './index.module.css';
 import {Harsha_bhogle} from '../../../images/images';
+import Live_web from '../../../assets/Live_web.png'
 const LiveWebinarIntro=(props)=>{
 
     const addClassToButton = () => {

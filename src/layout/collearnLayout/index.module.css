@@ -29,11 +29,13 @@
     display: flex;
     justify-content:space-between;
     align-items: center;
-    padding: 0% 7%;
+    padding: 0% 9%;
     position: fixed;
     top: 0%;
     z-index:1000;
     background-color: var(--White);
+    /* box-shadow: 4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38); */
+    filter: drop-shadow(4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38))
 }
 .sidebar{
     position: fixed;
@@ -135,6 +137,12 @@
 
 .BookSeatButton {
     cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.BookSeatButton:hover {
+    background: #1266AB;
+  color: white;
 }
 
 .dropDown_container {
@@ -153,6 +161,11 @@
 
 .courses_link:hover {
     cursor: pointer;
+    color: rgba(18, 102, 171);
+}
+
+.notactiveheader:hover {
+    color: rgba(18, 102, 171);
 }
 
 .dropdown_content {

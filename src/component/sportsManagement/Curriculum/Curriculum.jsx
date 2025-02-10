@@ -1,6 +1,6 @@
-import styles from "./index.module.css";
-import icons from "../../../icons/icons";
-import { useState } from "react";
+// import styles from "./index.module.css";
+// import icons from "../../../icons/icons";
+// import { useState } from "react";
 // const Curriculum = () => {
 //   const [showmore, setshowmore] = useState(false);
 //   return (
@@ -11,7 +11,7 @@ import { useState } from "react";
 //           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
 //         </div>
 //         <div>
-//           <button className={styles.downloadbutton}>Download Brouchure</button>
+//           <button className={styles.downloadbutton}>Download Brochure</button>
 //         </div>
 //       </div>
 //       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
@@ -66,7 +66,33 @@ import { useState } from "react";
 //             <li className={styles.list}>Risk Management and Legal Considerations</li>
 //           </ul>
 //         </div>
+//         {showmore ? (
+//           <button
+//             className={styles.readmore}
+//             onClick={() => setshowmore(!showmore)}
+//           >
+//             Read Less <span>{icons.ArrowUpIcon}</span>
+//           </button>
+//         ) : (
+//           <button
+//             className={styles.readmore}
+//             onClick={() => setshowmore(!showmore)}
+//           >
+//             Read More <span>{icons.ArrowDownIcon}</span>
+//           </button>
+//         )}
+//       </div>
+//     </div>
+//   );
+// };
 
+// export default Curriculum;
+
+
+
+import styles from "./index.module.css";
+import icons from "../../../icons/icons";
+import { useState } from "react";
 
 const Curriculum = () => {
   const [showmore, setshowmore] = useState(false);
@@ -79,15 +105,7 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning</h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>
-            <a
-              href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
-              target="_blank"
-              className={"downloadBrochure"}
-            >
-              Download Brochure
-            </a>
-          </button>
+          <button className={styles.downloadbutton}>Download Brochure</button>
         </div>
       </div>
   
@@ -150,3 +168,7 @@ const Curriculum = () => {
 };
 
 export default Curriculum;
+        
+
+
+
