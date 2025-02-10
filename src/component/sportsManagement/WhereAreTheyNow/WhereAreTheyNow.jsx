@@ -36,7 +36,32 @@ import Anurag_Banerjee from '../../../assets/Anurag Banerjee -  AIFF.jpg'
 import logo_1_sc from '../../../assets/logo_1_sc.png'
 import logo_2_sc from '../../../assets/logo_2_sc.png'
 import joy_sc from '../../../assets/joy_sc.jpg'
-
+import Manonmayee from '../../../assets/Manonmayee.jpg'
+import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.png'
+import VasanthManoharan from '../../../assets/Vasanth Manoharan.jpg'
+import BengaluruTorpedoes from '../../../assets/Bengaluru Torpedoes.jpg'
+import ManojB from '../../../assets/Manoj B.jpg'
+import dnalogo from '../../../assets/dnalogo.png'
+import Vigneshram from '../../../assets/Vigneshram.jpg'
+import spoda_logo from '../../../assets/spoda_logo.svg'
+import Sujayshetty from '../../../assets/Sujay Shetty.jpg'
+import groupmworldwide_logo from '../../../assets/groupmworldwide_logo.jpg'
+import HardikMehta from '../../../assets/Hardik Mehta.jpg'
+import fancode_logo from '../../../assets/fancode_logo.jpg'
+import anusha from '../../../assets/anusha.jpeg'
+import SFA from '../../../assets/SFA.png'
+import Ashish from '../../../assets/Ashish.jpg'
+import SportsAuthority  from '../../../assets/Sports Authority.jpg'
+import SayemHossen from '../../../assets/Sayem Hossen.jpg'
+import Bangladesh_Cricket_Board_Logo from '../../../assets/Bangladesh_Cricket_Board_Logo.png'
+import Anmol from '../../../assets/Anmol.png'
+//import fancode_logo from '../../../assets/fancode_logo.jpg'
+import JunaidAhmed from '../../../assets/Junaid Ahmed.jpg'
+import santhoshtrophy from '../../../assets/santhoshtrophy.png'
+import NeeravWedhwani from '../../../assets/Neerav Wadhwani.jpg'
+import Squashworldcup from '../../../assets/Squashworldcup.png'
+import AllenJames from '../../../assets/Allen James.jpg'
+import IDCA from '../../../assets/IDCA.png'
 
 const sliderData = [
   {
@@ -138,6 +163,111 @@ const sliderData = [
         logo: logo_2_sc,
         image: joy_sc,
       },
+      {
+        name: "Manonmayee",
+        course: "sports analyst",
+        //company: "Indian deaf cricket",
+        // role: "Content (Sports)",
+        logo: sportsauthorityofgujrat,
+        image: Manonmayee,
+      },
+      {
+        name: "Vasanth Manohar",
+        course: "Operation Management",
+        //company: "Indian deaf cricket",
+        // role: "Content (Sports)",
+        logo: BengaluruTorpedoes ,
+        image: VasanthManoharan,
+      },
+      {
+        name: "Manoj Badrinath",
+        // course: "Sports Journalism",
+        // company: "Inside Sports",
+        // role: "Senior Sub Editor",
+        logo: dnalogo,
+        image: ManojB,
+      },
+      {
+        name: "Vigneshram ",
+        course: "Sports Journalism",
+        //company: "TING",
+        role: "Intern",
+        logo: spoda_logo,
+        image: Vigneshram,
+      },
+      {
+        name: "Sujay Shetty",
+        //course: "Sports Journalism",
+        role: "Business Director",
+        logo: groupmworldwide_logo,
+        image: Sujayshetty,
+      },
+      {
+          name: "Hardik Mehta",
+          course: "Sports Operation",
+          //company: "All India Football federation",
+          // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          logo: fancode_logo,
+          image: HardikMehta,
+        },
+        {
+          name: "Anusha Ramchandran",
+          //course: "Sports Commentary",
+          //company: "All India Football federation",
+          role: "Ex Head of Customer Experience",
+          ogo: SFA,
+          image: anusha,
+        },
+        {
+          name: "Ashish Jadhav",
+          course: "Operations",
+          //company: "All India Football federation",
+          // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          logo: SportsAuthority ,
+          image: Ashish,
+        },
+        {
+          name: "Sayem Hossen",
+          //course: "Sports Commentary",
+          company: "All India Football federation",
+          role: "Performance Analyst",
+          logo: Bangladesh_Cricket_Board_Logo,
+          image: SayemHossen,
+        },
+        {
+          name: "Anmol",
+          course: "Commentary",
+          //company: "All India Football federation",
+          role: "MRF MMSC FMSCI National Car Racing Championship, 2023",
+          //logo: logo_1_sc,
+          image: Anmol,
+        },
+        {
+          name: "Junaid Ahmed",
+          course: "Commentary",
+          //company: "All India Football federation",
+          // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          logo: santhoshtrophy,
+          image: JunaidAhmed,
+        },
+        {
+          name: "Neerav Wedhwani",
+          course: "Commentary",
+          //company: "All India Football federation",
+          // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          logo: Squashworldcup,
+          image: NeeravWedhwani,
+        },
+        {
+          name: "Allen James",
+          course: "Commentary",
+          //company: "All India Football federation",
+          // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          logo: IDCA,
+          image: AllenJames,
+        }
+
+        
 ];
 
 

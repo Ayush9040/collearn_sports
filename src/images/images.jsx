@@ -97,6 +97,13 @@ import longArrow from '../assets/longArrow.svg';
 import infosysSpringboard from '../assets/infosysSpringboard.svg';
 // import NSDC from '../assets/NSDC.svg';
 import pravartak from '../assets/pravartak.svg';
+import Vigneshram from '../assets/Vigneshram.jpg';
+import PranavKhandale1 from '../assets/PranavKhandale1.jpeg';
+import SayemHossen from '../assets/Sayem Hossen.jpg';
+import JunaidAhmed from '../assets/Junaid Ahmed.jpg';
+import NeeravWadhwani from '../assets/Neerav Wadhwani.jpg';
+import AllenJames from '../assets/Allen James.jpg';
+import OkechukwuJamal_Linkedin from '../assets/Okechukwu Jamal_Linkedin.png';
 
 
 
@@ -199,4 +206,12 @@ export {
     longArrow,
     infosysSpringboard,
     pravartak,
+    Vigneshram,
+    PranavKhandale1,
+    OkechukwuJamal_Linkedin,
+    SayemHossen,
+    JunaidAhmed,
+    NeeravWadhwani,
+    AllenJames
+
 }

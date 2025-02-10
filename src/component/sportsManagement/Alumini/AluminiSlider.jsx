@@ -115,6 +115,7 @@ const sliderData = [
     logo: mhc_1,
     image: Nithini_hca,
   },
+  
   // {
   //   name: "Navateja",
   //   course: "Cricket Umpiring",
