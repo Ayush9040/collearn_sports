@@ -17,7 +17,7 @@ const Curriculum = () => {
               target="_blank"
               className={"downloadBrochure"}
             >
-              Download Brouchure
+              Download Brochure
             </a>
           </button>
         </div>
