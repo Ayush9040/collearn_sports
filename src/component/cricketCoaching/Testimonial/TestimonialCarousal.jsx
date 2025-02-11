@@ -204,7 +204,7 @@ const TestimonialsCarousel2 = () => {
         <h3 className={styles.subtitle}>Discover the Impact of our Programs</h3>
 
         <div className={styles.singlecontainer}>
-          <h3 className={styles.title1}>Collearn Alumni Works here</h3>
+          <h3 className={styles.title1}>Real Stories, Real Success</h3>
 
           {/* Custom Navigation Buttons */}
           <div className={styles.controls}>
