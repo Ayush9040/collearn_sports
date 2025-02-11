@@ -603,6 +603,14 @@
     line-height: 20px !important;
     font-weight: 400 !important;
   }
+
+  .CareerPlanCard_learn_button {
+    padding: 0px 8px;
+  }
+
+  /* .wrapper_download {
+    flex-direction: column;
+  } */
 }
 
 .customPagination span {
@@ -615,3 +623,4 @@
   color: red;
   font-weight: bold;
 }
+
