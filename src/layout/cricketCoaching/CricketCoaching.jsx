@@ -13,6 +13,7 @@ import NeedMoreHelp1 from "../../component/cricketCoaching/Help/NeedMoreHelp"
 import Curriculum from "../../component/cricketCoaching/Curriculum/Curriculum"
 import AluminiSlider1 from "../../component/cricketCoaching/Alumini/AluminiSlider"
 import MentorsCarousel from "../../component/cricketCoaching/mentors/MentorsCarousel"
+import WhereAreTheyNow from "../../component/cricketCoaching/WhereAreTheyNow/WhereAreTheyNow"
 
 
 
@@ -23,6 +24,7 @@ const CricketCoaching = () => {
      <AnalyticsHero1/>
     <Partners/>
   <AchievementCard/> 
+  <WhereAreTheyNow/>
    {/* <AluminiSlider1/>  */}
    <Content1/>
      <Curriculum/>

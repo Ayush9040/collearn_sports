@@ -21,7 +21,7 @@ import RoshanSuvarna from "../../../assets/RoshanSuvarna_Linkedin.png";
 import AdityaKulyelekhar from "../../../assets/AdityaKukalyekar_Linkedin.png";
 import KshitijKumar from "../../../assets/KshitijKumar_Linkedin.png";
 import PranavKhandele from "../../../assets/PranavKhandale_Linkedin.png";
-import SayemHosen from "../../../assets/SayemHosen_Linkedin.png";
+import SayemHosen from "../../../assets/Sayem Hossen.jpg";
 import OmkarGaonkar from "../../../assets/OmkarGaonkar_Linkedin.png";
 import SudharshanSridharan from "../../../assets/SudharshanSridharan_Linkedin.png";
 import LinkedinPicture from "../../../assets/linkedin_logo.png";
