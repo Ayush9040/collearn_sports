@@ -5,7 +5,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 32px;
+    gap: 24px;
 }
 .SportsCareerStart h4{
     font-family:var(--font-urbanist);
@@ -23,7 +23,7 @@
     text-align: center;
 }
 .SportsCareerStart_button{
-    margin-top: 32px;
+    /* margin-top: 32px; */
     display: flex;
     gap: 32px;
 }

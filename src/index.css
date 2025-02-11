@@ -261,7 +261,7 @@ html {
 
 .unfilledBtn {
   height: 48px;
-  padding: 8px 24px ;
+  padding: 8px 24px;
   background-color: #ffffff;
   border-radius: 4px;
   border: 1px solid rgba(18, 102, 171, 1);
@@ -276,13 +276,32 @@ html {
   color: #1266ab;
 }
 
-.d-flex{
+.d-flex {
   display: flex;
   align-items: center;
 }
-.expertHeader.d-flex >button{
-  margin-left:auto;
+
+.expertHeader.d-flex>button {
+  margin-left: auto;
   margin-right: 6%;
+}
+
+.ExcellenceBrand img {
+  max-width: 150px;
+  object-fit: contain;
+}
+
+.ExcellenceBrand {
+  margin-top: 105px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 2.5rem;
+  padding-left: 3rem;
+}
+.ExcellenceBrand >a{
+  display: inline-block;
+  max-width: 150px;
 }
 
 @media (max-width:1204px) {
@@ -309,10 +328,52 @@ html {
     margin: auto 18px;
     margin-top: 32px;
   }
-  .expertHeader.d-flex{
+
+  .expertHeader.d-flex {
     flex-direction: column;
   }
-  .expertHeader.d-flex >button{
-    margin-right:auto;
+
+  .expertHeader.d-flex>button {
+    margin-right: auto;
+  }
+
+  .ExcellenceBrand img {
+    max-width: 90px;
+  }
+  .ExcellenceBrand >a{
+    display: inline-block;
+    max-width: 90px;
+  }
+  .ExcellenceAwards_card p {
+    margin: auto;
+  }
+
+  .ExcellenceBrand {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 1.5rem;
+    padding-left: 0rem;
+  }
+
+  .ExcellenceBrand>img:nth-last-child(2) {
+    justify-self: end;
+  }
+
+  .ExcellenceBrand>img:last-child {
+    grid-column: 2 / span 2;
+    justify-self: center;
+  }
+
+  .ExcellenceAwards>.container {
+    display: flex;
+    overflow-x: auto;
+    justify-content: start;
+    padding: 8px 0;
+  }
+
+  .ExcellenceAwards_card {
+    min-width: 320px;
   }
 }
