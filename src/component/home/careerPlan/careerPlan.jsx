@@ -20,6 +20,7 @@ import carbon_event from '../../../assets/carbon_event.svg'
 import lucide_mic_vocal from '../../../assets/lucide_mic_vocal.svg'
 import fluent_camera from '../../../assets/fluent_camera.svg'
 import lsicon_management from '../../../assets/lsicon_management.svg'
+import home_d from '../../../assets/home_d.png'
 
 const CareerPlan = () => {
   const CareerPlanContent = [
@@ -288,18 +289,18 @@ const CareerPlan = () => {
               </h5> */}
             </div>
             <div className={style.wrapper_download}>
-              <div className={style.CareerPlanCard_learn_button}>
+              <div className={style.CareerPlanCard_learn_button} style={{ background: '#02347D'}}>
                 <p>
                   {" "}
                   <a
-                    style={{ textDecoration: "none", color: "#02347D" }}
+                    style={{ textDecoration: "none", color: "#fff" }}
                     href={content.download}
                     target="_blank"
                   >
-                    Download Now{" "}
+                    Download Brochure{" "}
                   </a>{" "}
                 </p>
-                {icons.ArrowRightIcon}
+                <img src={home_d} alt="" style={{ width: '18px', height: '18px'}} />
               </div>
               {/* {!showmore ?  */}
               <div className={style.CareerPlanCard_learn_button}>
