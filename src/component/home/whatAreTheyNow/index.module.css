@@ -167,7 +167,8 @@
 
  .swiperButtonNext::after,.swiperButtonPrev::after{
     color: var(--Prussian-Blue);
-    font-size:22px;
+    font-size:17px;
+    font-weight: 900;
  }
  .customPagination{
     position: absolute;

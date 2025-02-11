@@ -256,3 +256,16 @@
         /* clip-path: circle(49.3% at 51% 53%); */
     }
 }
+
+/* @media(min-width: 768px) {
+    .LiveWebinarIntro_mob_image {
+        display: none;
+    }
+} */
+
+@media(max-width: 768px) {
+    .LiveWebinarIntro_image  img {
+        /* display: none; */
+        object-fit: contain;
+    }
+}

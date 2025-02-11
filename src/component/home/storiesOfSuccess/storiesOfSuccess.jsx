@@ -370,8 +370,18 @@ const StoriesOfSuccess = () => {
                 </div>
             </div> 
             <div className={`swiper-pagination ${style.customPagination}`}></div>  */}
+            <button
+          className={`${style.unfilledBtns}`}
+          onClick={() => {
+            navigate("/successStories");
+            window.scrollTo(0, 0);
+          }}
+        >
+          View All
+        </button>
       <div className={`swiper-pagination ${style.customPagination}`}></div>
       {/* <div className={`${style.buttonArrangment}`}>  */}
+      
       <div className={`${style.buttonSwiper}`}>
         <div className={`swiper-button-prev ${style.swiperButtonPrev}`}></div>
         <div className={`swiper-button-next ${style.swiperButtonNext}`}></div>

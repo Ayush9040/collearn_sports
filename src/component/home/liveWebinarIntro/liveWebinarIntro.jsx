@@ -44,6 +44,9 @@ const LiveWebinarIntro=(props)=>{
                 <div className={style.LiveWebinarIntro_image}>
                 <button className={`${style.live_btn_2} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>{props.butonname}</button>
                     <img src={props.introimg} alt='Harsha_bhogle' loading='lazy'/>
+                    {/* <div className={style.LiveWebinarIntro_mob_image}>
+                    <img src={props.introimg} alt='Harsha_bhogle' loading='lazy'/>
+                    </div> */}
                 </div>
             </div>
         </div>
