@@ -225,7 +225,9 @@
     .LiveWebinarIntro_image img{
         width: 213px;
         height: 180px;
-        clip-path: circle(52.3% at 51% 57%);
+        position: relative !important;
+        clip-path: none;
+        /* clip-path: circle(52.3% at 51% 57%); */
     }
 
     .LiveWebinarIntro_image {
@@ -243,7 +245,7 @@
     .LiveWebinarIntro_image img{
         width: 165px;
         height: 145px;
-        clip-path: circle(49.3% at 51% 53%);
+        /* clip-path: circle(49.3% at 51% 53%); */
     }
 }
 
@@ -251,6 +253,6 @@
     .LiveWebinarIntro_image img{
         width: 165px;
         height: 145px;
-        clip-path: circle(49.3% at 51% 53%);
+        /* clip-path: circle(49.3% at 51% 53%); */
     }
 }

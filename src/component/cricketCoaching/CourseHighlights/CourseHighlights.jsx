@@ -6,7 +6,6 @@
 
 // const AchievementCard = () => {
 
-
 //   const [isExpanded, setIsExpanded] = useState(false);
 
 //   const accordionData = [
@@ -20,12 +19,11 @@
 //     "Live Quizzes & Assignments: Engage in group-based assignments and quizzes for hands-on learning.",
 //   ];
 
-  
 //   const visibleItems = isExpanded ? accordionData : accordionData.slice(0, 4);
 
 //   return (
 //     <>
-      
+
 //       <div className={styles.container}>
 //         <div className={styles.contentSection}>
 //           <h3 className={styles.subtitle}>Your Path to Success</h3>
@@ -86,12 +84,9 @@
 //               className={styles.image}
 //             />
 //           </div>
-          
-        
-
 
 //       </div>
-      
+
 //     </>
 //   );
 // };
@@ -103,11 +98,9 @@ import styles from "./index.module.css"; // Import the CSS module
 import SujayShetty from "../../../assets/SujayShetty.png";
 import upponarrow from "../../../assets/uppon_arrow.svg";
 import downarrow from "../../../assets/down_arrow.svg";
-import coaching_2 from '../../../assets/coaching_2.png';
+import coaching_2 from "../../../assets/coaching_2.png";
 
 const AchievementCard = () => {
-
-
   const [isExpanded, setIsExpanded] = useState(false);
 
   const accordionData = [
@@ -121,18 +114,16 @@ const AchievementCard = () => {
     // "Live Quizzes & Assignments: Engage in group-based assignments and quizzes for hands-on learning.",
   ];
 
-  
   const visibleItems = isExpanded ? accordionData : accordionData.slice(0, 6);
 
   return (
     <>
-      
       <div className={styles.container}>
         <div className={styles.contentSection}>
           <h3 className={styles.subtitle}>Your Path to Success</h3>
           <h2 className={styles.title}>What You will Achieve</h2>
 
-          <div className={styles.stats}>
+          {/* <div className={styles.stats}>
             <div className={styles.statItem}>
               <span className={styles.rating}>4.9/5</span>
               <p>Collearn Rating</p>
@@ -149,11 +140,7 @@ const AchievementCard = () => {
               <span className={styles.rating}>5+</span>
               <p>Distinguished Mentors</p>
             </div>
-            {/* <div className={styles.statItem}>
-              <span className={styles.rating}>79%</span>
-              <p>Students Placed</p>
-            </div> */}
-          </div>
+          </div> */}
 
           <div className={styles.accordionContainer}>
             {visibleItems.map((item, index) => (
@@ -179,18 +166,12 @@ const AchievementCard = () => {
               /> */}
             </div>
           </div>
-          </div>
+        </div>
 
-           <div className={styles.imageSection}>
-            <img
-              src={coaching_2}
-              alt="Sujay Shetty"
-              className={styles.image}
-            />
-          </div>
-          
-</div>
-      
+        <div className={styles.imageSection}>
+          <img src={coaching_2} alt="Sujay Shetty" className={styles.image} />
+        </div>
+      </div>
     </>
   );
 };
