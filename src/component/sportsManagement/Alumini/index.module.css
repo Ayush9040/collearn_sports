@@ -95,6 +95,7 @@
   height: 275px;
   object-fit: cover;
   border-radius: 8px;
+  object-fit: top;
   box-shadow: #00000029;
 }
 
@@ -170,7 +171,6 @@ background: linear-gradient(white, white) padding-box,
   height: 32px;
   padding: 8px;
 }
-
 
 
 .logo {

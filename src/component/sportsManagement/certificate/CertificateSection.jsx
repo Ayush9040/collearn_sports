@@ -3,6 +3,7 @@ import nsdc_imaginefuture from "../../../assets/nsdc_imagine future.svg";
 import certificateImage from "../../../assets/certificateImage.png";
 import CU_Certificate from '../../../assets/CU_Certificate.jpg'
 import SportsManagement_cert_1 from '../../../assets/SportsManagement_cert_1.jpg'
+import IIT_Madras_Logo from '../../../assets/IIT_Madras_Logo.png'
 
 const CertificateSection = () => {
 
@@ -44,11 +45,9 @@ const CertificateSection = () => {
         <div className={styles.bodysection}>
              <div className={styles.rightsection}> 
                 <div className={styles.logoContainer}>
-                  <img src={nsdc_imaginefuture} alt="NSDC Logo" className={styles.logo} />
+                  <img src={IIT_Madras_Logo} alt="IIT Logo" className={styles.logo} />
                   <p className={styles.text}>
-                    This course is recognized by the National Skill Development
-                    Corporation. You will receive a certificate cobranded by NSDC and
-                    Skill India on successful completion.
+                  This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
                     </p>
                 </div>
                  <div className={styles.leftparabutton}>

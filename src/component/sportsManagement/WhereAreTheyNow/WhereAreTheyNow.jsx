@@ -62,6 +62,7 @@ import NeeravWedhwani from '../../../assets/Neerav Wadhwani.jpg'
 import Squashworldcup from '../../../assets/Squashworldcup.png'
 import AllenJames from '../../../assets/Allen James.jpg'
 import IDCA from '../../../assets/IDCA.png'
+import { Junaid_Ahmed } from "../../../images/images";
 
 const sliderData = [
   {
@@ -215,7 +216,7 @@ const sliderData = [
           //course: "Sports Commentary",
           //company: "All India Football federation",
           role: "Ex Head of Customer Experience",
-          ogo: SFA,
+          logo: SFA,
           image: anusha,
         },
         {
@@ -229,7 +230,7 @@ const sliderData = [
         {
           name: "Sayem Hossen",
           //course: "Sports Commentary",
-          company: "All India Football federation",
+          //company: "All India Football federation",
           role: "Performance Analyst",
           logo: Bangladesh_Cricket_Board_Logo,
           image: SayemHossen,
@@ -292,7 +293,7 @@ const WhereAreTheyNow = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}>Collearn Alumni</h3>
+        <h3 className={styles.subheading}> Overall CoLLearn's Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
           {/* <div className={styles.slider}>

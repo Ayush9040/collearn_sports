@@ -10,6 +10,7 @@ import Roshan_sc from "../../../assets/Roshan_sc.jpg";
 import aakash_em from "../../../../src/assets/aakash_em.jpeg";
 import em_akash from "../../../../src/assets/em_akash.png";
 import Anand_SM_1 from "../../../assets/Anand_SM_1.png";
+import IIT_Madras_Logo from "../../../assets/IIT_Madras_Logo.png";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -109,11 +110,9 @@ const AnalyticsHero1 = () => {
           </div>
 
           <div className={"NSDCCertificate"}>
-            <img src={nsdc} alt="NSDC Logo" />
+            <img src={IIT_Madras_Logo} alt="IIT Logo" />
             <p >
-              This course is recognized by the National Skill Development
-              Corporation. You will receive a certificate cobranded by NSDC and
-              Skill India on successful completion.
+            This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
             </p>
           </div>
         </div>

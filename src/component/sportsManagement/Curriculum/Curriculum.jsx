@@ -149,7 +149,7 @@ const Curriculum = () => {
             <li className={styles.list}>Risk Management and Legal Considerations</li>
           </ul>
         </div>
-      </div>
+    
   
       <button className={styles.readmore} onClick={() => setshowmore(!showmore)}>
         {showmore ? (
@@ -162,6 +162,7 @@ const Curriculum = () => {
           </>
         )}
       </button>
+    </div>
     </div>
   );
   

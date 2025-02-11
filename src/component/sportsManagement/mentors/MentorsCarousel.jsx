@@ -100,42 +100,64 @@ import Ujjwal_4 from '../../../assets/Ujjwal_4.jpg'
 import SayantaSengupta1 from "../../../assets/SayantaSengupta1.jpg"
 import Navatejareddy from "../../../assets/Navateja reddy.jpg"
 import AmitSinha from "../../../assets/Amit Sinha.jpg"
+import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 
 const mentorsData = [
   {
     name: "Anand Balakrishnan",
     title: "Senior Athlete Manager",
     image: AAnand_SM_1, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/anand-balakrishnan-97332723b/",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Gaurav Sundararaman",
     title: "Performance Analyst",
     image: mentor1, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/gaurav-sundararaman-81b3295/",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Karthik Shenoy",
     title: "Indian Sports Industry Worker",
     image: Karthik_2,
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/karthikshenoy",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Ujjwal Bhalla",
     title: "Sports Management Consultant",
     image: Ujjwal_4,
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/ujjwal-bhalla-73a8418",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Sayanta Sengupta",
     title: "TV Presenter & Commentator",
     image: SayantaSengupta1, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/sayanta-sengupta-0970791b1/",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Navateja Reddy",
     title: "Sports Analyst",
     image: Navatejareddy, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/a-navateja-reddy-1644b2178/",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Amit Sinha",
     title: "Social Media Manager",
     image: AmitSinha, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/amit-sinha-61368a164/",
+    linkedinPic: LinkedinPicture,
   },
   // {
   //   name: "Susan Dsilva",
@@ -227,60 +249,77 @@ const MentorsCarousel = () => {
 
   const visibleMentors = mentorsData.slice(startIndex, startIndex + cardsToShow);
 
-  return (
-    <div className={styles.carousel}>
-      <div className={styles.MentorsCarouselHeader}>
-        <div>
-          <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
-          <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
-        </div>
-        <div className={styles.controls}>
-          <button 
-            onClick={handlePrev} 
-            className={styles.arrow}
-            disabled={startIndex === 0}
-          >
-            <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
-          </button>
-          <button 
-            onClick={handleNext} 
-            className={styles.arrow}
-            disabled={startIndex >= mentorsData.length - cardsToShow}
-          >
-            <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
-          </button>
-        </div>
-      </div>
-
-      <div className={styles.mentorsWrapperScroll}>
-        <div 
-          className={styles.mentorsWrapper}
-          style={{
-            transform: `translateX(-${startIndex * (100 / cardsToShow)}%)`,
-          }}
-        >
-          {mentorsData.map((mentor, index) => (
-            <div
-              key={index}
-              className={styles.card}
-            >
-              <div className={styles.imageWrapper}>
-                <img
-                  src={mentor.image}
-                  alt={mentor.name}
-                  className={styles.image}
-                />
-              </div>
-              <div className={styles.MentorsCarouselContent}>
-                <p className={styles.name}>{mentor.name}</p>
-                <p className={styles.title}>{mentor.title}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+  return(
+  <div className={styles.carousel}>
+  <div className={styles.MentorsCarouselHeader}>
+    <div>
+      <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
+      <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
     </div>
-  );
+    <div className={styles.controls}>
+      <button 
+        onClick={handlePrev} 
+        className={styles.arrow}
+        disabled={startIndex === 0}
+      >
+        <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+      </button>
+      <button 
+        onClick={handleNext} 
+        className={styles.arrow}
+        disabled={startIndex >= mentorsData.length - cardsToShow}
+      >
+        <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+      </button>
+    </div>
+  </div>
+
+  <div className={styles.mentorsWrapperScroll}>
+    <div 
+      className={styles.mentorsWrapper}
+      style={{
+        transform: `translateX(-${startIndex * (100 / cardsToShow)}%)`,
+      }}
+    >
+      {mentorsData.map((mentor, index) => (
+        <div
+          key={index}
+          className={styles.card}
+        >
+          <div className={styles.imageWrapper}>
+            <img
+              src={mentor.image}
+              alt={mentor.name}
+              className={styles.image}
+            />
+          </div>
+          <div className={styles.MentorsCarouselContent}>
+            <p className={styles.name}>{mentor.name}</p>
+            <p className={styles.title}>{mentor.title}</p>
+          </div>
+          <div className={styles.linkedinbox}>
+                              <img
+                                src={mentor.linkedinPic}
+                                alt="LinkedIn Logo"
+                                className={styles.linkedinPic}
+                              />
+                              <a
+                                href={mentor?.linkedinURL}
+                                className={styles.linkedin}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {mentor.linkedin}
+                              </a>
+                              </div>
+              </div>
+            ))}
+          </div>
+      </div>
+        </div>
+     
+);
 };
 
 export default MentorsCarousel;
+

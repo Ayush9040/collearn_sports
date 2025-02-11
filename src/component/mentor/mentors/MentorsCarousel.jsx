@@ -127,9 +127,9 @@ const mentorsData = [
   {
     name: "Gaurav Sundararaman",
     title: "Performance Analyst, SRH, ex-ESPN Cricinfo",
-    image: mentor_1, // Replace with actual image path
+    image: mentor_1,
     linkedin: "LinkedIn",
-    linkedinURL: "https://www.linkedin.com/in/gaurav-sundaraman-81b3295/",
+    linkedinURL: "https://www.linkedin.com/in/gaurav-sundararaman-81b3295/",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -143,9 +143,9 @@ const mentorsData = [
   {
     name: "Karthik Shenoy",
     title: "Sports Authority of India, Hockey & Cricket World Cups, London 2012 Olympics",
-    image: mentor_3, // Replace with actual image path
+    image: mentor_3,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/karthikshenoy",
+    linkedinURL: "https://www.linkedin.com/in/karthikshenoy",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -153,7 +153,7 @@ const mentorsData = [
     title: "Founder & CEO @ Ludimos | AI-powered cricket coaching platform",
     image: mentor_4,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/madanraj",
+    linkedinURL: "https://www.linkedin.com/in/madanraj",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -161,15 +161,15 @@ const mentorsData = [
     title: "Cricket Performance Analyst - BCCI",
     image: mentor_5,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/varun-a threya-s",
+    linkedinURL: "https://www.linkedin.com/in/varun-athreya-s",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Bharath Ganesh",
     title: "Head of Digital and Social Media| SunRisers Hyderabad and SunRisers Eastern Cape | ex-Chennai Super King",
-    image: mentor_6, // Replace with actual image path
+    image: mentor_6,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/bharathgan",
+    linkedinURL: "https://www.linkedin.com/in/bharathgan",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -177,7 +177,7 @@ const mentorsData = [
     title: "T20 International Cricket Umpire",
     image: mentor_7,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/aaltosriharsha",
+    linkedinURL: "https://www.linkedin.com/in/aaltosriharsha",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -185,29 +185,29 @@ const mentorsData = [
     title: "Social Media Manager | Meraki Sport and Entertainment, Koninklijke Nederlandse Cricket Bond (KNCB), SunRisers Hyderabad",
     image: mentor_8,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/amit-sinha-6138a164",
+    linkedinURL: "http://linkedin.com/in/amit-sinha-61368a164",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Roshan Shetty",
     title: "International Sports Commentator & TV Presenter | Founder & Director : Sportytude",
-    image: mentor_9, // Replace with actual image path
+    image: mentor_9,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/roshan-shetty-6a269a9",
+    linkedinURL: "http://linkedin.com/in/roshan-shetty-6a2692a9",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Srisha Bhalle",
     title: "ICC Level II Coach | Director - Da One Sports",
-    image: mentor_10, // Replace with actual image path
+    image: mentor_10,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/srisha-bhalle-raghavendra-4414a6b9",
+    linkedinURL: "https://www.linkedin.com/in/srisha-bhalle-raghavendra-4414a6b9",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Abhay Sharma",
     title: "India U19 World Cup Winners Coach (2018)",
-    image: mentor_11, // Replace with actual image path
+    image: mentor_11,
     wikipedia: "Wikipedia",
     wikipediaURL: "https://en.wikipedia.org/wiki/Abhay_Sharma",
     wikipediaPic: WikipediaPicture,
@@ -215,9 +215,9 @@ const mentorsData = [
   {
     name: "Gaurav Sharma",
     title: "Group Head - Social Media, Ting, SportsPundit, Santosh Trophy, Ericsson, T-Mobile",
-    image: mentor_12, // Replace with actual image path
+    image: mentor_12,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/gaurav-sharma-20b368a4",
+    linkedinURL: "https://www.linkedin.com/in/gaurav-sharma-20b368a4",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -225,7 +225,7 @@ const mentorsData = [
     title: "Founder's Office - COO's Desk",
     image: mentor_13,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/aakash-d-k-385273202",
+    linkedinURL: "https://www.linkedin.com/in/aakash-d-k-385273202",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -233,7 +233,7 @@ const mentorsData = [
     title: "Senior Athlete Manager | Go Sports, ex-Vedanta Limited, Kalam Sports",
     image: mentor_14,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/anand-balakrishnan-97332723b",
+    linkedinURL: "https://www.linkedin.com/in/anand-balakrishnan-97332723b",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -241,7 +241,7 @@ const mentorsData = [
     title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
     image: mentor_15,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/sayanta-sengupta-0970791b1",
+    linkedinURL: "https://www.linkedin.com/in/sayanta-sengupta-0970791b1",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -249,7 +249,7 @@ const mentorsData = [
     title: "ex-ESPN, Zee, ESPN STAR",
     image: mentor_16,
     linkedin: "LinkedIn",
-    linkedinURL: "inkedin.com/in/debayan-sen-2027532",
+    linkedinURL: "https://www.linkedin.com/in/debayan-sen-2027532",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -257,39 +257,31 @@ const mentorsData = [
     title: "Ex HR head of Upgrad",
     image: mentor_17,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/susandsilva",
+    linkedinURL: "https://www.linkedin.com/in/susandsilva",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Zoshua Colah",
     title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",
-    image: mentor_18, // Replace with actual image path
+    image: mentor_18,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/zoshuacolah",
+    linkedinURL: "https://www.linkedin.com/in/zoshuacolah",
     linkedinPic: LinkedinPicture,
   },
   {
     name: "Saravana Sabari Rajan",
     title: "Co-Founder, Fisto Sports",
-    image: mentor_19, // Replace with actual image path
+    image: mentor_19,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/sabari85	",
+    linkedinURL: "https://www.linkedin.com/in/sabari85",
     linkedinPic: LinkedinPicture,
   },
-  // {
-  //   name: "Nikhil Gupta",
-  //   title: "Performance Analysis | Football Analytics Consultant | Footyanalytica",
-  //   image: mentor_20, // Replace with actual image path
-  //   linkedin: "LinkedIn",
-  //   linkedinURL: "https://www.linkedin.com/in/nikhil-gupta-145734176/",
-  //   linkedinPic: LinkedinPicture,
-  // },
   {
     name: "Liam Bain - Guest Lecture ",
     title: "Commentator | Presenter | Content Writer",
     image: mentor_21,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/liam-bain-682b84195",
+    linkedinURL: "https://www.linkedin.com/in/liam-bain-682b84195",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -305,7 +297,7 @@ const mentorsData = [
     title: "Sports Analyst | Kadamba Technologies",
     image: mentor_23,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/a-navateja-reddy-1644b2178",
+    linkedinURL: "https://www.linkedin.com/in/a-navateja-reddy-1644b2178",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -313,7 +305,7 @@ const mentorsData = [
     title: "Sports Management Consultant | Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games ",
     image: mentor_24,
     linkedin: "LinkedIn",
-     linkedinURL: "linkedin.com/in/ujjwal-bhalla-73a8418",
+    linkedinURL: "https://www.linkedin.com/in/ujjwal-bhalla-73a8418",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -321,7 +313,7 @@ const mentorsData = [
     title: "Commentator, Actor, Social Media influencer",
     image: mentor_25,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/a-navateja-reddy-1644b2178",
+    linkedinURL: "https://www.linkedin.com/in/a-navateja-reddy-1644b2178",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -329,7 +321,7 @@ const mentorsData = [
     title: "IFTWC, SportsCast India, All India Federation",
     image: mentor_26,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/vaswar-ghosh-0b78b71a8",
+    linkedinURL: "https://www.linkedin.com/in/vaswar-ghosh-0b78b71a8",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -337,11 +329,9 @@ const mentorsData = [
     title: "Voice commentator, Sports anchor, Text commentator",
     image: mentor_27,
     linkedin: "LinkedIn",
-    linkedinURL: "linkedin.com/in/nikkulkarni",
+    linkedinURL: "https://www.linkedin.com/in/nikkulkarni",
     linkedinPic: LinkedinPicture,
   },
-  
- 
 ];
 
 const MentorsCarousel = () => {

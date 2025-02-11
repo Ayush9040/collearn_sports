@@ -86,7 +86,7 @@ const AlumniWorkAreas = () => {
   return (
     <div className={style.AlumniWorkAreas}>
       <h5>
-        CoLLearn Alumni Work with
+        Overall CoLLearn's Alumni Work with
         <br /> the best in the Industry
       </h5>
       <div className={"scrollWrapper"}>
