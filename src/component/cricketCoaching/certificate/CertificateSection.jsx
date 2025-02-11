@@ -59,7 +59,7 @@ const CertificateSection = () => {
             <p className={styles.additionalInfo}>
               Take our <strong>Eligibility Test</strong> to unlock{" "}
               <strong>Scholarship opportunities</strong> and assess your
-              readiness for the Sports Analytics course. Based on your results,
+              readiness for the Cricket Coach course. Based on your results,
               you can qualify for financial aid and secure your spot in the
               program.
             </p>

@@ -12,6 +12,7 @@
 .singlecontainer {
   display: flex;
   justify-content: space-between;
+  margin-bottom: 2rem;
 }
 .subtitle {
   font-family: var(--font-urbanist);
@@ -44,6 +45,7 @@
   align-items: center;
   width: 100%;
   flex-wrap: wrap !important;
+  padding-bottom: 2rem;
 }
 
 .cards {
@@ -578,6 +580,9 @@ font-size: 19px;
     width: 100%;
     overflow: scroll;
   }
+  .singlecontainer {
+    margin-bottom: 0rem;
+  }
 }
 
 
@@ -594,6 +599,7 @@ font-size: 19px;
     overflow-x: auto;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on mobile */
+    padding-bottom: 0rem;
   }
   
   .carousel::-webkit-scrollbar {
