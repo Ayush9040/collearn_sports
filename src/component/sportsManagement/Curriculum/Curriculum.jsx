@@ -112,7 +112,7 @@ const Curriculum = () => {
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
         {/* First Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 1</h3>
+          <h3 className={styles.sessionTitle}>Module 1</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Overview of Sports Management and Career Opportunities</li>
             <li className={styles.list}>Understanding the Sports Ecosystem</li>
@@ -122,7 +122,7 @@ const Curriculum = () => {
   
         {/* Second Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
+          <h3 className={styles.sessionTitle}>Module 2</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Brand Building in Sports: Case Studies</li>
             <li className={styles.list}>Sponsorship Acquisition</li>
@@ -130,7 +130,7 @@ const Curriculum = () => {
             <li className={styles.list}>Fan Engagement and Experience Management</li>
           </ul>
   
-          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <h3 className={styles.sessionTitle}>Module 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Planning and Logistics of Sporting Events</li>
             <li className={styles.list}>Venue and Facility Management</li>
@@ -141,7 +141,7 @@ const Curriculum = () => {
   
         {/* Third Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 4</h3>
+          <h3 className={styles.sessionTitle}>Module 4</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Financial Planning and Budgeting</li>
             <li className={styles.list}>Economic Impact of Major Sports Events</li>

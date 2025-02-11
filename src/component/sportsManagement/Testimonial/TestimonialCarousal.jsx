@@ -735,15 +735,16 @@ const TestimonialsCarousel2 = () => {
             </div>
           </div>
         )}
-        <div className={styles.dots}>
-          {AlumniStoriesOfSuccess.map((_, index) => (
-            <span
-              key={index}
-              className={`${styles.dot} ${index === currentIndex ? styles.activeDot : ""}`}
-              onClick={() => setCurrentIndex(index)}
-            ></span>
-          ))}
-        </div>
+       <div className={styles.dots}>
+  {AlumniStoriesOfSuccess.map((_, index) => (
+    <span
+      key={index}
+      className={`${styles.dot} ${index === currentIndex ? styles.activeDot : ""}`}
+      onClick={() => setCurrentIndex(index)} // Ensure dots update the index
+    ></span>
+  ))}
+</div>
+
       </div>
     </div>
   );

@@ -83,7 +83,7 @@
 
 import styles from "./index.module.css"; // CSS Module for styling
 import { useState } from "react";
-import mentor1 from "../../../assets/mentor1.png";
+//import mentor1 from "../../../assets/mentor1.png";
 import mentor2 from "../../../assets/mentor2.png";
 import mentor3 from "../../../assets/mentor3.png";
 import mentor4 from "../../../assets/mentor4.png";
@@ -95,7 +95,7 @@ import Liam_Bain from "../../../assets/Liam Bain.jpg"
 import Sriharsha_Finland_2 from '../../../assets/Sriharsha_Finland_2.jpg'
 import AAnand_SM_1 from '../../../assets/AAnand_SM_1.png'
 import Karthik_2 from '../../../assets/Karthik_2.jpeg'
-import Gaurav_Sundararaman from '../../../assets/Gaurav_Sundararaman.png'
+import mentor1 from '../../../assets/mentor1.png'
 import Ujjwal_4 from '../../../assets/Ujjwal_4.jpg'
 import SayantaSengupta1 from "../../../assets/SayantaSengupta1.jpg"
 import Navatejareddy from "../../../assets/Navateja reddy.jpg"
@@ -110,7 +110,7 @@ const mentorsData = [
   {
     name: "Gaurav Sundararaman",
     title: "Performance Analyst",
-    image: Gaurav_Sundararaman, // Replace with actual image path
+    image: mentor1, // Replace with actual image path
   },
   {
     name: "Karthik Shenoy",
@@ -210,56 +210,74 @@ const mentorsData = [
 // export default MentorsCarousel;
 
 
+
 const MentorsCarousel = () => {
-  const [showFirst, setShowFirst] = useState(true);
+  const [startIndex, setStartIndex] = useState(0);
+  const cardsToShow = 4;
 
   const handleNext = () => {
-    setShowFirst(false);
+    setStartIndex((prevIndex) => 
+      Math.min(prevIndex + 1, mentorsData.length - cardsToShow)
+    );
   };
 
   const handlePrev = () => {
-    setShowFirst(true);
+    setStartIndex((prevIndex) => Math.max(0, prevIndex - 1));
   };
+
+  const visibleMentors = mentorsData.slice(startIndex, startIndex + cardsToShow);
 
   return (
     <div className={styles.carousel}>
       <div className={styles.MentorsCarouselHeader}>
-          <div>
-              <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
-              <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
-          </div>
-          <div className={styles.controls}>
-            <button onClick={handlePrev} className={styles.arrow}>
-              <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
-            </button>
-            <button onClick={handleNext} className={styles.arrow}>
-              <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
-            </button>
-          </div>
+        <div>
+          <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
+          <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
+        </div>
+        <div className={styles.controls}>
+          <button 
+            onClick={handlePrev} 
+            className={styles.arrow}
+            disabled={startIndex === 0}
+          >
+            <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+          </button>
+          <button 
+            onClick={handleNext} 
+            className={styles.arrow}
+            disabled={startIndex >= mentorsData.length - cardsToShow}
+          >
+            <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+          </button>
+        </div>
       </div>
-       <div className={styles.mentorsWrapperScroll}>
-          <div className={styles.mentorsWrapper}>
-            {mentorsData.map((mentor, index) => (
-              <div
-                key={index}
-                className={`${styles.card} ${
-                  (showFirst && index < 4) || (!showFirst && index >= 4) ? styles.active : styles.inactive
-                }`}
-              >
-                <div className={styles.img_mentor_wrapper}>
+
+      <div className={styles.mentorsWrapperScroll}>
+        <div 
+          className={styles.mentorsWrapper}
+          style={{
+            transform: `translateX(-${startIndex * (100 / cardsToShow)}%)`,
+          }}
+        >
+          {mentorsData.map((mentor, index) => (
+            <div
+              key={index}
+              className={styles.card}
+            >
+              <div className={styles.imageWrapper}>
                 <img
                   src={mentor.image}
                   alt={mentor.name}
                   className={styles.image}
                 />
-                </div>
-                <div className={styles.MentorsCarouselContent}>
-                    <p className={styles.name}>{mentor.name}</p>
-                    <p className={styles.title}>{mentor.title}</p>
-                </div>
               </div>
-            ))}
-          </div>
+              <div className={styles.MentorsCarouselContent}>
+                <p className={styles.name}>{mentor.name}</p>
+                <p className={styles.title}>{mentor.title}</p>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

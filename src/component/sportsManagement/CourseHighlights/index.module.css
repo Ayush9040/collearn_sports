@@ -50,7 +50,7 @@
 .statItem {
   display: flex;
   flex-direction: column;
-  width: 82px;
+  width: 92px;
   height: 84px;
 }
 
@@ -110,10 +110,10 @@ ul li::marker {
 .image {
   width: 513px;
   height: 513px;
-  margin-top: 140px;
+  /* margin-top: 140px; */
   margin-left: 38px;
-  border-radius: 20px;
-  object-fit: contain;
+  /* margin-top: 30px; */
+    height: 90%;
 }
 
 .accordionContainer {
@@ -155,8 +155,8 @@ ul li::marker {
   left: 50px;
 }
 
-.showMoreButton:hover {
-  color: #1c2131;
+.show-more-button:hover {
+  background-color: #e9e9e9;
 }
 
 .collapsed {
@@ -170,14 +170,14 @@ ul li::marker {
 }
 
 
-
 @media (min-width: 1350px) and (max-width: 1380px) {
   .image {
     width: 521px;
-        height: 669px;
-        margin-top: 50px;
-        margin-left: 39px;
-    
+    height: 521px;
+    margin-top: 153px;
+    margin-left: 39px;
+    height: 90%;
+    margin-top: 30px;
   }
 }
 
@@ -540,9 +540,9 @@ ul li::marker {
   .statItem p {
     font-family: var(--font-figtree);
     font-size: 12px;
-    width: 57px;
+    /* width: 57px; */
   }
   .stats {
-    height: 115px;
+    height: 145px;
   }
 }
