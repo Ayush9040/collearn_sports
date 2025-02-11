@@ -135,7 +135,7 @@
 .buttonSwiper {
     position: absolute;
     padding: 22px;
-    width: 150px;
+    width: 138px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -163,7 +163,8 @@
 
  .swiperButtonNext::after,.swiperButtonPrev::after{
     color: var(--Prussian-Blue);
-    font-size:22px;
+    font-size:17px;
+    font-weight: 900;
  }
 
  .customPagination{
@@ -1023,3 +1024,30 @@
   .swiper-pagination-bullets.swiper-pagination-horizontal {
     display: none;
   } */
+
+  .unfilledBtns {
+    height: 48px;
+    padding: 8px 24px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    border: 1px solid rgba(18, 102, 171, 1);
+    font-family: var(--font-figtree);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 32px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    cursor: pointer;
+    color: #1266ab;
+    position: absolute;
+    top: 65px;
+    right: 20%;
+
+  }
+
+  @media(max-width: 740px) {
+    .unfilledBtns{
+      display: none;
+    }
+  }

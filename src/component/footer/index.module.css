@@ -175,3 +175,10 @@
 .footerLinks:hover {
     cursor: pointer;
 }
+
+.CollearnFooter_media {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
