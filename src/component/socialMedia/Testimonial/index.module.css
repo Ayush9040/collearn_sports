@@ -370,6 +370,12 @@
   height: 156px;
   margin: 20px 0px 16px 0px;
   text-align: justify;
+  overflow: scroll;
+}
+
+.modalFeedback::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
 }
 
 @media (min-width:1280px) and (max-width: 1380px){

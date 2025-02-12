@@ -77,7 +77,7 @@ document.body.appendChild(s);
                         alt="Certificate Icon"
                         className={styles.icon}
                       />
-                      Signed Certificate Endorsed by NSDC and CoLLearn
+                      Joint and Certification Endorsed by NSDC and CoLLearn
                     </li>
                   </ul>
 
@@ -103,9 +103,14 @@ document.body.appendChild(s);
                 
 
           <img
-                  className={styles.mentorImage}
+                  className={`${styles.mentorImage} cursor`}
                   src={mentor_b_3}
                   alt="Gaurav Sundararaman"
+                  onClick={() => {
+                    document
+                      .getElementById("ourmentors")
+                      ?.scrollIntoView({ behavior: "smooth" });
+                  }}
                 />  
 
                 {/* <div className={styles.mentorPhoto}>
