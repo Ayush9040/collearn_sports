@@ -44,6 +44,7 @@
   align-items: center;
   width: 100%;
   flex-wrap: wrap !important;
+  margin-top: 2rem;
 }
 
 .cards {
@@ -59,10 +60,10 @@
 
 .card {
   width: 396px;
-  height: 318px;
+  height: 330px;
   background: #ffffff;
   border-radius: 8px;
-  padding: 25px 24px 29px 24px;
+  padding: 25px 24px 29px 12px;
   text-align: left;
   position: relative;
   border: 1px solid #e4e4e4;
@@ -75,6 +76,7 @@
 .profilePic {
   width: 64px;
   height: 64px;
+  min-width: 64px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -600,7 +602,7 @@ font-size: 23px;
   }
   
   .card {
-    flex: 0 0 80%; /* Set card width (80% of the container) */
+    /* flex: 0 0 80%;  */
     background-color: #f8f9fa;
     border-radius: 8px;
     padding: 16px;

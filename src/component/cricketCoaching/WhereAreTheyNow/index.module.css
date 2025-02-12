@@ -179,7 +179,7 @@
     height: 139px;
     margin-top: 12px;
     z-index: 2;
-    object-fit: cover;
+    object-fit: contain ;
   }
   
   .company {

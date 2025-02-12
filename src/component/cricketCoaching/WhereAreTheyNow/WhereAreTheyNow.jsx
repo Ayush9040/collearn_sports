@@ -10,6 +10,19 @@ import Manonmayee from "../../../assets/Manonmayee.jpg";
 import alumini3 from "../../../assets/alumini3.png";
 import company3 from "../../../assets/company3.png";
 import sportsauthorityofgujrat from "../../../assets/sportsauthorityofgujrat.png";
+import Vigneshram from "../../../assets/Vigneshram.jpg";
+import spoda_logo from "../../../assets/spoda_logo.svg";
+import Sujayshetty from "../../../assets/Sujay Shetty.jpg";
+import groupmworldwide_logo from "../../../assets/groupmworldwide_logo.jpg";
+import HardikMehta from "../../../assets/Hardik Mehta.jpg";
+import fancode_logo from "../../../assets/fancode_logo.jpg";
+import company7 from "../../../assets/company7.png";
+import alumini7 from "../../../assets/alumini7.png";
+import SFA from "../../../assets/SFA.png";
+import anusha from "../../../assets/anusha.jpeg";
+import Ashish from '../../../assets/Ashish.jpg'
+import SportsAuthority  from '../../../assets/Sports Authority.jpg'
+
 import { A11y } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -37,6 +50,48 @@ const sliderData = [
     role: "COO Desk - Founder's Office",
     logo: company3,
     image: alumini3,
+  },
+  {
+    name: "Vigneshram",
+    course: "Cricket Coach Education",
+    role: "Intern",
+    logo: spoda_logo,
+    image: Vigneshram,
+  },
+  {
+    name: "Sujay Shetty",
+    course: "Cricket Coach Education",
+    role: "Business Director",
+    logo: groupmworldwide_logo,
+    image: Sujayshetty,
+  },
+  {
+    name: "Hardik Mehta",
+    course: "Cricket Coach Education",
+    role: "Sports Operation",
+    logo: fancode_logo,
+    image: HardikMehta,
+  },
+  {
+    name: "Shrikar Mehrotra",
+    course: "Cricket Coach Education",
+    role: "Graphic Designer",
+    logo: company7,
+    image: alumini7,
+  },
+  {
+    name: "Anusha Ramchandran",
+    course: "Cricket Coach Education",
+    role: "Ex Head of Customer Experience",
+    logo: SFA,
+    image: anusha,
+  },
+  {
+    name: "Ashish Jadhav",
+    course: "Cricket Coach Education",
+    role: "Operations",
+    logo: SportsAuthority,
+    image: Ashish,
   },
 ];
 
