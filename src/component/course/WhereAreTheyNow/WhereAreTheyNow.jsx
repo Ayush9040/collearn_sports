@@ -21,6 +21,38 @@ import company5 from "../../../assets/company5.png";
 import company6 from "../../../assets/company6.png";
 import company7 from "../../../assets/company7.png";
 import company8 from "../../../assets/company8.png";
+import SayemHossen from '../../../assets/Sayem Hossen.jpg'
+import Bangladesh_Cricket_Board_Logo from '../../../assets/Bangladesh_Cricket_Board_Logo.png'
+import Manonmayee from '../../../assets/Manonmayee.jpg'
+import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.png'
+import Ajay from '../../../assets/Ajay.jpg'
+//import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.png'
+import Sujayshetty from '../../../assets/Sujay Shetty.jpg'
+import groupmworldwide_logo from '../../../assets/groupmworldwide_logo.jpg'
+import seethapathirao from '../../../assets/seethapathirao.jpg';
+import  SportsVillage from '../../../assets/SportsVillage.png';
+import Shivang from '../../../assets/Shivang.jpg'
+import cricbuzzcom_logo from '../../../assets/cricbuzzcom_logo.jpg'
+import Sudharshan from '../../../assets/Sudharshan.jpg'
+import RealTiger from '../../../assets/RealTiger.jpg'
+import tanvi_takane from '../../../assets/tanvi_takane.png'
+import Kolhapur_tuskers from '../../../assets/Kolhapur_tuskers.svg'
+import anusha from '../../../assets/anusha.jpeg'
+import SFA from '../../../assets/SFA.png'
+import Madhu from '../../../assets/Madhu.jpg'
+import kadamba1 from '../../../assets/kadamba1.jpeg'
+import ajay1 from '../../../assets/ajay1.jpg'
+import kevin from '../../../assets/kevin.jpeg'
+import SURYANARAYANANS from '../../../assets/SURYANARAYANAN S.jpg'
+import cricketcom_logo from '../../../assets/cricketcom_logo.jpg'
+import ANMOLJAIN from '../../../assets/ANMOLJAIN.jpg'
+import Crictracker from '../../../assets/Crictracker.jpg'
+import TANISHQ from '../../../assets/TANISHQ.jpg'
+import indianexpress from '../../../assets/indianexpress.png'
+import BISWAJIT from '../../../assets/BISWAJIT.jpg'
+import Telangana from '../../../assets/Telangana.jpg'
+import Roop from '../../../assets/Roop.jpg'
+import Aromal from '../../../assets/Aromal.jpg'
 import {  A11y } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
@@ -87,6 +119,136 @@ const sliderData = [
     logo: company8,
     image: alumini8,
   },
+  {
+            name: "Sayem Hossen",
+            //course: "Sports Commentary",
+            //company: "All India Football federation",
+            role: "Performance Analyst",
+            logo: Bangladesh_Cricket_Board_Logo,
+            image: SayemHossen,
+  },
+  {
+          name: "Manonmayee",
+          course: "sports analyst",
+          //company: "Indian deaf cricket",
+          // role: "Content (Sports)",
+          logo: sportsauthorityofgujrat,
+          image: Manonmayee,
+  },
+  {
+    name: "Ajay Santhanam",
+    //course: "Sports Analytics Course",
+    role: "Performance Analyst",
+    // logo: company7,
+    image: Ajay,
+  },
+  {
+          name: "Sujay Shetty",
+          //course: "Sports Journalism",
+          role: "Business Director",
+          logo: groupmworldwide_logo,
+          image: Sujayshetty,
+  },
+  {
+    name: "Seethapathi Rao Voolapalli",
+    //course: "Sports Analytics Course",
+    role: "Data Science consultant",
+    logo: SportsVillage,
+    image: seethapathirao,
+  },
+  {
+    name: "Shivang Gaba",
+    //course: "Sports Analytics Course",
+    role: "Content Specialist",
+    logo: cricbuzzcom_logo,
+    image: Shivang,
+  },
+  {
+    name: "Sudharshan Sridharan",
+    //course: "Sports Analytics Course",
+    role: "Cricket Statistician",
+    logo: RealTiger,
+    image: Sudharshan,
+  },
+  {
+    name: "Tanvi Takane",
+    //course: "Sports Analytics Course",
+    role: "Performance Analyst",
+    logo: Kolhapur_tuskers,
+    image: tanvi_takane,
+  },
+  {
+    name: "Madhusoodhanan",
+    //course: "Sports Analytics Course",
+    role: "Cricket Analyst",
+    logo: kadamba1,
+    image: Madhu,
+  },
+  {
+    name: "Ajay Santhanam",
+    //course: "Sports Analytics Course",
+    role: "Cricket Analyst",
+    logo: kadamba1,
+    image: ajay1,
+  },
+  {
+    name: "Kevin Xaviour",
+    //course: "Sports Analytics Course",
+    role: "Data Analyst",
+    logo: kadamba1,
+    image: kevin,
+  },
+  {
+           name: "Anusha Ramchandran",
+           //course: "Sports Commentary",
+           //company: "All India Football federation",
+           role: "Ex Head of Customer Experience",
+           logo: SFA,
+           image: anusha,
+  },
+  {
+    name: "SURYANARAYANAN S",
+    //course: "Sports Analytics Course",
+    role: "Senior Data Scientist",
+    logo: cricketcom_logo,
+    image: SURYANARAYANANS,
+  },
+  {
+    name: "ANMOL JAIN",
+    //course: "Sports Analytics Course",
+    role: "Social Media Executive",
+    logo: Crictracker,
+    image: ANMOLJAIN,
+  },
+  {
+    name: "TANISHQ VADDI",
+    //course: "Sports Analytics Course",
+    role: "Journalist, Researcher",
+    logo: indianexpress,
+    image: TANISHQ,
+  },
+  {
+    name: "BISWAJIT Talukdar",
+    //course: "Sports Analytics Course",
+    role: "Journalist",
+    logo: Telangana,
+    image: BISWAJIT,
+  },
+  {
+    name: "Roop Ashwin",
+    //course: "Sports Analytics Course",
+    role: "Sports Analyst",
+    logo: kadamba1,
+    image: Roop,
+  },
+  {
+    name: "Aromal Sen",
+    //course: "Sports Analytics Course",
+    role: "Sports Analyst",
+    logo: kadamba1,
+    image: Aromal,
+  },
+
 ];
 
 const AluminiSlider1 = () => {
@@ -107,7 +269,7 @@ const AluminiSlider1 = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}>CoLLearn Alumni</h3>
+        <h3 className={styles.subheading}>Overall CoLLearn's Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
           {/* <div className={styles.slider}>

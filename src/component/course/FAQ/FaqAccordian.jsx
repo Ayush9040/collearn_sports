@@ -7,7 +7,7 @@ const faqData = [
   {
     question: "Who is this program designed for?",
     answer:
-      "This program is designed for people who want to evaluate sports analytics as a serious career. They want to know about sports analytics opportunities in India. At the same time, the program is designed in such a way so that you take the first step towards Sports Analytics.",
+      "This program is designed for individuals looking to explore sports analytics as a serious career. It provides insights into sports analytics opportunities in India while equipping you with the knowledge and skills to kickstart your journey in the field.",
   },
   {
     question: "Will this course be live or pre-recorded?",
@@ -33,7 +33,7 @@ const faqData = [
     question:
       "What does the program offer in terms of instruction?",
     answer:
-      "Our program includes over 10 weeks of LIVE-Online Classes conducted by an experienced analyst. You'll receive in-depth training on the intricacies of analytics and then 6 months of Mentorship cum Support.",
+      "Our program includes over 10 weeks of LIVE-Online classes conducted by an experienced analyst. You will receive in-depth training on the intricacies of analytics and then 6 months of mentorship cum support.",
   },
   {
     question:
@@ -45,31 +45,31 @@ const faqData = [
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program spans six months.This will start after the live classes under the guidance of our expert, where he will be sharing internship and job opportunities. You will get a Live-Project with a Netherland-based Sports Analytics company, Ludimos BV. and another Live-Project with Kadamba Technologies, a leading Indian Sports Analytics Company. We will also be guiding you in cracking those interviews. We will be reviewing your work and giving you feedback. We will also be discussing the relevant topics related to sports analytics in general. We will also arrange one-on-one discussions with the mentors.",
+      "The mentorship program extends across six months. This will start after the live classes under the guidance of our expert, where he will be sharing internship and job opportunities. You will get projects from Netherland-based Sports Analytics company, Ludimos BV. and leading Indian sports analytics company,Kadamba Technologies. We will also provide you with the placement assistance and guide you in cracking those interviews, review your work and give you feedback. We will help you build a strong body of work, enhance your portfolio, and increase your visibility. Our guidance will refine your skills, showcase your expertise, and elevate your professional presence. We will also arrange one-on-one discussions with the mentors.",
   },
   {
     question:
       "Is there a community or network of analysts I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you'll become a part of a vibrant community of sports analysts.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of sports analytics professionals and aspirants.",
   },
   {
     question:
       "When do the classes start, and what is the schedule?",
     answer:
-      "Dates are not fixed yet. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm.(*Schedule is subject to change in case of inevitable circumstances)",
+      "Dates change with every new batch. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm [IST].(*Schedule is subject to change in case of inevitable circumstances). Please email us at learn@collearnsports.com or WhatsApp us at +919108981949 for further queries.",
   },
   {
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you have to clear the next round of personal interview with a Senior Sport Analyst. In the event of your selection our team will inform you of the further process.",
+      "To enroll in our program, you have to clear an assessment test as well as a personal interview with a senior sports analyst. In the event of your selection, our team will inform you of the further process.",
   },
   {
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide Certificate in collaboration with NSDC and collearn and our program provides you with the training and preparation needed to excel in analytics. We offer guidance and mentorship to help you succeed in the sports analytics field.",
+      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in analytics.",
   },
   {
     question:
@@ -81,7 +81,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you'll be able to kickstart your analytics journey. You'll have the knowledge, practical experience, and a supportive network to launch your sports analytics career.",
+      "After successfully completing our program and mentorship program, you'll be able to kickstart your analytics journey. You will have the knowledge, practical experience, and a supportive network to launch your sports analytics career.",
   },
 ];
 

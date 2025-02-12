@@ -102,11 +102,7 @@ import mentor_16 from "../../../assets/mentor_16.svg";
 import mentor_17 from "../../../assets/mentor_17.svg";
 import mentor_18 from "../../../assets/mentor_18.svg";
 import mentor_19 from "../../../assets/mentor_19.svg";
-
-import mentor_20 from "../../../assets/mentor_19.svg";
-
-//import mentor_20 from "../../../assets/mentor_20.svg";
-
+import mentor_20 from "../../../assets/mentor_20.jpeg";
 import mentor_21 from "../../../assets/mentor_21.svg";
 import mentor_22 from "../../../assets/mentor_22.svg";
 import mentor_23 from "../../../assets/mentor_23.svg";
@@ -266,6 +262,14 @@ const mentorsData = [
     image: mentor_18,
     linkedin: "LinkedIn",
     linkedinURL: "https://www.linkedin.com/in/zoshuacolah",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Nikhil Gupta",
+    title: "Performance Analysis | Football Analytics Consultant | Footyanalytica",
+    image: mentor_20,
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/in/nikhil-gupta-145734176/",
     linkedinPic: LinkedinPicture,
   },
   {

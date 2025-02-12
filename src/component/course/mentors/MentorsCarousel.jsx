@@ -97,7 +97,7 @@ const mentorsData = [
     image: mentor1, // Replace with actual image path
   },
   {
-    name: "Madan Rajgopa",
+    name: "Madan Rajgopal",
     title: "Founder & CEO @ Ludimos | AI-powered cricket coaching platform",
     image: mentor2,
   },
@@ -151,11 +151,13 @@ const MentorsCarousel = () => {
                   index === currentIndex ? styles.active : styles.inactive
                 }`}
               >
+                <div className={styles.imageWrapper}>
                 <img
                   src={mentor.image}
                   alt={mentor.name}
                   className={styles.image}
                 />
+                </div>
                 <div className={styles.MentorsCarouselContent}>
                     <p className={styles.name}>{mentor.name}</p>
                     <p className={styles.title}>{mentor.title}</p>

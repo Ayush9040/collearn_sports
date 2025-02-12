@@ -94,6 +94,8 @@
   .image {
     width: 275px;
     height: 275px;
+    aspect-ratio: 4/4;
+    object-position: top;
     object-fit: cover;
     border-radius: 8px;
     box-shadow: #00000029;

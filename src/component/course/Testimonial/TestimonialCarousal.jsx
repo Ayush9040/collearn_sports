@@ -21,6 +21,8 @@ import SayemHosen from '../../../assets/SayemHosen_Linkedin.png'
 import OmkarGaonkar from '../../../assets/OmkarGaonkar_Linkedin.png'
 import SudharshanSridharan from '../../../assets/SudharshanSridharan_Linkedin.png'
 import LinkedinPicture   from '../../../assets/linkedin_logo.png'
+import { Deep_Gadhia, Pranav_Khandale, Vigneshram, AswathGanesh, ShashankRamesh, Vinay, } from "../../../images/images";
+
 
 const testimonials = [
   {
@@ -44,7 +46,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "OkechukwuJamal",
+    name: "Okechukwu Jamal",
     title: "Nigeria Cricket Federation, Team Performance Analyst",
     feedback:
       "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
@@ -171,6 +173,77 @@ const testimonials = [
     profilePic: SudharshanSridharan,
     linkedinPic: LinkedinPicture,
   },
+  {
+    name: "Deep Gadhia",
+    //title: "Cricket Statistician",
+    feedback:
+      "I’m delighted to share that I’m starting a new position as an Editorial Analyst at Disney Star and ESPN Cricinfo! Looking forward to the exciting opportunities ahead and working with the wonderful team. Would like to thank Gaurav Sundararaman, Srishty Jain and CoLLearn for this opportunity and the constant guidance throughout. Really grateful to them! ",
+    linkedin: "LinkedIn",
+    profilePic: Deep_Gadhia,
+    linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Pranav Khandale",
+    //title: "Cricket Statistician",
+    feedback:
+      "Last few months have been pretty exciting with CoLLearn, Thanks to Gaurav Sundararaman and Roshan Shetty I got a complete different perspective over sports. After a long time I felt that i had taken a right decisions to enrol for the Sports Analysis and Sports Commentary courses. Don't know how far would i go, but trust me this has been an excellent start to a new career. ",
+    linkedin: "LinkedIn",
+    profilePic: Pranav_Khandale,
+    linkedinURL: "https://www.linkedin.com/posts/pranav-khandale-22167213_last-few-months-have-been-pretty-exciting-activity-6778339853491855360-r6ym/?utm_source=share&utm_medium=member_desktop",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Vigneshram",
+    //title: "Cricket Statistician",
+    feedback:
+      "🌟 Thrilled to announce my completion of the Sports Analytics course conducted by Srishty Jain and the entire CoLLearn team ,  under the invaluable guidance of Gaurav Sundararaman. Throughout the course, I worked on hands on projects in cricket, football, and tennis, collaborating with two renowned industry companies to gain practical experience. ",
+    linkedin: "LinkedIn",
+    profilePic: Vigneshram,
+    linkedinURL: "https://www.linkedin.com/posts/vigneshram-s-4003a0203_sports-analytics-certification-activity-7172931073595625472-MPa4?utm_source=share&utm_medium=member_desktop",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Rajat Katyal",
+    //title: "Cricket Statistician",
+    feedback:
+      "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
+    linkedin: "LinkedIn",
+    // profilePic: Vigneshram,
+    linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Ashwath Ganesh",
+    //title: "Cricket Statistician",
+    feedback:
+      "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
+    linkedin: "LinkedIn",
+    profilePic: AswathGanesh,
+    linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Shashank Ramesh",
+    //title: "Cricket Statistician",
+    feedback:
+      "I've always been so passionate about cricket and have invested so much time in watching and understanding the sport!! I came across an ad about the course - Sports Analytics with Gaurav Sundararaman through CoLLearn and thought I'd give it a go. Course was 16 hours long spread across 1 week and trust me, that is the best 1 week I've ever invested in learning something. The course was interactive, fun and so much informative. I learnt a lot of stuff about data related to sports, particularly Cricket!! Gaurav helped me look at Cricket from a different perspective and this perspective is much more interesting.",
+    linkedin: "LinkedIn",
+    profilePic: ShashankRamesh,
+    linkedinURL: "https://www.linkedin.com/posts/sashank-ramesh-a88710172_certificate-ugcPost-6787743281762709504-tM4M/",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Vinay Waingankar",
+    //title: "Cricket Statistician",
+    feedback:
+      "What's better than to trigger the year, equipping some skill. I always wanted to learn in the field of sports & I have already completed the P.G course in Data Science. This course boosted my analytical skills in Sports. Thanks for mentoring CoLLearn & Thanks for your guidance throughout the course",
+    linkedin: "LinkedIn",
+    profilePic: Vinay,
+    linkedinURL: "https://www.linkedin.com/posts/vinaywaingankar_collearn-certified-sports-analytics-ugcPost-6758068069320417280-_hcH/",
+    linkedinPic: LinkedinPicture,
+  },
+  
 ];
 
 const TestimonialsCarousel2 = () => {
