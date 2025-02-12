@@ -38,7 +38,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "GauravShinkar",
+    name: "Gaurav Shinkar",
     title: "Rise Worldwide, Senior Data Analyst",
     feedback:
       "I am glad to share that I have successfully completed the course on Sports Analytics under the guidance of Gaurav Sundararaman, Senior Data Analyst at ESPN. This comprehensive course was designed to provide in-depth knowledge of the sports industry, focusing on key analytical frameworks and crucial factors to consider when studying the field. The assignments were structured to replicate real-world scenarios, enabling me to gain practical insights into Sports Analytics, which made the learning process thrilling and enriching.The mentorship provided was exceptional, and I am especially thankful to Gaurav Sundararaman for his expertise and Srishty Jain for her guidance in exploring job opportunities and building a professional network in the sports industry. This course has enhanced my skills and prepared me for better opportunities in this field.",
@@ -48,7 +48,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "OkechukwuJamal",
+    name: "Okechukwu Jamal",
     title: "Nigeria Cricket Federation, Team Performance Analyst",
     feedback:
       "Finally, I am thrilled to share that I got certified as a Sports Analyst by Collearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank Collearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
@@ -94,15 +94,15 @@ const testimonials = [
     profilePic: AshishMehrotra,
     linkedinPic: LinkedinPicture,
   },
-  {
-    name: "Hemanth Rajkumar",
-    title: "Sports Management Professional",
-    feedback:
-      "I’m delighted to inform you that I successfully completed Collearn's Sports Analytics Course.",
-    linkedin: "LinkedIn",
-    profilePic: HemanthRajkumar,
-    linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "Hemanth Rajkumar",
+  //   title: "Sports Management Professional",
+  //   feedback:
+  //     "I’m delighted to inform you that I successfully completed Collearn's Sports Analytics Course.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: HemanthRajkumar,
+  //   linkedinPic: LinkedinPicture,
+  // },
   {
     name: "Chetan Raj",
     title: "Sports Event Management",
@@ -170,7 +170,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "SudharshanSridharan",
+    name: "Sudharshan Sridharan",
     title: "Cricket Statistician",
     feedback:
       "Being very much passionate about cricket stats and numbers I decided to do this course to get to know more about the Sports Analytics.",
