@@ -56,6 +56,9 @@
       height: fit-content;
   }
 } */
+.scrollingContent {
+  animation: scroll 15s linear infinite !important;
+}
 
 .Partners {
   width: 100%;
@@ -176,6 +179,7 @@
   }
 }
 
+
 .scrollWrapper {
   overflow: hidden;
   width: 100%;
@@ -186,12 +190,12 @@
   display: flex;
   gap: 50px;
   white-space: nowrap;
-  animation: scroll 5s linear infinite; 
+  animation: scroll 10s linear infinite; /* Adjust duration for speed */
 }
 
 .scrollingContent img {
-  width: 88px; /* Adjust the size of the logos */
-  height: 58px;
+  width: 130px; /* Adjust the size of the logos */
+  height: 68px;
   height: auto;
   margin: 0 10px;
   padding: 5px;
@@ -203,7 +207,7 @@
     transform: translateX(0);
   }
   100% {
-    transform: translateX(calc(-30% / 2)); /* Move by half the content width */
+    transform: translateX(calc(-150% / 2)); /* Move by half the content width */
   }
 }
 
