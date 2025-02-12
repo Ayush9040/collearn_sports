@@ -106,7 +106,7 @@ const Curriculum = () => {
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
         {/* First Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 1</h3>
+          <h3 className={styles.sessionTitle}>Module 1</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Importance of social media for sports teams</li>
             <li className={styles.list}>Examples of successful sports teams on social media</li>
@@ -115,7 +115,7 @@ const Curriculum = () => {
 
         {/* Second Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
+          <h3 className={styles.sessionTitle}>Module 2</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Understanding your team's brand voice and tone</li>
             <li className={styles.list}>Setting goals and objectives for your social media presence</li>
@@ -123,7 +123,7 @@ const Curriculum = () => {
             <li className={styles.list}>Developing a content strategy that aligns with your team's mission and values</li>
           </ul>
           
-          <h3 className={styles.sessionTitle}>Session 3</h3>
+          <h3 className={styles.sessionTitle}>Module 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Tools used in the sports industry to create and manage content calendar</li>
             <li className={styles.list}>Case study of pre-season planning with an IPL team</li>
@@ -132,7 +132,7 @@ const Curriculum = () => {
 
         {/* Third Column */}
         <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Session 4</h3>
+          <h3 className={styles.sessionTitle}>Module 4</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Identifying the most effective platforms for sports teams based on audience demographics and platform features</li>
             <li className={styles.list}>Developing a multi-platform approach to social media marketing</li>
