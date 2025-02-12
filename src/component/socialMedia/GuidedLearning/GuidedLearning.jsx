@@ -182,7 +182,7 @@ import portfoliodevelopment from '../../../assets/portfolio_development_icon.svg
 import career from "../../../assets/advanced_career_icon.svg";
 
 const GuidedLearning = () => {
-  const [activeTab, setActiveTab] = useState("placement");
+  const [activeTab, setActiveTab] = useState("learning");
 
   const content = {
     placement: [

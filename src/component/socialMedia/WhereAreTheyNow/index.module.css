@@ -109,7 +109,7 @@
     text-underline-position: from-font;
     text-decoration-skip-ink: none;
     color: #000000e5;
-    width: 200px;
+    /* width: 200px; */
     height: 26px;
   }
   

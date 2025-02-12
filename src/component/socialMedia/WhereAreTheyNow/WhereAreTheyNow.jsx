@@ -36,27 +36,41 @@ import Anurag_Banerjee from '../../../assets/Anurag Banerjee -  AIFF.jpg'
 import logo_1_sc from '../../../assets/logo_1_sc.png'
 import logo_2_sc from '../../../assets/logo_2_sc.png'
 import joy_sc from '../../../assets/joy_sc.jpg'
+import Neha_1 from '../../../assets/Neha_1.jpg'
+import Kadamba_tech from '../../../assets/Kadamba_tech.png';
+import Vishwaa from '../../../assets/Vishwaa.jpg'
+import sportwalk_logo from '../../../assets/sportwalk_logo.jpg'
+import Rakshith from '../../../assets/Rakshith.jpg'
+import Bharat_a_22 from '../../../assets/Bharat_a_22.jpg'
 
 const sliderData = [
   {
-    name: "Anurag Banerjee",
-    course: "Sports Commentary",
-    company: "All India Football federation",
-    // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
-    logo: logo_1_sc,
-    image: Anurag_Banerjee,
+    name: "Neha Shetty",
+    course: "Sports Social Media Management",
+    // company: "All India Football federation",
+     role: "Expert, Panellist & Consultant- The Women's Cricket Podcast (TWCP)",
+    logo: Kadamba_tech,
+    image: Neha_1,
   },
   {
-    name: "Joy Roy",
-    course: "Sports Commentary",
-    company: "Indian deaf cricket",
-    // role: "Content (Sports)",
-    logo: logo_2_sc,
-    image: joy_sc,
+    name: "Vishwaa Rajesh",
+    course: "Sports Social Media Management",
+    // company: "Indian deaf cricket",
+    role: "Social Media Manager",
+    logo: sportwalk_logo,
+    image: Vishwaa,
+  },
+  {
+    name: "Kandukuri Dharma Rakshith ",
+    course: "Sports Social Media Management",
+    // company: "Indian deaf cricket",
+    role: "Operation & Community Head",
+    logo: Bharat_a_22,
+    image: Rakshith,
   },
   // {
   //   name: "Samarth Joshi",
-  //   course: "Sports Journalism",
+  //   course: "Sports Social Media Management",
 
   //   role: "Content Writer",
   //   logo: career_io_logo,

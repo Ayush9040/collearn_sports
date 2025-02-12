@@ -7,7 +7,7 @@ const faqData = [
   {
     question: "Who is this program designed for?",
     answer:
-      "This program  is designed for every sports enthusiast and also people who wish to transition or switch their career into sports or social media marketing and for individuals, freelancers, content creators who are interested in sports, looking to understand the Sports Digital and media ecosystem.",
+      "This program is designed for every sports enthusiast and also people who wish to transition or switch their career into sports or social media marketing and for individuals, freelancers, content creators who are interested in sports, looking to understand the Sports Digital and media ecosystem.",
   },
   {
     question: "Will this course be live or pre-recorded?",
@@ -39,35 +39,35 @@ const faqData = [
     question:
       "I have registered for the course but I haven’t received any confirmation message. What should I do?",
     answer:
-      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@thecollearn.com and we will get in touch with you.",
+      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@collearnsports.com and we will get in touch with you.",
   },
   {
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program spans six months. This will start after the live classes under the guidance of Our Expert, where he will be sharing internship and job opportunities. You will get a Live project with TING, a fully integrated digital and creative agency. We will also be guiding you in cracking those interviews. We will be reviewing your work and giving you feedback. We will also be discussing the relevant topics related to sports social media management in general. We will also arrange one-on-one discussions with the mentors.",
+      "The mentorship program extends across six months. This will start after the live classes under the guidance of Our Expert, where he will be sharing internship and job opportunities. You will get a Live project with TING, a fully integrated digital and creative agency. We will also provide you with the placement assistance and guide you in cracking those interviews, review your work and give you feedback. We will help you build a strong body of work, enhance your portfolio, and increase your visibility. Our guidance will refine your skills, showcase your expertise, and elevate your professional presence. We will also arrange one-on-one discussions with the mentors.",
   },
-  {
-    question: "What exams will I be prepared for during the mentorship program?",
-    answer: "We will prepare you for various umpiring exams, including those conducted by the District, State Cricket Associations & BCCI in India, as well as international exams such as Cricket South Africa Level 1, 2, and 3 umpiring exams. Our goal is to equip you with the knowledge and skills needed to excel in umpiring at various levels."
-  },
+  // {
+  //   question: "What exams will I be prepared for during the mentorship program?",
+  //   answer: "We will prepare you for various umpiring exams, including those conducted by the District, State Cricket Associations & BCCI in India, as well as international exams such as Cricket South Africa Level 1, 2, and 3 umpiring exams. Our goal is to equip you with the knowledge and skills needed to excel in umpiring at various levels."
+  // },
   {
     question:
       "Is there a community or network of social media managers  I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you'll become a part of a vibrant community of sports social media managers.",
+      "Yes, as a participant in our program, you'll become a part of a vibrant community of sports social media management professionals and aspirants.",
   },
   {
     question:
       "When do the classes start, and what is the schedule?",
     answer:
-      "Dates are not fixed yet. You can expect classes on Mondays & Wednesdays, timing of the classes will be 08:00 pm to 10:00 pm.(*Schedule is subject to change in case of inevitable circumstances)",
+      "Dates change with every new batch. You can expect classes on Mondays & Wednesdays, timing of the classes will be 08:00 pm to 10:00 pm.(*Schedule is subject to change in case of inevitable circumstances). Please email us at learn@collearnsports.com or whatsapp us at +919108981949 for further queries.",
   },
   {
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you have to clear the next round of personal interview with a Senior Consultant. In the event of your selection our team will inform you of the further process. ",
+      "To enroll in our program, you have to clear an assessment test. In the event of your selection, our team will inform you of the further process. ",
   },
   {
     question:
@@ -85,7 +85,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you'll be able to kickstart your social media management journey. You'll have the knowledge, practical experience, and a supportive network to launch your sports social media management career.",
+      "After successfully completing our program and mentorship program, you will be able to kickstart your social media management journey. You will have the knowledge, practical experience, and a supportive network to launch your sports social media management career.",
   },
 ];
 const FAQAccordion1 = () => {

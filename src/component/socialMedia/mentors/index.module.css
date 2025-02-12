@@ -507,3 +507,9 @@
 .carousel {
   padding: 60px 125px;
 }
+
+@media(max-width: 720px) {
+  .carousel {
+    padding: 20px 16px;
+  }
+}
