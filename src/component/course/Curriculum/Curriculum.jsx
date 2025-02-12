@@ -18,32 +18,30 @@ const Curriculum = () => {
               >Download Brochure</a></button>
         </div>
       </div>
-      <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
-        <div className={styles.session1}>
-          <h3 className={styles.sessionTitle}>Session 1</h3>
+       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
+              {/* First Column */}
+              <div className={styles["session-column"]}>
+                <h3 className={styles.sessionTitle}>Module 1</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Introduction to Sports Analytics</li>
             <li className={styles.list}>Stats v Analytics</li>
             <li className={styles.list}>Data Collection through Videos</li>
             <li className={styles.list}>Data Visualization</li>
           </ul>
-          <h3 className={styles.sessionTitle}>Session 2</h3>
-
-          <ul className={`${styles.lists} ${styles.colrepo}`}>
-            <li className={styles.list}>Team Reports</li>
-          </ul>
+          </div>
+          {/* Second Column */}
+                 <div className={styles["session-column"]}>
+                   <h3 className={styles.sessionTitle}>Module 2</h3>
           <ul className={styles.lists}>
-            <li className={`${styles.list} ${styles.newcolrepo}`}>
-              Team Reports
-            </li>
-
+            <li className={styles.list}>Team Reports</li>
             <li className={styles.list}>
               Data Analysis - assignments and projects
             </li>
             <li className={styles.list}>Final Report and Presentation</li>
           </ul>
-          <h3 className={styles.sessionTitle}>Session 3</h3>
-          <ul className={styles.lists}>
+          
+          <h3 className={styles.sessionTitle}>Module 3</h3>
+                    <ul className={styles.lists}>
             <li className={styles.list}>
               Career job opportunities (job roles and salaries etc); A day as an
               Analyst
@@ -54,32 +52,34 @@ const Curriculum = () => {
           </ul>
         </div>
 
-        <div className={styles.session4}>
-          {" "}
-          <h3 className={styles.sessionTitle}>Session 4</h3>
-          <ul className={styles.lists}>
+      {/* Third Column */}
+              <div className={styles["session-column"]}>
+                <h3 className={styles.sessionTitle}>Module 4</h3>
+                <ul className={styles.lists}>
             <li className={styles.list}>Video Analytics on Ludimos</li>
             <li className={styles.list}>Tableau and Storytelling in Sports</li>
           </ul>
         </div>
+        <button className={styles.readmore} onClick={() => setshowmore(!showmore)}>
         {showmore ? (
-          <button
-            className={styles.readmore}
-            onClick={() => setshowmore(!showmore)}
-          >
+          <>
             Read Less <span>{icons.ArrowUpIcon}</span>
-          </button>
+          </>
         ) : (
-          <button
-            className={styles.readmore}
-            onClick={() => setshowmore(!showmore)}
-          >
+          <>
             Read More <span>{icons.ArrowDownIcon}</span>
-          </button>
+          </>
         )}
-      </div>
+      </button>
     </div>
+    </div>
+    
   );
+  
 };
 
 export default Curriculum;
+        
+
+
+

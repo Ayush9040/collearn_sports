@@ -53,44 +53,104 @@
 
 
 
+// import style from './index.module.css';
+
+// const HeroSection1 = () => {
+
+//   const addClassToButton = () => {
+//     const button = document.querySelector(`.${style.btn_secondary}`);
+    
+//     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
+//       widgetId: "fa8d07853144ca84bf26c589c41b9a9f", 
+//       baseurl: "widgets.in6.nopaperforms.com", 
+//       formTitle: "Enquiry Form",
+//       titleColor: "#17a43b",
+//       backgroundColor: "#ddd",
+//       iframeHeight: "461px",
+//       buttonbgColor: "#4c79dc",
+//       buttonTextColor: "#FFF",
+//     });
+
+//     var s = document.createElement("script");
+//     s.type = "text/javascript";
+//     s.async = true;
+//     s.src = "https://widgets.in6.nopaperforms.com/emwgts.js"; 
+//     document.body.appendChild(s);
+//   };
+
+//   return (
+//     <div className={style.fullhero_content}>
+//       <div className={style.hero_content1}>
+//         <h1 className={style.hero_title}>Take the First Step Toward Your Sports Career</h1>
+//         <p className={style.hero_description}>
+//           Ready to transform your passion for sports into a successful career? Join our expert-led
+//           courses and gain the skills you need to excel in the sports industry. Start your journey
+//           today!
+//         </p>
+//         <div className={style.hero_buttons}>
+//           <button className={style.btn_primary}>Get Started!</button>
+//           <button 
+//             className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} 
+//             onClick={addClassToButton}
+//           >
+//             Talk to a Counsellor
+//           </button>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default HeroSection1;
+
 import style from './index.module.css';
 
 const HeroSection1 = () => {
-
   const addClassToButton = () => {
-    const button = document.querySelector(`.${style.btn_secondary}`);
-    
+    // Initialize widget configuration
     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
-      widgetId: "fa8d07853144ca84bf26c589c41b9a9f", 
-      baseurl: "widgets.in6.nopaperforms.com", 
+      widgetId: "fa8d07853144ca84bf26c589c41b9a9f",
+      baseurl: "widgets.in6.nopaperforms.com",
       formTitle: "Enquiry Form",
       titleColor: "#17a43b",
       backgroundColor: "#ddd",
       iframeHeight: "461px",
       buttonbgColor: "#4c79dc",
-      buttonTextColor: "#FFF",
+      buttonTextColor: "#FFF"
     });
 
+    // Load widget script
     var s = document.createElement("script");
     s.type = "text/javascript";
     s.async = true;
-    s.src = "https://widgets.in6.nopaperforms.com/emwgts.js"; 
+    s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
     document.body.appendChild(s);
   };
 
   return (
     <div className={style.fullhero_content}>
       <div className={style.hero_content1}>
-        <h1 className={style.hero_title}>Take the First Step Toward Your Sports Career</h1>
+        <h1 className={style.hero_title}>
+          Take the <span style={{ color: 'var(--Amber)' }}>First Step</span> Toward Your{' '}
+          <span style={{ color: 'var(--Sapphire-Blue)' }}>Sports Career</span>
+        </h1>
+        
         <p className={style.hero_description}>
-          Ready to transform your passion for sports into a successful career? Join our expert-led
-          courses and gain the skills you need to excel in the sports industry. Start your journey
-          today!
+          Ready to transform your passion for sports into a successful career? 
+          Join our expert-led courses and gain the skills you need to excel in 
+          the sports industry. Start your journey today!
         </p>
+
         <div className={style.hero_buttons}>
-          <button className={style.btn_primary}>Get Started!</button>
           <button 
-            className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} 
+            className={`${style.btn_primary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+            onClick={addClassToButton}
+          >
+            Get Started!
+          </button>
+          
+          <button 
+            className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
             onClick={addClassToButton}
           >
             Talk to a Counsellor

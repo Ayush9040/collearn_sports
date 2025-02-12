@@ -104,7 +104,9 @@ import JunaidAhmed from '../assets/Junaid Ahmed.jpg';
 import NeeravWadhwani from '../assets/Neerav Wadhwani.jpg';
 import AllenJames from '../assets/Allen James.jpg';
 import OkechukwuJamal_Linkedin from '../assets/Okechukwu Jamal_Linkedin.png';
-
+import AswathGanesh from '../assets/AswathGanesh.jpg'
+import ShashankRamesh from '../assets/ShashankGanesh.jpg'
+import Vinay from '../assets/Vinay.jpg'
 
 
 export {
@@ -212,6 +214,8 @@ export {
     SayemHossen,
     JunaidAhmed,
     NeeravWadhwani,
-    AllenJames
-
+    AllenJames,
+    AswathGanesh,
+    ShashankRamesh,
+    Vinay,
 }

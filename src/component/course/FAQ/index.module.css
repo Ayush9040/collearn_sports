@@ -40,11 +40,21 @@
   margin-left: 124px;
 }
 
-.faqWrapper {
+/* .faqWrapper {
   display: flex;
   flex-direction: column;
   gap: 10px;
   padding: 40px 200px 80px 200px;
+} */
+
+.faqWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 40px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .faqItem {

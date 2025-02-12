@@ -70,12 +70,22 @@
 
 .Drive_wrapper_Top {
     display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    padding-left: 15px;
+    align-items: flex-start; /* Align text to the top */
+    justify-content: space-between; /* Equal spacing */
+    gap: 40px; /* Space between sections */
+   padding-left: 10px;
+   margin: auto;
+    flex-wrap: wrap; /* Responsive support */
+    max-width: 1200px; /* Ensure content stays within a width */
+   
 }
 
-.mission {
+.mission, .vision, .core_vision {
+    width: 30%; /* Keep all sections the same width */
+    text-align: left; /* Center align text */
+}
+
+/* .mission {
     width: 362px;
 }
 
@@ -87,7 +97,7 @@
 
 .core_vision {
     width: 362px;
-}
+} */
 
 .Drive_wrapper_title {
     padding-left: 100px;
