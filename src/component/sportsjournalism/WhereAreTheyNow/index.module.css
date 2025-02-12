@@ -905,7 +905,7 @@
       width: 307px;
       height: 176px;
       margin-top: 25px;
-      margin-left: 0px;
+      margin-left: auto;
     }
   
     .Details {
@@ -1002,7 +1002,7 @@
 
 .buttonSwiper {
     padding: 20px;
-    width: 150px;
+    width: 136px;
     display: flex;
     align-items: center;
     justify-content: space-between;

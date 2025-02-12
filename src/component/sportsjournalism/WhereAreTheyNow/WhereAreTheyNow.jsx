@@ -32,6 +32,8 @@ import krithika_2 from '../../../assets/krithika_2.jpg'
 import company10 from '../../../assets/company10.jpg'
 import samarth_joshi from '../../../assets/samarth_joshi.jpg'
 import career_io_logo from '../../../assets/career_io_logo.jpg'
+import Neha_Shenoy from "../../../assets/Neha Shenoy.jpg"
+import Neha_Shenoy_logo from "../../../assets/Bengaluru Torpedoes.jpg"
 
 const sliderData = [
   {
@@ -53,11 +55,18 @@ const sliderData = [
   {
     name: "Samarth Joshi",
     course: "Sports Journalism",
-
     role: "Content Writer",
     logo: career_io_logo,
     image: samarth_joshi,
   },
+  {
+    name: "Neha Shenoy",
+    course: "Sports Journalism",
+    role: "Content Writer",
+    logo: Neha_Shenoy_logo,
+    image: Neha_Shenoy,
+  },
+  
   // {
   //   name: "Pranav Khandale",
   //   course: " Sports Analytics Course",
@@ -115,7 +124,7 @@ const WhereAreTheyNow = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}>CoLLearn Alumni</h3>
+        <h3 className={styles.subheading}>Overall CoLLearn Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
           {/* <div className={styles.slider}>

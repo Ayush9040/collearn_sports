@@ -33,7 +33,7 @@ const faqData = [
     question:
       "What does the program offer in terms of instruction?",
     answer:
-      "Our program includes over 8 weeks of LIVE-Online Classes conducted by an experienced Sports Journalist. You'll receive in-depth training on the intricacies of sports journalism and then 6 months of Mentorship cum Support.",
+      "Our program includes over 8 weeks of LIVE-Online Classes conducted by an experienced Sports Journalist. You will receive in-depth training on the intricacies of sports journalism and then 6 months of mentorship cum support.",
   },
   {
     question:
@@ -45,43 +45,43 @@ const faqData = [
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program spans six months. This will start after the live classes under the guidance of our expert, where he will be sharing internship and job opportunities. You will get an assignment with leading Sports companies such as Sports Village, Sports For All and Fisto Sports. We will also be guiding you in cracking those interviews. We will be reviewing your work and giving you feedback. We will also be discussing the relevant topics related to sports journalism in general. We will also arrange one-on-one discussions with the mentors.",
+      "The mentorship program extends across six months. This will start after the live classes under the guidance of our expert, where we will be sharing internship and job opportunities. You will get assignments with leading Sports companies such as Fisto Sports.We will also provide you with the placement assistance and guide you in cracking those interviews, review your work and give you feedback. We will help you build a strong body of work, enhance your portfolio, and increase your visibility. Our guidance will refine your skills, showcase your expertise, and elevate your professional presence. We will also arrange one-on-one discussions with the mentors.",
   },
   {
     question:
       "Is there a community or network of journalists I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you'll become a part of a vibrant community of sports journalists.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of sports journalism professionals and aspirants.",
   },
   {
     question:
       "When do the classes start, and what is the schedule?",
     answer:
-      "Dates are not fixed yet. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm.(*Schedule is subject to change in case of inevitable circumstances)",
+      "Dates change with every new batch. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm [IST].(*Schedule is subject to change in case of inevitable circumstances). Please email us at learn@collearnsports.com or WhatsApp us at +919108981949 for further queries.",
   },
   {
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you have to clear the next round of personal interview with a Senior Consultant. In the event of your selection our team will inform you of the further process.",
+      "To enroll in our program, you have to clear an assessment test as well as a personal interview with a senior sports journalist. In the event of your selection, our team will inform you of the further process.",
   },
   {
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide Certificate in collaboration with NSDC and collearn and our program provides you with the training and preparation needed to excel in journalism. We offer guidance and mentorship to help you succeed in the sports journalism field.",
+      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports journalism.",
   },
   {
     question:
       "Are there any scholarships available?",
     answer:
-      "Yes, we provide scholarships based on your performance in the selection process. We also offer flexible payment options in the form of EMIs.",
+      "yes, We provide scholarships based on your performance in the selection process. We also offer flexible payment options in the form of EMIs.",
   },
   {
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you'll be able to kickstart your journalism journey. You'll have the knowledge, practical experience, and a supportive network to launch your sports journalism career.",
+      "After successfully completing our program and mentorship program, you will be able to kickstart your journalism journey. You will have the knowledge, practical experience, and a supportive network to launch your sports journalism career.",
   },
 ];
 
