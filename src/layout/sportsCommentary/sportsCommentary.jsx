@@ -14,11 +14,17 @@ import Curriculum from "../../component/sportsCommentary/Curriculum/Curriculum"
 import AluminiSlider1 from "../../component/sportsCommentary/Alumini/AluminiSlider"
 import MentorsCarousel from "../../component/sportsCommentary/mentors/MentorsCarousel"
 import WhereAreTheyNow from "../../component/sportsCommentary/WhereAreTheyNow/WhereAreTheyNow"
+import { useEffect } from "react"
 
 
 
 
 const SportsCommentary = () => {
+
+  useEffect(()=>{
+      window.scrollTo(0, 0);
+    },[])
+
   return (
    <>
      <AnalyticsHero1/>

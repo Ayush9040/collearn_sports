@@ -13,8 +13,8 @@ import HeroSectionSwiper from '../../component/home/HeroSectionSwiper/HeroSectio
 import Live_web from '../../../src/assets/Live_web.png'
 const HomeLayout=()=>{
     const liveWebinarData={
-        event:'Live Webinar Update',
-        header:'Join our free Live webinar with Gaurav Sundararaman',
+        event:'Webinar Update',
+        header:'Join our free webinar with Gaurav Sundararaman',
         topic:'Learn to analyze the art of sports analytics with the man himself!',
         butonname:'Register Now',
         introimg:Live_web,

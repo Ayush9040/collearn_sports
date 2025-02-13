@@ -14,11 +14,17 @@ import Curriculum from "../../component/cricketCoaching/Curriculum/Curriculum"
 import AluminiSlider1 from "../../component/cricketCoaching/Alumini/AluminiSlider"
 import MentorsCarousel from "../../component/cricketCoaching/mentors/MentorsCarousel"
 import WhereAreTheyNow from "../../component/cricketCoaching/WhereAreTheyNow/WhereAreTheyNow"
+import { useEffect } from "react"
 
 
 
 
 const CricketCoaching = () => {
+
+  useEffect(()=>{
+      window.scrollTo(0, 0);
+    },[])
+
   return (
    <>
      <AnalyticsHero1/>
