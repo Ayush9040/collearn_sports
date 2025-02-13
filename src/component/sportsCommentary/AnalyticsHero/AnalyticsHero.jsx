@@ -1,4 +1,3 @@
-
 import styles from "./index.module.css";
 import live from "../../../assets/live.svg";
 import mentorship from "../../../assets/mentorship.svg";
@@ -6,14 +5,13 @@ import certificate from "../../../assets/certificateicon.svg";
 import nsdc from "../../../assets/nsdc_imagine future.svg";
 import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
-import mentor_logo_2 from "../../../assets/mentor_logo_2.png"
-import Roshan_sc from '../../../assets/Roshan_sc.jpg'
-import sc_roshan from '../../../assets/sc_roshan.png'
+import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
+import Roshan_sc from "../../../assets/Roshan_sc.jpg";
+import sc_roshan from "../../../assets/sc_roshan.png";
 
 const AnalyticsHero1 = () => {
-
   const addClassToButton = () => {
-    const button = document.querySelector(`.${styles.joinButton}`); 
+    const button = document.querySelector(`.${styles.joinButton}`);
 
     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
       widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
@@ -25,12 +23,14 @@ const AnalyticsHero1 = () => {
       buttonbgColor: "#4c79dc", // Button background color
       buttonTextColor: "#FFF", // Button text color
       //referrer: "http://localhost:8000" // Update to match your domain or localhost URL
-  });
+    });
 
-  var s=document.createElement("script"); 
-s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
-document.body.appendChild(s); 
-    
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
+    document.body.appendChild(s);
+
     // Select the button using its class
     // if (button) {
     //   button.classList.add("npfWidget-fa8d07853144ca84bf26c589c41b9a9f"); // Add the specified class
@@ -43,8 +43,7 @@ document.body.appendChild(s);
 
   return (
     <div className={styles.container}>
-
-        {/* <div className={styles.boxContent}>
+      {/* <div className={styles.boxContent}>
           <p className={styles.registerline}>
             <span className={styles.desktopView}>
               <span className={styles.registerline_smalldevice}>
@@ -55,81 +54,95 @@ document.body.appendChild(s);
           </p>
         </div> */}
 
-        <div className={styles.container_analytics}>
-                <div className={styles.analytics_left_side}>
-                    <h2 className={styles.title}>
-                    India’s Ultimate Live Sports Commentary Program
-                        </h2>
+      <div className={styles.container_analytics}>
+        <div className={styles.analytics_left_side}>
+          <h2 className={styles.title}>
+            India’s Ultimate Live Sports Commentary Program
+          </h2>
 
-                      <ul className={styles.features}>
-                          <li>
-                            <img src={live} alt="Live Sessions Icon" className={styles.icon} />
-                            Over 12 LIVE Sessions for Hands-on Learning
-                          </li>
-                          <li>
-                      <img src={mentorship} alt="Mentorship Icon" className={styles.icon} />
-                      6 Months Mentorship and Placement Assistance
-                    </li>
-                    <li>
-                      <img
-                        src={certificate}
-                        alt="Certificate Icon"
-                        className={styles.icon}
-                      />
-                      Signed Certificate Endorsed by NSDC and CoLLearn
-                    </li>
-                  </ul>
+          <ul className={styles.features}>
+            <li>
+              <img
+                src={live}
+                alt="Live Sessions Icon"
+                className={styles.icon}
+              />
+              Over 12 LIVE Sessions for Hands-on Learning
+            </li>
+            <li>
+              <img
+                src={mentorship}
+                alt="Mentorship Icon"
+                className={styles.icon}
+              />
+              6 Months Mentorship and Placement Assistance
+            </li>
+            <li>
+              <img
+                src={certificate}
+                alt="Certificate Icon"
+                className={styles.icon}
+              />
+              Signed Certificate Endorsed by NSDC and CoLLearn
+            </li>
+          </ul>
 
-                  <div className={styles.actions}>
-                    <button className={`${styles.joinButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Join the Program</button>
-                    <button className={styles.downloadButton}><a
+          <div className={styles.actions}>
+            <button
+              className={`${styles.joinButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+              onClick={addClassToButton}
+            >
+              Join the Program
+            </button>
+            <button className={styles.downloadButton}>
+              <a
                 href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
                 target="_blank"
-                className={'downloadBrochure'}
-              >Download Brochure</a></button>
-                  </div> 
+                className={"downloadBrochure"}
+              >
+                Download Brochure
+              </a>
+            </button>
+          </div>
 
+          <div className={styles.certificate}>
+            <img src={nsdc} alt="NSDC Logo" />
+            <p className={styles.nsdcpara}>
+              This course is recognized by the National Skill Development
+              Corporation. You will receive a certificate cobranded by NSDC and
+              Skill India on successful completion.
+            </p>
+          </div>
+        </div>
 
-
-                  <div className={styles.certificate}>
-                    <img src={nsdc} alt="NSDC Logo" />
-                    <p className={styles.nsdcpara}>
-                      This course is recognized by the National Skill Development
-                      Corporation. You will receive a certificate cobranded by NSDC and
-                      Skill India on successful completion.
-                    </p>
-                  </div>
-
-
-                  
-              </div>
-                
-
-          {/* <img
+        {/* <img
                   className={styles.mentorImage}
                   src={AnalyticMentor}
                   alt="Gaurav Sundararaman"
                 />   */}
 
-                <div className={styles.mentorPhoto}>
-                <div className={styles.clippath}></div>
-                  <div className={styles.img_wrapper}>
-                    <img src={sc_roshan} />
-                  </div>
-                  <div className={styles.mentor_desc}>
-                    <p className={styles.mentor_desc_name}>Roshan Shetty</p>
-                    <p className={styles.mentor_desc_profile}>Leading Sports Commentator</p>
-                  </div>
-                  <div className={styles.mentor_logo_page_container}>
-                    <img src={mentor_logo_2} />
-                  </div>
-                </div>
-       </div>
-  </div>
-  )};
-
+        <div className={styles.mentorPhoto}>
+          <div className={styles.clippath}></div>
+          <div className={styles.img_wrapper}>
+            <img src={sc_roshan} className="cursor"     onClick={() => {
+                document
+                  .getElementById("ourmentors")
+                  ?.scrollIntoView({ behavior: "smooth" });
+              }} />
+          </div>
+          <div className={styles.mentor_desc}>
+            <p className={styles.mentor_desc_name}>Roshan Shetty</p>
+            <p className={styles.mentor_desc_profile}>
+              Leading Sports Commentator
+            </p>
+          </div>
+          <div className={styles.mentor_logo_page_container}>
+            <img src={mentor_logo_2} className="cursor" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
 
 export default AnalyticsHero1;
-
-
-

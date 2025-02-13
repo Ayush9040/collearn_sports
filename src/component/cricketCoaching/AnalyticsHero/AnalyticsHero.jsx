@@ -80,7 +80,7 @@ const AnalyticsHero1 = () => {
                 alt="Certificate Icon"
                 className={styles.icon}
               />
-              Co-branded certification NSDC, CoLLearn, and Da One
+              Co-branded certification NSDC, CoLLearn, and Da One Sports
             </li>
           </ul>
 
