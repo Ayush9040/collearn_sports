@@ -5,6 +5,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import icons from "../../../icons/icons";
+import { useNavigate } from "react-router-dom";
 import {
   Paresh_Mahapatra,
   Gautham,
@@ -27,6 +28,7 @@ import {
 import React, { useState } from "react";
 import linkedinPic from "../../../assets/linkedin_logo.png";
 import { Link } from "react-router-dom";
+import S_hossain from '../../../assets/S_hossain.png'
 
 const AlumniStoriesOfSuccess = [
   {
@@ -60,6 +62,7 @@ I am excited to take this knowledge forward and enrich my passion for Cricket !!
     role: "Sports Journalism",
     stories:
       "Just completed a Sports Journalism Program with CoLLearn which was so much fun and loads of learning. Thank you to Sayanta Sengupta Srishty Jain Rica Roy for this excellent program and would definitely recommend it!",
+      link: "https://www.linkedin.com/posts/activity-7234956848615895040-WSN5/?utm_source=share&utm_medium=member_desktop"
   },
 
   {
@@ -178,7 +181,7 @@ I thoroughly enjoyed it!`,
   },
 
   {
-    img: Sayem_Hosen,
+    img: S_hossain,
     name: "Sayem Hosen ",
     role: "Sports Analytics",
     stories: `I am really happy to inform you that I have completed my course on "Analyze and Visualise Cricket using Tableau " .
@@ -242,6 +245,8 @@ const StoriesOfSuccess = () => {
     setModalOpen(false);
     setSelectedTestimonial(null);
   };
+
+  const navigate = useNavigate();
 
   return (
     <div className={style.StoriesOfSuccess}>

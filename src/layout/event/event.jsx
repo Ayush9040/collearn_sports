@@ -14,11 +14,17 @@ import Curriculum from "../../component/event/Curriculum/Curriculum"
 import AluminiSlider1 from "../../component/event/Alumini/AluminiSlider"
 import MentorsCarousel from "../../component/event/mentors/MentorsCarousel"
 import WhereAreTheyNow from "../../component/event/WhereAreTheyNow/WhereAreTheyNow"
+import { useEffect } from "react"
 
 
 
 
 const Event = () => {
+
+  useEffect(()=>{
+      window.scrollTo(0, 0);
+    },[])
+
   return (
    <>
      <AnalyticsHero1/>
