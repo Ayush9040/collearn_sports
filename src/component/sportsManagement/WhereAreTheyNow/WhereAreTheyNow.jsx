@@ -159,14 +159,14 @@ const sliderData = [
       {
         name: "Joy Roy",
         course: "Sports Commentary",
-        company: "Indian deaf cricket",
+        company: "Indian Deaf Cricket",
         // role: "Content (Sports)",
         logo: logo_2_sc,
         image: joy_sc,
       },
       {
         name: "Manonmayee",
-        course: "sports analyst",
+        course: "Sports Analyst",
         //company: "Indian deaf cricket",
         // role: "Content (Sports)",
         logo: sportsauthorityofgujrat,
@@ -228,7 +228,7 @@ const sliderData = [
           image: Ashish,
         },
         {
-          name: "Sayem Hossen",
+          name: "Sayem Hosen",
           //course: "Sports Commentary",
           //company: "All India Football federation",
           role: "Performance Analyst",
@@ -252,7 +252,7 @@ const sliderData = [
           image: JunaidAhmed,
         },
         {
-          name: "Neerav Wedhwani",
+          name: "Nirav Wedhwani",
           course: "Commentary",
           //company: "All India Football federation",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",

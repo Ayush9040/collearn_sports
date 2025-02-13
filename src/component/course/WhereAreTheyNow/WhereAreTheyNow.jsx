@@ -120,7 +120,7 @@ const sliderData = [
     image: alumini8,
   },
   {
-            name: "Sayem Hossen",
+            name: "Sayem Hosen",
             //course: "Sports Commentary",
             //company: "All India Football federation",
             role: "Performance Analyst",
@@ -129,7 +129,7 @@ const sliderData = [
   },
   {
           name: "Manonmayee",
-          course: "sports analyst",
+          course: "Sports Analyst",
           //company: "Indian deaf cricket",
           // role: "Content (Sports)",
           logo: sportsauthorityofgujrat,
@@ -152,7 +152,7 @@ const sliderData = [
   {
     name: "Seethapathi Rao Voolapalli",
     //course: "Sports Analytics Course",
-    role: "Data Science consultant",
+    role: "Data Science Consultant",
     logo: SportsVillage,
     image: seethapathirao,
   },

@@ -75,13 +75,13 @@ const Journey = () => {
                 <div className={styles.fifth_container}>
                     <div className={styles.data_wrapper}>
                         <p className={styles.data_title}>2024: Accreditation from Ministry of Government India</p>
-                        <div className={styles.rocket_text_wrapper}>
+                        {/* <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
                             <p className={styles.data_desc}>CoLLearn became the only sports company to receive accreditation from the National Skill Development Corporation (NSDC) under the Ministry of Government India.</p>
-                        </div>
+                        </div> */}
                         <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
-                            <p className={styles.data_desc}>CoLLearn founder Srishty Jain is proud to be a winner of the 40under40 list by BW Education and BW Businessworld, celebrating our innovation and transformative impact in the education sector.</p>
+                            <p className={styles.data_desc}>CoLLearn founder Srishty Jain is the winner of the 40under40 list by BW Education and BW Businessworld, celebrating our innovation and transformative impact in the education sector.</p>
                         </div>
                     </div>
                 </div>
