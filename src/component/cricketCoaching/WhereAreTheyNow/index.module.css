@@ -1076,3 +1076,8 @@
         margin-bottom: 10px;
     }
 }
+
+.customPagination{
+  justify-content: center;
+  gap: 8px;
+}
