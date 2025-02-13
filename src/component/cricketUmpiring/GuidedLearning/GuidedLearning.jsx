@@ -322,6 +322,7 @@ const GuidedLearning = () => {
               <img
                 src={item.icon}
                 alt="Icon"
+                className="iconColor"
                 style={{ width: "100%", height: "100%" }}
               />
             </div>

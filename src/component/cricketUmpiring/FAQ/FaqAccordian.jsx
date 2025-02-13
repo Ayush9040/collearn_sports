@@ -22,7 +22,7 @@ const faqData = [
     question:
       "Are there any prerequisites, technical or otherwise, to attend the course?",
     answer:
-      "Passion for sports is a must, and then a smart device with internet would be enough.",
+      "Passion for cricket is a must, and then a smart device with internet would be enough.",
   },
   {
     question: "Would my doubts be addressed in the class?",
@@ -39,7 +39,7 @@ const faqData = [
     question:
       "I have registered for the course but I haven’t received any confirmation message. What should I do?",
     answer:
-      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@thecollearn.com and we will get in touch with you.",
+      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@collearnsports.com and we will get in touch with you.",
   },
   {
     question:
@@ -49,31 +49,31 @@ const faqData = [
   },
   {
     question: "What exams will I be preparing for during the mentorship program ?",
-    answer: "We will prepare you for various umpiring exams, including those conducted by the District, State Cricket Associations & BCCI in India, as well as international exams such as Cricket South Africa Level 1, 2, and 3 umpiring exams. Our goal is to equip you with the knowledge and skills needed to excel in umpiring at various levels."
+    answer: "We will provide guidance for various umpiring exams including those conducted by the District, State Cricket Associations & BCCI in India, as well as international exams such as Cricket South Africa Level 1, 2, and 3 umpiring exams. We will also help you in preparing exams. Our goal is to equip you with the knowledge and skills needed to excel in umpiring at various levels."
   },
   {
     question:
       "Is there a community or network of umpires that I can be part of ? ",
     answer:
-      "Yes, as a participant in our program, you'll become a part of a vibrant community of active umpires. This community actively discusses umpiring scenarios and delves into the 42 laws of cricket, fostering continuous learning and improvement.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of active umpires and aspirants. This community actively discusses umpiring scenarios and delves into the 42 laws of cricket, fostering continuous learning and improvement.",
   },
   {
     question:
       "When do the classes start, and what is the schedule?",
     answer:
-      "Dates are not fixed yet. You can expect classes on Mondays & Wednesdays. Timing of the classes will be 08:00 pm to 10:00 pm.(*Schedule is subject to change in case of inevitable circumstances)",
+      "Dates change with every new batch. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm [IST].(*Schedule is subject to change in case of inevitable circumstances). Please email us at learn@collearnsports.com or WhatsApp us at +919108981949 for further queries.",
   },
   {
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you have to first appear for an online aptitude test and then clear the next round of personal interview with an Umpire. In the event of your selection our team will inform you about the further process.",
+      "To enroll in our program, you have to clear an assessment test. In the event of your selection, our team will inform you of the further process.",
   },
   {
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide Certificate in collaboration with NSDC and Collearn and our program provides you with the training and preparation needed to excel in umpiring. We offer guidance and mentorship to help you succeed in various umpiring exams, both at the state and international levels.",
+      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports journalism.",
   },
   {
     question:
@@ -85,7 +85,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you'll be able to kickstart your umpiring journey. You'll have the knowledge, practical experience, and a supportive network to launch your umpiring career.",
+      "After successfully completing our program and mentorship program, you will be able to kickstart your umpiring journey. You will have the knowledge, practical experience, and a supportive network to launch your umpiring career.",
   },
 ];
 

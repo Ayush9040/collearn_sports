@@ -97,6 +97,7 @@
     object-fit: cover;
     border-radius: 8px;
     box-shadow: #00000029;
+    object-position: top;
   }
   
   .name {

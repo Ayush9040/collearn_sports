@@ -22,6 +22,26 @@ import SFA from "../../../assets/SFA.png";
 import anusha from "../../../assets/anusha.jpeg";
 import Ashish from '../../../assets/Ashish.jpg'
 import SportsAuthority  from '../../../assets/Sports Authority.jpg'
+import Vasanth from "../../../assets/coachingWTN/Bengaluru Torpedoes.jpg"
+import VasanthLogo from "../../../assets/coachingWTN/Vasanth Manoharan.jpg"
+import Pranav from "../../../assets/coachingWTN/Pranav Khandale.jpeg"
+import PranavLogo from "../../../assets/coachingWTN/raigadroyals (1).png"
+import Krishna from "../../../assets/coachingWTN/Krishna Reddy.jpeg"
+import KrishnaLogo from "../../../assets/coachingWTN/stupalogo.png"
+import DeepGadhia from "../../../assets/coachingWTN/Deep Gadhiya.jpeg"
+import DeepGadhiaLogo from "../../../assets/coachingWTN/ESPN (1).png"
+import Sayem from "../../../assets/coachingWTN/SAYEM hossen.jpg"
+import SayemLogo from "../../../assets/coachingWTN/Bangladesh_Cricket_Board_Logo.svg.png"
+import Okechukwu from "../../../assets/OkechukwuJamal.png"
+import OkechukwuLogo from "../../../assets/coachingWTN/nigeria cricekt association logo (1).png"
+import Anurag from "../../../assets/coachingWTN/Anurag Banerjee -  AIFF.jpg"
+import AnuragLogo from "../../../assets/coachingWTN/Copy of Calcutta_Football_League.png"
+import JunaidAhmed from "../../../assets/coachingWTN/Junaid Ahmed.jpg"
+import JunaidAhmedLogo from "../../../assets/coachingWTN/santhosh trophy.png"
+import NeeravWadhwani from "../../../assets/coachingWTN/Neerav Wadhwani.jpg"
+import NeeravWadhwaniLogo from "../../../assets/coachingWTN/Squashworldcup.png"
+import AllenJames from "../../../assets/coachingWTN/Allen James.jpg"
+import AllenJamesLogo from "../../../assets/coachingWTN/IDCA.png"
 
 import { A11y } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -32,66 +52,136 @@ import "swiper/css/pagination";
 const sliderData = [
   {
     name: "Erfanullah Syedd",
-    course: "Cricket Coach Education",
+    course: "Cricket Umpiring Course",
     role: "Cricket Australia Level 2 Coach.",
     logo: Australia,
     image: erfanullah,
   },
   {
     name: "Manonmayee",
-    course: "Cricket Coach Education",
+    course: "Sports Analytics Course",
     role: "sports analyst",
     logo: sportsauthorityofgujrat,
     image: Manonmayee,
   },
   {
     name: "Aakash D K",
-    course: "Cricket Coach Education",
-    role: "COO Desk - Founder's Office",
+    course: "Sports Analytics Course",
+    role: "Founder's Office - COO Desk",
     logo: company3,
     image: alumini3,
   },
   {
+    name: "Vasanth Manoharan",
+    course: "Sports Analytics Course",
+    role: "Operation Management",
+    logo: Vasanth,
+    image: VasanthLogo,
+  },
+  {
     name: "Vigneshram",
-    course: "Cricket Coach Education",
+    course: "Sports Analytics Course",
     role: "Intern",
     logo: spoda_logo,
     image: Vigneshram,
   },
   {
     name: "Sujay Shetty",
-    course: "Cricket Coach Education",
+    course: "Sports Analytics Course",
     role: "Business Director",
     logo: groupmworldwide_logo,
     image: Sujayshetty,
   },
   {
     name: "Hardik Mehta",
-    course: "Cricket Coach Education",
+    course: "Sports Analytics Course",
     role: "Sports Operation",
     logo: fancode_logo,
     image: HardikMehta,
   },
   {
     name: "Shrikar Mehrotra",
-    course: "Cricket Coach Education",
+    course: "Sports Analytics Course",
     role: "Graphic Designer",
     logo: company7,
     image: alumini7,
   },
   {
     name: "Anusha Ramchandran",
-    course: "Cricket Coach Education",
+    course: "Sports Journalism Course",
     role: "Ex Head of Customer Experience",
     logo: SFA,
     image: anusha,
   },
   {
     name: "Ashish Jadhav",
-    course: "Cricket Coach Education",
+    course: "Sports Event Management Course",
     role: "Operations",
     logo: SportsAuthority,
     image: Ashish,
+  },
+  {
+    name: "Pranav Khandale",
+    course: "Sports Analytics Course",
+    role: "Team Manager",
+    logo: PranavLogo,
+    image: Pranav,
+  },
+  {
+    name: "Krishna Reddy",
+    course: "Sports Analytics Course",
+    role: "Performance Analyst",
+    logo: KrishnaLogo,
+    image: Krishna,
+  },
+  {
+    name: "Deep Gadhia",
+    course: "Sports Analytics Course",
+    role: "Editorial Analyst",
+    logo: DeepGadhiaLogo,
+    image: DeepGadhia,
+  },
+  {
+    name: "Sayem Hossen",
+    course: "Sports Analytics Course",
+    role: "Performance Analyst",
+    logo: SayemLogo,
+    image: Sayem,
+  },
+  {
+    name: "Okechukwu Jamal",
+    course: "Sports Analytics Course",
+    role: "Team Performance Analyst",
+    logo: OkechukwuLogo,
+    image: Okechukwu,
+  },
+  {
+    name: "Anurag Banerjee",
+    course: "Sports Commentary Course",
+    role: "Commentator",
+    logo: AnuragLogo,
+    image: Anurag,
+  },
+  {
+    name: "Junaid Ahmed",
+    course: "Sports Commentary Course",
+    role: "Commentator",
+    logo: JunaidAhmedLogo,
+    image: JunaidAhmed,
+  },
+  {
+    name: "Neerav Wadhwani",
+    course: "Sports Commentary Course",
+    role: "Commentator",
+    logo: NeeravWadhwaniLogo,
+    image: NeeravWadhwani,
+  },
+  {
+    name: "Allen James",
+    course: "Sports Commentary Course",
+    role: "Commentator",
+    logo: AllenJamesLogo,
+    image: AllenJames,
   },
 ];
 
