@@ -49,13 +49,13 @@ const faqData = [
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program extends across six months. During this period, you will have the opportunity to get 3 days of Immersion Program at IITM. Indian Institute of Technology Madras (IIT Madras), India’s top-ranked institute renowned for excellence in education, research, and innovation. We will also be guiding you in cracking those interviews. We will be reviewing your work and giving you feedback. We will also be discussing the relevant topics related to sports social media management in general. We will also arrange one-on-one discussions with the mentors.",
+      "The mentorship program extends across six months. During this period, you will have the opportunity to get 3 days of Immersion Program at IITM. Indian Institute of Technology Madras (IIT Madras), India’s top-ranked institute renowned for excellence in education, research, and innovation. We will also be guiding you in cracking those interviews. We will be reviewing your work and giving you feedback. We will also be discussing the relevant topics related to sports management in general. We will also arrange one-on-one discussions with the mentors.",
   },
   {
     question:
       "Is there a community or network of alumni’s I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you will become a part of a vibrant community of sports event management professionals and aspirants.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of sports sports managementprofessionals and aspirants.",
   },
   {
     question:
@@ -73,7 +73,7 @@ const faqData = [
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports journalism.",
+      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports management.",
   },
   {
     question:
@@ -85,7 +85,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you will be able to kickstart your event management journey. You will have the knowledge, practical experience, and a supportive network to launch your career.",
+      "After successfully completing our program and mentorship program, you will be able to kickstart your sports managementjourney. You will have the knowledge, practical experience, and a supportive network to launch your career.",
   },
 
   // {

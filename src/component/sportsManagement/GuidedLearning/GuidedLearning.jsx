@@ -190,21 +190,21 @@ const GuidedLearning = () => {
     placement: [
       {
         icon: resume,
-        title: "Registration Support",
+        title: "Portfolio Development",
         description:
-          "Assistance in crafting professional resumes and cover letters tailored to the sports industry.",
+          "Personalized advice on career transitions and building a strong portfolio.",
       },
       {
         icon: portfolio,
-        title: "Comprehensive Study Material",
+        title: "Mock Interviews and Industry Preparation",
         description:
           "Mock interviews and preparation sessions with industry experts.",
       },
       {
         icon: analytics,
-        title: "Model Question Papers",
+        title: "Networking for Career Opportunities",
         description:
-          "Access to a dedicated placement cell connecting students with top organizations in sports management.",
+          "Networking opportunities with recruiters, alumni, and industry leaders to secure job placements.",
       },
     ],
     learning: [
@@ -212,17 +212,17 @@ const GuidedLearning = () => {
         icon: live,
         title: "Interactive Live Sessions",
         description:
-          "Interactive sessions with experienced instructors for personalized learning and doubt resolution",
+          "Interactive sessions with experienced instructors for personalized learning and doubt resolution.",
       },
       {
         icon: mentorship,
-        title: "Mastering the 42 Laws of Cricket",
+        title: "Exclusive Resource Access",
         description:
           "Scenario-based assignments and quizzes to reinforce learning in real-world contexts.",
       },
       {
         icon: resourse,
-        title: "Technology Integration",
+        title: "Personal Mentorship",
         description:
           "Regular feedback and progress tracking to ensure skill development and goal achievement.",
       },
@@ -230,40 +230,40 @@ const GuidedLearning = () => {
     mentorship: [
       {
         icon: alignskill,
-        title: "Boost Your Umpiring Career",
+        title: "Personalized Mentorship",
         description:
           "One-on-one mentorship sessions with sports industry veterans for career guidance.",
       },
       {
         icon: handsonproject,
-        title: "Guided Development",
+        title: "Networking Opportunities",
         description:
-          "Regular reviews of assignments and projects with expert feedback for improvement.",
+          "Insights into industry trends and networking opportunities with mentors.",
       },
       {
         icon: network ,
-        title: "Community Support",
+        title: "Expert Feedback on Assignments and Projects",
         description:
-          "Personalized advice on career transitions and building a strong portfolio.",
+          "Regular reviews of assignments and projects with expert feedback for improvement.",
       },
     ],
 
      projects: [
           {
             icon: realworldapp,
-            title: "On-Field Umpiring Experience",
+            title: "Hands-On Experience",
             description:
               "Manage real-life sports events, from planning to execution, for hands-on industry experience.",
           },
           {
             icon: career,
-            title: "Comprehensive Support",
+            title: "Data-Driven Projects",
             description:
-              "Work on data-driven projects, including athlete performance analytics and fan engagement strategies.",
+              "Work on data-driven projects, including athlete performance analytics and fan engagement strategies..",
           },
           {
             icon: portfoliodevelopment,
-            title: "Live Match Exposure",
+            title: "Real-World Challenges",
             description:
               "Collaborate with sports organizations to solve practical management challenges.",
           },
@@ -319,7 +319,8 @@ const GuidedLearning = () => {
           <div key={index} className={styles.card}>
             {/* {/ <div style={{ width: "40px", height: "40px" }}> /} */}
             <div className={styles.cardicon}>
-              <img
+              <img 
+              className="iconColor"
                 src={item.icon}
                 alt="Icon"
                 style={{ width: "100%", height: "100%" }}

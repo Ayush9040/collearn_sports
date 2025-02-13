@@ -3,7 +3,7 @@ import live from "../../../assets/live.svg";
 import mentorship from "../../../assets/mentorship.svg";
 import certificate from "../../../assets/certificateicon.svg";
 import nsdc from "../../../assets/nsdc_imagine future.svg";
-import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
+import AnalyticMentor2 from "../../../assets/AnalyticMentor2.png";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -116,7 +116,7 @@ const AnalyticsHero1 = () => {
                    onClick={() => {
                      document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
                    }}
-          src={AnalyticMentor}
+          src={AnalyticMentor2}
           alt="Gaurav Sundararaman"
         />
       </div>

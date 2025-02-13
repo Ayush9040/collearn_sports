@@ -59,20 +59,30 @@ import CL_18 from '../../../assets/CL_18.jpg';
 import CL_19 from '../../../assets/CL_19.jpg';
 import CL_20 from '../../../assets/CL_20.png';
 import CL_22 from '../../../assets/CL_22.jpg';
+import {
+  daone,
+  GMR_1,
+  JSW_Sports_1,
+  reliancefoundationlogo,
+  image290,
+  image65,
+  SFA,
+  RN_Sports_Marketing_1,
+} from "../../../images/SportManagementBrandLogo";
 
-const Partners = () => {
-  const partners = [
-    { id: 1, name: 'Sports Tiger', logo: Rajasthan },
-    { id: 2, name: 'Sportz Village', logo: Star_sports },
-    { id: 3, name: 'Sportalytics', logo: Dream11 },
-    { id: 4, name: 'Sports Lens', logo: Deccan_herald },
-    { id: 5, name: 'Telangana Today', logo: CL_1 },
-    { id: 6, name: 'Telangana Today', logo: CL_2 },
-    { id: 7, name: 'Telangana Today', logo: CL_4 },
-    { id: 8, name: 'Telangana Today', logo: CL_7 },
-    { id: 9, name: 'Telangana Today', logo: CL_8 },
-    { id: 10, name: 'Telangana Today', logo: CL_9 },
-  ];
+// const Partners = () => {
+//   const partners = [
+//     { id: 1, name: 'Sports Tiger', logo: Rajasthan },
+//     { id: 2, name: 'Sportz Village', logo: Star_sports },
+//     { id: 3, name: 'Sportalytics', logo: Dream11 },
+//     { id: 4, name: 'Sports Lens', logo: Deccan_herald },
+//     { id: 5, name: 'Telangana Today', logo: CL_1 },
+//     { id: 6, name: 'Telangana Today', logo: CL_2 },
+//     { id: 7, name: 'Telangana Today', logo: CL_4 },
+//     { id: 8, name: 'Telangana Today', logo: CL_7 },
+//     { id: 9, name: 'Telangana Today', logo: CL_8 },
+//     { id: 10, name: 'Telangana Today', logo: CL_9 },
+//   ];
 
   // const AlumniWorkAreasLogo = [
   //   FC_GOA,
@@ -100,14 +110,27 @@ const Partners = () => {
   //   CL_22,
   // ];
 
+
+  const Partners = () => {
+    const partners = [
+      daone,
+  GMR_1,
+  JSW_Sports_1,
+  reliancefoundationlogo,
+  image290,
+  image65,
+  SFA,
+  RN_Sports_Marketing_1,
+    ];
+
   const AlumniWorkAreasLogo=[FC_GOA,Rajasthan,I_League,Star_sports,Dream11,Deccan_herald,]
   return (
     <>
     <div className={styles.Partners}>
          <h5>CoLearn &apos;s Placement Partners</h5>
-         <div className={styles.scrollWrapper}>
-            <div className={styles.scrollingContent}>
-            {partners.map((partner,index)=>(  <img key={index} src={partner.logo} alt={partner.name} className={styles.logo} />))}
+         <div className={"scrollWrapper"}>
+         <div className={`scrollingContent ${styles.scrollingContent}`}>
+            {partners.map((partner,index)=>(  <img key={index} src={partner} alt={partner} className={"logo"} />))}
             </div>
          </div>
     </div>
@@ -117,9 +140,9 @@ const Partners = () => {
     <div className={styles.AlumniWorkAreas}>
          <h5>CoLLearn Alumni Work with<br></br>
          the best in the Industry. </h5>
-         <div className={styles.scrollWrapper}>
-            <div className={styles.scrollingContent}>
-            {partners.map((partner,index)=>(  <img key={index} src={partner.logo} alt={partner.name} className={styles.logo} />))}
+         <div className={"scrollWrapper"}>
+         <div className={`scrollingContent ${styles.scrollingContent}`}>
+            {partners.map((partner,index)=>(  <img key={index} src={partner} alt={partner} className={"logo"} />))}
             </div>
          </div>
         </div>

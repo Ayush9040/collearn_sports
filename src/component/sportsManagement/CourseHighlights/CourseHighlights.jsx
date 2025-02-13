@@ -105,7 +105,7 @@ import upponarrow from "../../../assets/uppon_arrow.svg";
 import downarrow from "../../../assets/down_arrow.svg";
 import student_name_sec_2 from "../../../assets/student_name_sec_2.jpg"
 import Erfanulla_Sayed_4 from "../../../assets/Erfanulla_Sayed_4.jpeg"
-import Deep_1 from '../../../assets/Deep_1.png'
+import Deep from '../../../assets/Deep.png'
 
 const AchievementCard = () => {
 
@@ -157,35 +157,34 @@ const AchievementCard = () => {
             </div> */}
           {/* </div> */} 
 
-          <div className={styles.accordionContainer}>
-            {visibleItems.map((item, index) => (
-              <div className={styles.accordionItem} key={index}>
-                <ul>
-                  <li>{item}</li>
-                </ul>
-              </div>
-            ))}
-
-            <div
-              className={styles.showMoreButton}
-              onClick={() => setIsExpanded(!isExpanded)}
-            >
-              <span className={styles.showMoreLess}>
-                {isExpanded ? "Show Less" : "Show More"}
-              </span>
-              <img
-                src={isExpanded ? upponarrow : downarrow}
-                alt={isExpanded ? "Collapse" : "Expand"}
-                className={styles.icon} 
-                
-              />
-            </div>
-          </div>
+          <div className={`${styles.accordionContainer} ${isExpanded ? styles.expanded : ''}`}>
+  {visibleItems.map((item, index) => (
+    <div className={styles.accordionItem} key={index}>
+      <ul>
+        <li>{item}</li>
+      </ul>
+    </div>
+  ))}
+  
+  <div
+    className={styles.showMoreButton}
+    onClick={() => setIsExpanded(!isExpanded)}
+  >
+    <span className={styles.showMoreLess}>
+      {isExpanded ? "Show Less" : "Show More"}
+    </span>
+    <img
+      src={isExpanded ? upponarrow : downarrow}
+      alt={isExpanded ? "Collapse" : "Expand"}
+      className={styles.icon}
+    />
+  </div>
+</div>
           </div>
 
         <div className={styles.imageSection}>
             <img
-              src={Deep_1}
+              src={Deep}
               alt="Sujay Shetty"
               className={styles.image} 
             />
