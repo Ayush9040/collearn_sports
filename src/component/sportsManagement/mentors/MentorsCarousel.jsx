@@ -250,7 +250,7 @@ const MentorsCarousel = () => {
   const visibleMentors = mentorsData.slice(startIndex, startIndex + cardsToShow);
 
   return(
-  <div className={styles.carousel}>
+    <div id="mentors-carousel" className={styles.carousel}>
   <div className={styles.MentorsCarouselHeader}>
     <div>
       <p className={styles.subtitle}>Guiding you with Real-World Insights</p>

@@ -44,6 +44,13 @@ const AnalyticsHero1 = () => {
     // }
   };
 
+  const scrollToMentors = () => {
+    const mentorsSection = document.getElementById('mentors-carousel');
+    if (mentorsSection) {
+      mentorsSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <div className={styles.container}>
       {/* <div className={styles.boxContent}>
@@ -134,8 +141,10 @@ const AnalyticsHero1 = () => {
               Senior Athlete Manager{" "}
             </p>
           </div>
-          <div className={styles.mentor_logo_page_container}>
-            <img src={mentor_logo_2} />
+          <div className={styles.mentor_logo_page_container} 
+      onClick={scrollToMentors}
+      style={{ cursor: 'pointer' }} >
+      <img src={mentor_logo_2} alt="Mentor Logo" />
           </div>
         </div>
       </div>

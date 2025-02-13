@@ -85,7 +85,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you will be able to kickstart your sports managementjourney. You will have the knowledge, practical experience, and a supportive network to launch your career.",
+      "After successfully completing our program and mentorship program, you will be able to kickstart your sports management journey. You will have the knowledge, practical experience, and a supportive network to launch your career.",
   },
 
   // {

@@ -499,6 +499,10 @@
     line-height: 24px;
   }
 
+  .mentorsWrapper {
+   grid-auto-columns: unset !important;
+  }
+
   .card {
     width: 240px;
   }
