@@ -113,6 +113,7 @@ ul li::marker {
   margin-top: 140px;
   margin-left: 38px;
   border-radius: 20px;
+  object-fit: contain;
 }
 
 .accordionContainer {
@@ -456,6 +457,7 @@ ul li::marker {
     width: 90vw;
     height: 100%;
     margin: 24px;
+  
   }
   .container {
     padding: 56px 0px;

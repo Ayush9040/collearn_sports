@@ -38,7 +38,7 @@ const SportsCareerStart=(props)=>{
              Start your journey today!</p>
              <div className={style.SportsCareerStart_button}>
                 <button  className={style.SportsCareerStart_button1}>Get Started!</button>
-                <button  className={`${style.SportsCareerStart_button2} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
+                <button  className={`${style.SportsCareerStart_button2} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a counselor</button>
              </div>
         </div>
     )

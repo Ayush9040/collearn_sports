@@ -118,7 +118,7 @@ const AchievementCard = () => {
     "Budgeting and Financial Management: Develop essential skills in budgeting, financial planning, and resource allocation specific to sports events.",
     "Marketing and Sponsorship Skills: Acquire strategies for marketing sports events and attracting sponsors, understanding the role of media, promotions, and branding in the sports industry.",
     "Legal and Compliance Knowledge: Gain insights into legal, regulatory, and compliance aspects of sports event management, ensuring the ethical and lawful operation of events.",
-    "Crisis and Risk Management: Learn to identify potential risks, prepare for crisis management, and handle unexpected challenges effectively during events.",
+    "Crisis and Risk Management: Learn to identify potential risks, prepare for crisis situations, and handle unexpected challenges effectively during events.",
     "Team Leadership and Communication: Develop skills to lead teams, coordinate with multiple stakeholders, and communicate effectively across different roles in event management.",
     "Career Development and Job-Readiness: Receive guidance on building a career in sports event management, including resume-building, interview preparation, and personal branding in the industry.",
     //  "Personal Branding & Data Journalism: Build your personal brand, leverage data in journalism, and tell impactful stories using data.",
@@ -134,7 +134,7 @@ const AchievementCard = () => {
       <div className={styles.container}>
         <div className={styles.contentSection}>
           <h3 className={styles.subtitle}>Your Path to Success</h3>
-          <h2 className={styles.title}>What You &apos;ll Achieve</h2>
+          <h2 className={styles.title}>What You will Achieve</h2>
 
           <div className={styles.stats}>
             <div className={styles.statItem}>

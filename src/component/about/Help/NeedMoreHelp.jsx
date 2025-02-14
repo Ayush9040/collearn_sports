@@ -25,7 +25,7 @@
 //         </p>
 
         {/* <div className={styles.buttons}>
-          <button className={styles.primaryButton}>Talk to a Counsellor</button>
+          <button className={styles.primaryButton}>Talk to a counselor</button>
           <button className={styles.secondaryButton}>Download Brochure</button>
         </div> */}
 

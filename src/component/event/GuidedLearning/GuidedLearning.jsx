@@ -321,6 +321,7 @@ const GuidedLearning = () => {
                 src={item.icon}
                 alt="Icon"
                 style={{ width: "100%", height: "100%" }}
+                className="iconColor"
               />
             </div>
             <h3 className={styles.cardTitle}>{item.title}</h3>
