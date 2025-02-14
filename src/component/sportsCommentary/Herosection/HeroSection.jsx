@@ -42,7 +42,7 @@ const HeroSection1 = () => {
           </p>
         <div className={style.hero_buttons}>
           <button className={style.btn_primary}>Get Started!</button>
-          <button className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counsellor</button>
+          <button className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a Counselor</button>
         </div>
       </div>
       </div>

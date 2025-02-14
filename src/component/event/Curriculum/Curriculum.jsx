@@ -71,7 +71,7 @@ import { useState } from "react";
 
 const Curriculum = () => {
   const [showmore, setshowmore] = useState(false);
-  
+
   return (
     <div className={styles.container1}>
       <div className={styles.header_container}>
@@ -80,7 +80,16 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning</h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brochure</button>
+          <button className={styles.downloadbutton}>
+            {" "}
+            <a
+              href="https://drive.google.com/drive/folders/1C99GqcCCd_B1eY5FrZsGNqMvfw1vepSD?usp=sharing"
+              target="_blank"
+              className={"downloadBrochure"}
+            >
+              Download Brochure
+            </a>
+          </button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>
@@ -91,7 +100,9 @@ const Curriculum = () => {
             <li className={styles.list}>Scale of Sport Event Industry</li>
             <li className={styles.list}>Organising Sporting Event</li>
             <li className={styles.list}>Go-To-Market Framework</li>
-            <li className={styles.list}>Project Charter & Project Triple Constraint</li>
+            <li className={styles.list}>
+              Project Charter & Project Triple Constraint
+            </li>
           </ul>
         </div>
 

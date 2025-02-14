@@ -76,35 +76,22 @@ const HeroSection1 = (props) => {
         document.body.appendChild(s);
     };
 
-    return (
-        <div className={style.fullhero_content}>
-            <div className={style.hero_content1} style={{backgroundColor: props?.color}}>
-                <h1 className={style.hero_title}>
-                    Take the <span style={{color: 'var(--black)'}}>First Step</span> Toward Your{' '}
-                    <span style={{color: 'var(--black)'}}>Sports Career</span>
-                </h1>
-                <p className={style.hero_description}>
-                    Ready to transform your passion for sports into a successful career? Join our expert-led
-                    courses and gain the skills you need to excel in the sports industry. Start your journey
-                    today!
-                </p>
-                <div className={style.hero_buttons}>
-                    <button 
-                        className={`${style.btn_primary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} 
-                        onClick={addClassToButton}
-                    >
-                        Get Started!
-                    </button>
-                    <button 
-                        className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} 
-                        onClick={addClassToButton}
-                    >
-                        Talk to a Counsellor
-                    </button>
-                </div>
-            </div>
+  return (
+    <div className={style.fullhero_content}>
+      <div className={style.hero_content1}>
+          <h1 className={style.hero_title}>Take the First Step Toward Your Sports Career</h1>
+          <p className={style.hero_description}>
+          Ready to transform your passion for sports into a successful career? Join our expert-led
+          courses and gain the skills you need to excel in the sports industry. Start your journey
+          today!
+          </p>
+        <div className={style.hero_buttons}>
+          <button className={style.btn_primary}>Get Started!</button>
+          <button className={`${style.btn_secondary} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a counselor</button>
         </div>
-    );
+      </div>
+      </div>
+  );
 };
 
 export default HeroSection1;

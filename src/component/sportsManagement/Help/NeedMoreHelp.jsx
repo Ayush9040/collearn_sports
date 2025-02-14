@@ -41,7 +41,7 @@ const NeedMoreHelp1 = () => {
           <h2 className={styles.title}>Need More Help?</h2>
           <p className={styles.description}>
             Dive deeper into our Sports Management program by downloading the
-            brochure or talking to our counsellor.
+            brochure or talking to our counselor.
           </p>
 
           <div className={styles.buttons}>
@@ -49,7 +49,7 @@ const NeedMoreHelp1 = () => {
               className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
               onClick={addClassToButton}
             >
-              Talk to a Counsellor
+              Talk to a counselor
             </button>
             <button className={styles.secondaryButton}>
               {" "}

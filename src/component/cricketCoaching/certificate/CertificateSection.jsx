@@ -74,7 +74,7 @@ const CertificateSection = () => {
                 className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
                 onClick={addClassToButton}
               >
-                Talk to a Counsellor
+                Talk to a counselor
               </button>
             </div>
           </div>
@@ -106,7 +106,7 @@ const CertificateSection = () => {
               className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
               onClick={addClassToButton}
             >
-              Talk to a Counsellor
+              Talk to a counselor
             </button>
           </div>
         </div>

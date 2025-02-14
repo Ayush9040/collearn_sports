@@ -38,7 +38,7 @@ import dna_logo from '../../../assets/dna_logo.png'
 const sliderData = [
   {
     name: "Manoj B",
-    course: "Event Management",
+    course: "Event Management course",
     company: "DNA Network",
     // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
     logo: dna_logo,

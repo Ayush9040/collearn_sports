@@ -29,7 +29,7 @@ const CertificateSection = () => {
                         <div className={styles.actions}>
                           <button className={styles.getStartedButton}>Take Test</button>
                           <button className={styles.downloadButton}>
-                            Talk to a Counsellor
+                            Talk to a counselor
                           </button>
                         </div>
                   </div>
@@ -53,7 +53,7 @@ const CertificateSection = () => {
                   <div className={styles.actions}>
                     <button className={styles.getStartedButton}>Take Test</button>
                     <button className={styles.downloadButton}>
-                      Talk to a Counsellor
+                      Talk to a counselor
                     </button>
                   </div>
           </div>

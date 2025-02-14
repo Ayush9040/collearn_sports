@@ -54,13 +54,13 @@ document.body.appendChild(s);
                     <p className={styles.additionalInfo}>
                           Take our <strong>Eligibility Test</strong> to unlock{" "}
                           <strong>Scholarship opportunities</strong> and assess your readiness
-                          for the Sports Analytics course. Based on your results, you can
+                          for the Event Management course. Based on your results, you can
                           qualify for financial aid and secure your spot in the program.
                         </p>
                         <div className={styles.actions}>
                           <button className={styles.getStartedButton}>Take Test</button>
                           <button className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>
-                            Talk to a Counsellor
+                            Talk to a counselor
                           </button>
                         </div>
                   </div>
@@ -84,7 +84,7 @@ document.body.appendChild(s);
                   <div className={styles.actions}>
                     <button className={styles.getStartedButton}>Take Test</button>
                     <button className={styles.downloadButton}>
-                      Talk to a Counsellor
+                      Talk to a counselor
                     </button>
                   </div>
           </div>
