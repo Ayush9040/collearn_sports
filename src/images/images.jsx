@@ -107,6 +107,24 @@ import OkechukwuJamal_Linkedin from '../assets/Okechukwu Jamal_Linkedin.png';
 import AswathGanesh from '../assets/AswathGanesh.jpg'
 import ShashankRamesh from '../assets/ShashankGanesh.jpg'
 import Vinay from '../assets/Vinay.jpg'
+import SahilMathur from '../assets/SahilMathur.jpg'
+import ApurvEkansh from '../assets/ApurvEkansh.jpg'
+import Srijay from '../assets/Srijay.png'
+import Omkar from '../assets/Omkar.jpg'
+import Shahid from '../assets/Shahid.jpg'
+import Aniket from '../assets/Aniket.jpg'
+import Zeerak from '../assets/Zeerak.jpg'
+import HariPrasad from '../assets/HariPrasad.jpg'
+import Amey from '../assets/Amey.jpg'
+import Nikhil from '../assets/Nikhil.jpg'
+import AshishSagar from '../assets/AshishSagar.jpg'
+import Rohan from '../assets/Rohan.jpg'
+import Sudharshan from '../assets/Sudharshan.jpg'
+import Nakul from '../assets/Nakul.jpg'
+import Akshay from '../assets/Akshay.jpg'
+import Ankit from '../assets/Ankit.jpg'
+// import Aratrick from '../assets/Aratrick.jpg'
+import Lovekush from '../assets/Lovekush.jpg'
 
 
 export {
@@ -218,4 +236,22 @@ export {
     AswathGanesh,
     ShashankRamesh,
     Vinay,
+    SahilMathur,
+    ApurvEkansh,
+    Srijay,
+    Omkar,
+    Shahid,
+    Aniket,
+    Zeerak,
+    HariPrasad,
+    Amey,
+    Nikhil,
+    AshishSagar,
+    Rohan,
+    Sudharshan,
+    Nakul,
+    Akshay,
+    Ankit,
+    // Aratrick,
+    Lovekush,
 }

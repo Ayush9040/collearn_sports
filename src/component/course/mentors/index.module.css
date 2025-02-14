@@ -242,6 +242,14 @@
   .mentorsWrapper{
     width: 820px;
   }
+  
+.imageWrapper {
+  width: 100%;
+ height: unset !important;
+  overflow: hidden;
+
+}
+
 }
 
 @media (max-width:400px) {
