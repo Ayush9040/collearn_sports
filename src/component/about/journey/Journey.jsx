@@ -91,11 +91,11 @@ const Journey = () => {
                         <p className={styles.data_title}>2025 Has Just Started...</p>
                         <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
-                            <p className={styles.data_desc}>Partnered with Infosys Springfield for launching Sports Internship Program - Digital Technologies and their Adoption in Sports, training 500+ sports enthusiasts.</p>
+                            <p className={styles.data_desc}>Partnered with Infosys Springboard for launching Sports Internship Program - Digital Technologies and their Adoption in Sports, training 300+ sports enthusiasts.</p>
                         </div>
                         <div className={styles.rocket_text_wrapper}>
                             <img src={rocketIcon} alt="rocket" className={styles.rocket_icon} />
-                            <p className={styles.data_desc}>CoLLearn and ITM Rosapark joined forces to launch a Sports Management Program, introducing ITM's Future-TECH 'Mentoring Sports Management and ITM Thrust as & CoLLearn.</p>
+                            <p className={styles.data_desc}>CoLLearn and IITM Pravartak joined forces to launch a Sports Management Program, mentored by IIT Madras' CESSA. Redefining Sports Management with IITM Pravartak & CoLLearn.</p>
                         </div>
                     </div>
                 </div>

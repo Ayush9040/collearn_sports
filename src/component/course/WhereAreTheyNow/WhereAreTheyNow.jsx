@@ -58,6 +58,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
+import spa_logo from '../../../assets/spa_logo.png'
 
 const sliderData = [
   {
@@ -128,10 +129,10 @@ const sliderData = [
             image: SayemHossen,
   },
   {
-          name: "Manonmayee",
+          name: "Manonmayee Padubidri",
           course: "Sports Analyst",
           //company: "Indian deaf cricket",
-          // role: "Content (Sports)",
+          role: "Sports Analyst",
           logo: sportsauthorityofgujrat,
           image: Manonmayee,
   },
@@ -139,7 +140,7 @@ const sliderData = [
     name: "Ajay Santhanam",
     //course: "Sports Analytics Course",
     role: "Performance Analyst",
-    // logo: company7,
+    logo: spa_logo,
     image: Ajay,
   },
   {

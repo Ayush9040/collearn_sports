@@ -58,7 +58,7 @@ const sliderData = [
     image: erfanullah,
   },
   {
-    name: "Manonmayee",
+    name: "Manonmayee Padubidri",
     course: "Sports Analytics Course",
     role: "sports analyst",
     logo: sportsauthorityofgujrat,
