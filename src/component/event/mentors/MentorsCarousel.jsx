@@ -109,16 +109,17 @@ import  Sriharsha_Finland_2 from "../../../assets/Sriharsha_Finland_2.jpg";
 
 
 import Karthik_2 from '../../../assets/Karthik_2.jpeg'
+import aakash_em from "../../../../src/assets/aakash_em.jpeg";
 import Anand_3 from '../../../assets/Anand_3.jpg'
 import Ujjwal_4 from '../../../assets/Ujjwal_4.jpg'
 import Anand_1 from '../../../assets/Anand_1.png'
 
 const mentorsData = [
-  // {
-  //   name: "Aakash D K",
-  //   title: "Founder's Office - Stupa Sports Analytics ",
-  //   image: aakash_em, // Replace with actual image path
-  // },
+  {
+    name: "Aakash D K",
+    title: "Founder's Office - COO's Desk",
+    image: aakash_em, 
+  },
   {
     name: "Karthik Shenoy",
     title: "Sports Authority of India, Hockey & Cricket World Cups, London 2012 Olympics",
@@ -131,14 +132,9 @@ const mentorsData = [
   },
   {
     name: "Ujjwal Bhalla",
-    title: "Sports Management Consultant| Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games Lausanne 2020 ",
+    title: "Sports Management Consultant | Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games",
     image: Ujjwal_4,
   },
-  // {
-  //   name: "Zoshua Colah",
-  //   title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",
-  //   image: mentor4,
-  // },
 ];
 
 
