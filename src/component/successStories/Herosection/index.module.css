@@ -32,18 +32,18 @@
 
 .hero_description {
   font-family: var(--font-figtree);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 400;
-  line-height: 1.5;
+  line-height: 32px;
   text-align: center;
   margin: 20px auto;
   width: 58%;
   opacity: 1;
-  margin-bottom: 48px;
+  /* margin-bottom: 48px; */
 }
 
 .hero_buttons {
-  margin-top: 32px;
+  /* margin-top: 32px; */
   display: flex;
   gap: 32px;
   /* display: flex;
@@ -56,22 +56,29 @@
 .btn_primary,
 .btn_secondary {
   width: fit-content;
-  padding: 8px 24px 8px 24px;
+  padding: 8px 24px;
   border-radius: 4px;
   font-weight: 400;
   border: none;
   outline: none;
   cursor: pointer;
+  font-family: var(--font-figtree);
+  font-size: 16px;
+  line-height: 32px;
+  text-align: left;
 }
 
 .btn_primary {
-  background-color: var(--Sapphire-Blue);
+  /* background-color: var(--Sapphire-Blue);
   color: var(--White);
   font-family:var(--font-figtree);
   font-size: 16px;
   font-weight: 700;
   line-height: 32px;
-  text-align: left;
+  text-align: left; */
+  background-color: var(--Sapphire-Blue);
+  color: var(--White);
+  font-weight: 700;
 }
 
 .btn_primary:hover {
@@ -80,14 +87,18 @@
 }
 
 .btn_secondary {
-  color: var(--Sapphire-Blue);
+  /* color: var(--Sapphire-Blue);
   border: 1px solid var(--Sapphire-Blue);
   background-color: var(--White);
   font-family:var(--font-figtree);
   font-size: 16px;
   font-weight: 600;
   line-height: 32px;
-  text-align: left;
+  text-align: left; */
+  color: var(--Sapphire-Blue);
+  border: 1px solid var(--Sapphire-Blue);
+  background-color: var(--White);
+  font-weight: 600;
 }
 
 .btn_secondary:hover {

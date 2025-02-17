@@ -11,6 +11,12 @@ import TestimonialsCarousel2 from "../../component/successStories/Testimonial1/T
 import TestimonialsCarousel3 from "../../component/successStories/Testimonial2/TestimonialCarousal"
 import TestimonialsCarousel4 from "../../component/successStories/Testimonial3/TestimonialCarousal"
 import TestimonialsCarousel5 from "../../component/successStories/Testimonial4/TestimonialCarousal"
+// import TestimonialsCarousel6 from "../../component/successStories/Testimonial6/TestimonialCarousal"
+// import TestimonialsCarousel7 from "../../component/successStories/Testimonial7/TestimonialCarousal"
+// import TestimonialsCarousel8 from "../../component/successStories/Testimonial8/TestimonialCarousal"
+// import TestimonialsCarousel9 from "../../component/successStories/Testimonial9/TestimonialCarousal"
+// import TestimonialsCarousel10 from "../../component/successStories/Testimonial10/TestimonialCarousal"
+// import TestimonialsCarousel11 from "../../component/successStories/Testimonial11/TestimonialCarousal"
 import FAQAccordion1 from "../../component/successStories/FAQ/FaqAccordian"
 import NeedMoreHelp1 from "../../component/successStories/Help/NeedMoreHelp"
 import Curriculum from "../../component/successStories/Curriculum/Curriculum"
@@ -43,6 +49,12 @@ const SuccessStories = () => {
     <StoriesOfSuccess2 />
     <TestimonialsCarousel4/>
     <TestimonialsCarousel5/>
+    {/* <TestimonialsCarousel6/>
+    <TestimonialsCarousel7/>
+    <TestimonialsCarousel8 />
+    <TestimonialsCarousel9 />
+    <TestimonialsCarousel10 />
+    <TestimonialsCarousel11 /> */}
     {/* <CertificateSection/>
    <FAQAccordion1/> */}
    <HeroSection1/> 
