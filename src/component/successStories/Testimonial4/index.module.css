@@ -26,14 +26,16 @@
 .btn_secondary {
   font-family: var(--font-figtree);
   font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
+  font-weight: 600;
+  line-height: 32px;
   padding: 8px 20px;
   border-radius: 4px;
   cursor: pointer;
+  width: 127px;
+  height: 48px;
   background-color: #fff;
   color: rgba(18, 102, 171, 1);
-  border-color: rgba(18, 102, 171, 1);
+  border: 1px solid #1266AB;
   margin-bottom: 80px;
 }
 
@@ -75,15 +77,17 @@
 }
 
 .cards {
-  display: flex;
-  justify-content: center;
+  /* display: flex;
+  justify-content: center; */
   gap: 24px;
-  transition: transform 0.5s ease-in-out;
-  transform: translateX(calc(-396px * var(--current-index, 0)));
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  /* transition: transform 0.5s ease-in-out;
+  transform: translateX(calc(-396px * var(--current-index, 0))); */
   margin-top: 40px;
   margin-left: 0px;
   width: 100%;
-  margin-top: 0px;
+  margin-top: 0px
 }
 
 .card {
@@ -106,6 +110,7 @@
   height: 64px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: top;
 }
 .profiledetailcontainer {
   display: flex;
@@ -525,6 +530,9 @@ font-size: 25px;
   .container{
     padding: 25px 25px 25px 20px;
 
+  }
+  .cards{
+    grid-template-columns: 1fr;
   }
  }
 

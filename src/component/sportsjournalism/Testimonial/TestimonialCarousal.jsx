@@ -29,7 +29,7 @@ import Aaniqa_real_stories_2 from "../../../assets/Aaniqa_real_stories_2.jpg";
 import Swati_bhatia_3 from "../../../assets/Swati_bhatia_3.jpg";
 import Snigdha from "../../../assets/Snighdha.png";
 import Avdhoot from "../../../assets/Avdhoot.jpg";
-import Nandana from "../../../assets/Nandana K S.jpg"
+import Nandana from "../../../assets/Nandana.jpg"
 import Neha from "../../../assets/Neha Shenoy.jpg"
 
 const testimonials = [
