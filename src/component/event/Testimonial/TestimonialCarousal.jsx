@@ -8,52 +8,163 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-import LinkedinPicture   from '../../../assets/linkedin_logo.png'
-import real_stories_linkedin1 from '../../../assets/real_stories_linkedin1.jpg'
-import Aaniqa_real_stories_2 from '../../../assets/Aaniqa_real_stories_2.jpg';
-import Swati_bhatia_3 from '../../../assets/Swati_bhatia_3.jpg'
-import pranav_sc from '../../../assets/pranav_sc.jpg'
-import sengupta_sc from '../../../assets/sengupta_sc.jpg'
-import vivek_sc from '../../../assets/vivek_sc.jpg'
-import ca_sc from '../../../assets/ca_sc.jpg';
-import Prem_1 from '../../../assets/Prem_1.png'
-import RAHUL_2 from '../../../assets/RAHUL_2.png'
-import Pushakr_2 from '../../../assets/Pushakr_2.png'
+import LinkedinPicture from "../../../assets/linkedin_logo.png";
+import real_stories_linkedin1 from "../../../assets/real_stories_linkedin1.jpg";
+import Aaniqa_real_stories_2 from "../../../assets/Aaniqa_real_stories_2.jpg";
+import Swati_bhatia_3 from "../../../assets/Swati_bhatia_3.jpg";
+import pranav_sc from "../../../assets/pranav_sc.jpg";
+import sengupta_sc from "../../../assets/sengupta_sc.jpg";
+import vivek_sc from "../../../assets/vivek_sc.jpg";
+import ca_sc from "../../../assets/ca_sc.jpg";
+import Prem_1 from "../../../assets/Prem_1.png";
+import RAHUL_2 from "../../../assets/RAHUL_2.png";
+import Pushakr_2 from "../../../assets/Pushakr_2.png";
+import SayemHosen from "../../../assets/Sayem Hossen.jpg";
+import Neerav from "../../../assets/Neerav Wadhwani.jpg"
+import OkechukwuJamal from "../../../assets/Okechukwu Jamal_Linkedin.png"
+import Allen from "../../../assets/Allen James.jpg"
 
-
+import {
+  Deep_Gadhia,
+  Pranav_Khandale,
+  Vigneshram,
+  AswathGanesh,
+  ShashankRamesh,
+  Vinay,
+  SahilMathur,
+  ApurvEkansh,
+  Omkar,
+  Srijay,
+  Shahid,
+  Aniket,
+  Zeerak,
+  HariPrasad,
+  Amey,
+  Nikhil,
+  AshishSagar,
+  Rohan,
+  Sudharshan,
+  Ankit,
+  Akshay,
+  Lovekush,
+  Nakul,
+  Junaid_Ahmed,
+} from "../../../images/images";
 
 const testimonials = [
   {
-    name: "Prem K",
+    name: "Vigneshram",
     // title: "Team Manager, Raigad Royals",
     feedback:
-     "Excited to announce that I am now a certified Sports Event Manager, thanks to CoLLearn! This program has been a game-changer, equipping me with essential skills and industry insights. Grateful for the learning experience and the opportunity to connect with like-minded professionals. Looking forward to exploring new horizons in the sports event management industry!",
+      "🌟 Thrilled to announce my completion of the Sports Analytics course conducted by Srishty Jain and the entire CoLLearn team ,  under the invaluable guidance of Gaurav Sundararaman.Throughout the course, I worked on hands on projects in cricket, football, and tennis, collaborating with two renowned industry companies to gain practical experience.",
     linkedin: "LinkedIn",
-    linkedinURL: "https://www.linkedin.com/posts/pranav-khandale-22167213_last-few-months-have-been-pretty-exciting-activity-6778339853491855360-r6ym",
-    profilePic: Prem_1,
+    linkedinURL:
+      "https://www.linkedin.com/posts/vigneshram-s-4003a0203_sports-analytics-certification-activity-7172931073595625472-MPa4?utm_source=share&utm_medium=member_desktop",
+    profilePic: Vigneshram,
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Rahul S",
-    // title: "Lead Commentator, Disney Star",
+    name: "Pranav Khandale",
+    // title: "Team Manager - Raigad Royals",
     feedback:
-    "Proud moment! I’ve completed my Sports Event Management certification with CoLLearn. This milestone marks a step forward in my passion for creating impactful sports events. A big thank you to CoLLearn for the comprehensive training and incredible support throughout the journey. Here’s to making a mark in the sports industry!",
+      "Last few months have been pretty exciting with CoLLearn, Thanks to Gaurav Sundararaman and Roshan Shetty I got a complete different perspective over sports. After a long time I felt that i had taken a right decisions to enrol for the Sports Analysis and Sports Commentary courses. Don't know how far would i go, but trust me this has been an excellent start to a new career. ",
     linkedin: "LinkedIn",
-    linkedinURL: "https://www.linkedin.com/feed/update/urn:li:activity:6777985234446102528/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A6777985234446102528%29",
-    profilePic: RAHUL_2,
+    profilePic: Pranav_Khandale,
+    linkedinURL:
+      "https://www.linkedin.com/posts/pranav-khandale-22167213_last-few-months-have-been-pretty-exciting-activity-6778339853491855360-r6ym",
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Pushkar D",
-    // title: "Senior Data Analyst, Nagarro",
+    name: "Deep Gadhia",
+    // title: "Editorial Analyst - ESPN",
     feedback:
-      "Thrilled to share that I am officially certified in Sports Event Management by CoLLearn! The program has been an inspiring journey of learning, growth, and networking. Thank you, CoLLearn, for shaping my path toward a fulfilling career in sports management. Excited about what lies ahead!",
+      "I’m delighted to share that I’m starting a new position as an Editorial Analyst at Disney Star and ESPN Cricinfo! Looking forward to the exciting opportunities ahead and working with the wonderful team. Would like to thank Gaurav Sundararaman, Srishty Jain and CoLLearn for this opportunity and the constant guidance throughout. Really grateful to them! ",
     linkedin: "LinkedIn",
-     linkedinURL: "https://www.linkedin.com/posts/vivektyagi21_vivek-certificate-activity-6778294628027260928-QuI8",
-    profilePic: Pushakr_2,
+    profilePic: Deep_Gadhia,
+    linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
     linkedinPic: LinkedinPicture,
   },
-    
+  {
+    name: "Sayem Hosen",
+    // title: "Professional Cricket Coach",
+    feedback:
+      "Just finished a course on Sports Analytics with Gaurav Sundararaman by CoLLearn. I really appreciate Gaurav Sundararaman  to incorporate most of the topics and explain in such an organized and simple manner. As Cricket Coach I just understand Cricket Analysis.  Even as a person with no prior analytical knowledge of other Sports like : Football, Tennis, Table Tennis, Hockey & Other Sports , it was really comfortable for me to follow each of the Classes. I generally enjoyed the course and I think that it's a good option to start working Sports Data Analytics. I would recommend the course to everyone who wants to grasp basic to intermediate level skill in Sports Analytics I'd like to thank Srishty Jain, CFA, CAIA for arranging this amazing course. Looking forward to use everything that I've learnt from the course. All the best CoLLearn",
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/posts/sayem-hosen-61065b17_sports-analytics-activity-6807361475615846400-OLwf?utm_source=share&utm_medium=member_desktop",
+    profilePic: SayemHosen,
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Okechukwu Jamal",
+    // title: "Nigeria Cricket Federation, Team Performance Analyst",
+    feedback:
+      "We don’t stop learning!! Finally got certified as a Sport Analyts by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. I have always wanted to tow the line of Sport Performance analysis but didn’t know how to go about it until I came in contact with Mrs. Srishty Jain who encouraged me to partake in the course and trust me I didn’t regret one bit. Thank you Gaurav Sundararaman for the wonderful lectures and hands on project that put us all on our feet. And also to CoLLearn, thank you so much for bringing this course close to me. Indeed their is no distance in learning.",
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/posts/okechukwu-jamal-onwudiwe-471828182_we-dont-stop-learning-finally-got-certified-activity-7094768914626191360-I9E3?utm_source=share&utm_medium=member_desktop",
+    profilePic: OkechukwuJamal,
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Junaid Ahmed",
+    // title: "Nigeria Cricket Federation, Team Performance Analyst",
+    feedback:
+      "An early morning call from Srishty Jain on 7th Sept gave me a chance to step into something I’m truly passionate about. In just 30 days, I’ve had the honor of calling 2 junior national finals, 3 semi-finals, and 32 other matches. Today, I had the privilege of lending my voice to the prestigious 77th Santosh Trophy, a legacy of Indian football since 1941. Thank you, Srishty Jain and CoLLearn, for making this incredible journey possible!",
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/posts/junaid-ahmed-4ba85613a_an-early-morning-call-on-7th-sept-from-srishty-activity-7116663271264325633-Ys3z?utm_source=share&utm_medium=member_desktop",
+    profilePic: Junaid_Ahmed,
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Neerav Wadhwani",
+    // title: "Nigeria Cricket Federation, Team Performance Analyst",
+    feedback:
+      "CoLLearn is a one stop solution for exploring niche careers within India's growing sports ecosystem. It has provided me and 1000s of other students and working professionals with a platform and a community of like-minded individuals to explore careers within sports.",
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/in/nirav-wadhwani-10398217a/",
+    profilePic: Neerav,
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Allen James",
+    // title: "Nigeria Cricket Federation, Team Performance Analyst",
+    feedback:
+      "Since my first gig in Jan’24 last year with the IDFC Deaf Women’s T10 League, I’ve covered multiple local tournaments (>10)( cricket, football). Covered the Rugby Nationals held in Pune last year. And right now I’ve just landed in Uttarakhand for the 38th National Games organised by the Ministry of Youth Affairs and Sports. I’m with the Rugby team as a commentator for their games. Will be starting on the 29th January.",
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/in/allen-james-524a27216/",
+    profilePic: Allen,
+    linkedinPic: LinkedinPicture,
+  },
+  // {
+  //   name: "Neerav Wadhwani",
+  //   // title: "Nigeria Cricket Federation, Team Performance Analyst",
+  //   feedback:
+  //     "An early morning call from Srishty Jain on 7th Sept gave me a chance to step into something I’m truly passionate about. In just 30 days, I’ve had the honor of calling 2 junior national finals, 3 semi-finals, and 32 other matches. Today, I had the privilege of lending my voice to the prestigious 77th Santosh Trophy, a legacy of Indian football since 1941. Thank you, Srishty Jain and CoLLearn, for making this incredible journey possible!",
+  //   linkedin: "LinkedIn",
+  //   linkedinURL: "https://www.linkedin.com/posts/junaid-ahmed-4ba85613a_an-early-morning-call-on-7th-sept-from-srishty-activity-7116663271264325633-Ys3z?utm_source=share&utm_medium=member_desktop",
+  //   profilePic: OkechukwuJamal,
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Rahul S",
+  //   // title: "Lead Commentator, Disney Star",
+  //   feedback:
+  //   "Proud moment! I’ve completed my Sports Event Management certification with CoLLearn. This milestone marks a step forward in my passion for creating impactful sports events. A big thank you to CoLLearn for the comprehensive training and incredible support throughout the journey. Here’s to making a mark in the sports industry!",
+  //   linkedin: "LinkedIn",
+  //   linkedinURL: "https://www.linkedin.com/feed/update/urn:li:activity:6777985234446102528/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A6777985234446102528%29",
+  //   profilePic: RAHUL_2,
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Pushkar D",
+  //   // title: "Senior Data Analyst, Nagarro",
+  //   feedback:
+  //     "Thrilled to share that I am officially certified in Sports Event Management by CoLLearn! The program has been an inspiring journey of learning, growth, and networking. Thank you, CoLLearn, for shaping my path toward a fulfilling career in sports management. Excited about what lies ahead!",
+  //   linkedin: "LinkedIn",
+  //    linkedinURL: "https://www.linkedin.com/posts/vivektyagi21_vivek-certificate-activity-6778294628027260928-QuI8",
+  //   profilePic: Pushakr_2,
+  //   linkedinPic: LinkedinPicture,
+  // },
+
   // {
   //   name: "CA Aneesh Chitale",
   //   title: "SMFG, India Credit",
@@ -352,8 +463,6 @@ const TestimonialsCarousel2 = () => {
             </div>
           </div>
         )}
-
-       
       </div>
     </div>
   );
