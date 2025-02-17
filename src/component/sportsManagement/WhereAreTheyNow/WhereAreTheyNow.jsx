@@ -165,10 +165,10 @@ const sliderData = [
         image: joy_sc,
       },
       {
-        name: "Manonmayee",
+        name: "Manonmayee Padubidri",
         course: "Sports Analyst",
         //company: "Indian deaf cricket",
-        // role: "Content (Sports)",
+        role: "Sports Analyst",
         logo: sportsauthorityofgujrat,
         image: Manonmayee,
       },
