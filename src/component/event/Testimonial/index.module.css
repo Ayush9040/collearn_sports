@@ -603,7 +603,7 @@ font-size: 23px;
   }
   
   .card {
-    flex: 0 0 80%; /* Set card width (80% of the container) */
+    /* flex: 0 0 80%; */
     background-color: #f8f9fa;
     border-radius: 8px;
     padding: 16px;
