@@ -79,6 +79,7 @@
   height: 64px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: top;
 }
 .profiledetailcontainer {
   display: flex;
@@ -134,7 +135,7 @@
   width: 115px;
   height: 28px;
   gap: 12px;
-  margin-top: 28px;
+  margin-top: 40px;
 }
 
 .linkedin {
