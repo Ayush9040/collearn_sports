@@ -384,16 +384,16 @@ const additionalTestimonials = [
     profilePic: Raj,
     linkedinPic: LinkedinPicture,
   },
-  {
-    name: "Ayraa",
-    // title: "Sports Content Writer",
-    feedback:
-      "Roshan Shetty sir as a mentor has been a phenomenal personality, he is a well trained person and knows what he has to convey. We also had other panel members who were our guest lecturers/trainers . It was really helpful for me to, being a journalism student. Would really thank  team CoLLearn for always helping me out and having my back. ",
-    // linkedin: "LinkedIn",
-    // linkedinURL:"https://www.linkedin.com/in/raj-krishna-0a7a6726/",
-    profilePic: Ayraa,
-    // linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "Ayraa",
+  //   // title: "Sports Content Writer",
+  //   feedback:
+  //     "Roshan Shetty sir as a mentor has been a phenomenal personality, he is a well trained person and knows what he has to convey. We also had other panel members who were our guest lecturers/trainers . It was really helpful for me to, being a journalism student. Would really thank  team CoLLearn for always helping me out and having my back. ",
+  //   // linkedin: "LinkedIn",
+  //   // linkedinURL:"https://www.linkedin.com/in/raj-krishna-0a7a6726/",
+  //   profilePic: Ayraa,
+  //   // linkedinPic: LinkedinPicture,
+  // },
   {
     name: "Vivek Tyagi",
     // title: "Sports Content Writer",
