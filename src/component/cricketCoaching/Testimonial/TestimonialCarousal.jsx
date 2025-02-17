@@ -96,7 +96,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Amey Kulkkarni",
+    name: "Amey Kulkarni",
     // title: "Kadamba Technologies, Sports Analyst",
     feedback:
       "CoLLearn It was a great course about sports analytics learnt a lot of new things from Gaurav Sundararaman about sports data and how to use it effectively not only by just looking at it but also how to dig deep into it. It was also great to hear different experiences from him and how to deal with the problems and situations in the sports industry.",
