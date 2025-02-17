@@ -56,87 +56,96 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
     
-  {
-    name: "Tanvi Takane",
-    title: "Performance Analyst - Kolhapur Tuskers",
-    feedback:
-      "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
-    linkedin: "LinkedIn",
-    profilePic: TanviTakane,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Riddhi Kandoli",
-    title: "Transnational Institute of Sports and Management",
-    feedback:
-      "I would like to share my learning experience with CoLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
-    linkedin: "LinkedIn",
-    profilePic: RiddhiKandoli,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Pratik Dash",
-    title: "Sports Analyst",
-    feedback:
-      "2002: Sourav Ganguly waved his T-shirt from Lord’s balcony as Yuvraj Kaif and Yuvraj Singh scored match-breaking innings and helped India clinch the series against England.",
-    linkedin: "LinkedIn",
-    profilePic: PratikDash,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Ashish Mehrotra",
-    title: "Sports Analyst",
-    feedback:
-      "I am glad to share that I have completed Sports Analytics Course by Gaurav Sundararaman. The course structure was very interactive and hands-on assignments gave me insight.",
-    linkedin: "LinkedIn",
-    profilePic: AshishMehrotra,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Hemanth Rajkumar",
-    title: "Sports Management Professional",
-    feedback:
-      "I’m delighted to inform you that I successfully completed CoLearn’s Sports Analytics Course.",
-    linkedin: "LinkedIn",
-    profilePic: HemanthRajkumar,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Chetan Raj",
-    title: "Sports Event Management",
-    feedback:
-      "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLearn.",
-    linkedin: "LinkedIn",
-    profilePic: ChetanRaj,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Roshan Suvarna",
-    title: "Sports Analyst",
-    feedback:
-      "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLearn.",
-    linkedin: "LinkedIn",
-    profilePic: RoshanSuvarna,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Aditya Kulyelekhar",
-    title: "Assistant Editor - Sports India TV",
-    feedback:
-      "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLearn.",
-    linkedin: "LinkedIn",
-    profilePic: AdityaKulyelekhar,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Kshitij Kumar",
-    title: "Sports Content Writer",
-    feedback:
-      "I am glad to share that I have completed the course on Sports Analytics with Gaurav Sundararaman. I got a different perspective on how sports.",
-    linkedin: "LinkedIn",
-    profilePic: KshitijKumar,
-    linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "Tanvi Takane",
+  //   title: "Performance Analyst - Kolhapur Tuskers",
+  //   feedback:
+  //     "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: TanviTakane,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Riddhi Kandoli",
+  //   title: "Transnational Institute of Sports and Management",
+  //   feedback:
+  //     "I would like to share my learning experience with CoLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: RiddhiKandoli,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Pratik Dash",
+  //   title: "Sports Analyst",
+  //   feedback:
+  //     "2002: Sourav Ganguly waved his T-shirt from Lord’s balcony as Yuvraj Kaif and Yuvraj Singh scored match-breaking innings and helped India clinch the series against England.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: PratikDash,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Ashish Mehrotra",
+  //   title: "Sports Analyst",
+  //   feedback:
+  //     "I am glad to share that I have completed Sports Analytics Course by Gaurav Sundararaman. The course structure was very interactive and hands-on assignments gave me insight.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: AshishMehrotra,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Hemanth Rajkumar",
+  //   title: "Sports Management Professional",
+  //   feedback:
+  //     "I’m delighted to inform you that I successfully completed CoLearn’s Sports Analytics Course.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: HemanthRajkumar,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Chetan Raj",
+  //   title: "Sports Event Management",
+  //   feedback:
+  //     "Hi everyone, I’m glad to share that I successfully completed Sports Analytics Course offered by CoLearn.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: ChetanRaj,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Roshan Suvarna",
+  //   title: "Sports Analyst",
+  //   feedback:
+  //     "The only thing I never tired of is watching, eating, and breathing sports. Completed my Sports Analytics course with CoLearn.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: RoshanSuvarna,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Aditya Kulyelekhar",
+  //   title: "Assistant Editor - Sports India TV",
+  //   feedback:
+  //     "Took up this course to learn something new in cricket and other sports. At the end of it, I am very much thankful for Gaurav Sundararaman and CoLearn.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: AdityaKulyelekhar,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Kshitij Kumar",
+  //   title: "Sports Content Writer",
+  //   feedback:
+  //     "I am glad to share that I have completed the course on Sports Analytics with Gaurav Sundararaman. I got a different perspective on how sports.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: KshitijKumar,
+  //   linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+  //   linkedinPic: LinkedinPicture,
+  // },
   // {
   //   name: "Pranav Khandele",
   //   title: "Sports Analyst",
@@ -232,7 +241,7 @@ const testimonials = [
       "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
     linkedin: "LinkedIn",
     profilePic: AswathGanesh,
-    linkedinURL: "https://www.linkedin.com/posts/aswathganesh_some-of-you-guys-wouldve-noticed-me-talk-activity-6744286495772962816-_cfI/",
+    linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -296,7 +305,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Amey Kulkarni",
+    name: "Amey Kulkkarni",
     title: "Golf Writer - Sportskeeda",
     feedback:
       "CoLLearn It was a great course about sports analytics learnt a lot of new things from Gaurav Sundararaman about sports data and how to use it effectively not only by just looking at it but also how to dig deep into it. It was also great to hear different experiences from him and how to deal with the problems and situations in the sports industry.",
@@ -326,7 +335,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Rohan Swarnkar",
+    name: "Roham Swarnkar",
     title: "Cricket Statistician",
     feedback:
       "Thanks Gaurav Sundararaman for this very insightful course and sharing your experience with us. For me, this course has been a great learning, expanding my understanding of sports and data associated with it. Special mention to CoLLearn for bringing out this amazing course.",
