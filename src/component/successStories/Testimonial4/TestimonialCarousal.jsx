@@ -453,12 +453,12 @@ const additionalTestimonials = [
         linkedinPic: LinkedinPicture,
       },
       {
-        name: "Kandukuri Dharma Rakshith",
+        name: "Amit Khairnar",
         // title: "Sports Content Writer",
         feedback:
-          "Bharath Ganesh’s mentorship, through CoLLearn's Sports Social Media Management course, gave me a clear understanding of creating engaging content during live cricket matches and managing platforms like LinkedIn and YouTube effectively. Course guides to you to be how to be a perfect Social media Manager this course is important for all the upcoming young talent who wanted to do something in sports.",
+          "Enrolling in the Sports Social Media Management course by Bharath Ganesh Sir at CoLLearn has been an incredibly enriching experience. The course was a perfect blend of insightful strategies, real-world applications, and hands-on learning, providing me with a deep understanding of how digital platforms shape the sports industry. Bharath Sir is truly a master of his art. ♥️ I feel extremely fortunate to have been mentored by Bharath Sir, whose depth of knowledge and experience in the industry is truly inspiring. His interactive approach made learning both exciting and impactful. A big thank you to Srishty Jain Ma’am 🙌🏻 and the entire CoLLearn team 🙌🏻 for curating such a fantastic course and providing us with the opportunity to learn from the best.",
         linkedin: "LinkedIn",
-        linkedinURL:"https://www.linkedin.com/in/kandukuri-dharma-rakshith-54088a1a7/",
+        linkedinURL:"https://www.linkedin.com/in/amit-khairnar09/",
         profilePic: Rakshith,
         linkedinPic: LinkedinPicture,
       },
