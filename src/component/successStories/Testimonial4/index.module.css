@@ -82,17 +82,17 @@
   gap: 24px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  /* transition: transform 0.5s ease-in-out;
+ /* transition: transform 0.5s ease-in-out;
   transform: translateX(calc(-396px * var(--current-index, 0))); */
   margin-top: 40px;
   margin-left: 0px;
-  width: 100%;
-  margin-top: 0px
+  /* width: 100%; */
+  /* margin-top: 0px */
 }
 
 .card {
   width: 396px;
-  height: 318px;
+  height: 338px;
   background: #ffffff;
   border-radius: 8px;
   padding: 25px 24px 29px 24px;
@@ -172,7 +172,8 @@
   width: 115px;
   height: 28px;
   gap: 12px;
-  margin-top: 28px;
+  margin-top: 40px;
+
 }
 
 .linkedin {
