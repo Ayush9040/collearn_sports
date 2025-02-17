@@ -67,7 +67,7 @@ import { Junaid_Ahmed } from "../../../images/images";
 const sliderData = [
   {
     name: "Apurva Popat",
-    course: "sports management program",
+    course: "Sports Management Program",
     company: "Inspire Institute of Sport",
     role: "Data Consultant",
     logo: company1,
