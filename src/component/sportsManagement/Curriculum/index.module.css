@@ -145,6 +145,11 @@
   background-color: var(--White);
 }
 
+.downloadbutton:hover {
+  background-color: #ffff; /* Change the background on hover */
+  transform: scale(1.05);
+}
+
 .boxcontainer,.fullboxcontainer {
   width: 100%;
   display: flex;

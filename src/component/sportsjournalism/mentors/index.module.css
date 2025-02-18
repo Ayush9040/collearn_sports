@@ -61,14 +61,22 @@
   min-height: 452px;
   
 }
-.MentorsCarouselContent{
+/* .MentorsCarouselContent{
   padding:16px 8px;
+} */
+ 
+.MentorsCarouselContent {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 280px); /* Adjust height based on imageWrapper height */
 }
 
 .image {
   width: 100%;
   height: 305px;
   object-fit: cover;
+  object-position: top;
 }
 
 .name {

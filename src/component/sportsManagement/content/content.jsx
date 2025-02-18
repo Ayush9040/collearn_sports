@@ -40,7 +40,7 @@ const Content1 = () => {
   return (
     <div className={style.fullcontentLayout}>
       <h3 className={style.subtitle}>Hands-on experience with top companies</h3>
-      <h1 className={style.title}>Real Projects, Real Experience</h1>
+      <h1 className={style.title}>Campus Immersion Program at IITM Research Park</h1>
 
       <div className={style.contentLayout}>
         <div className={style.content_image}>

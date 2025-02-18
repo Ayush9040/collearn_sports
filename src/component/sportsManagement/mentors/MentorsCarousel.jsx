@@ -238,7 +238,7 @@ const MentorsCarousel = () => {
   const cardsToShow = 4;
 
   const handleNext = () => {
-    setStartIndex((prevIndex) => 
+    setStartIndex((prevIndex) =>
       Math.min(prevIndex + 1, mentorsData.length - cardsToShow)
     );
   };
@@ -249,76 +249,75 @@ const MentorsCarousel = () => {
 
   const visibleMentors = mentorsData.slice(startIndex, startIndex + cardsToShow);
 
-  return(
-    <div id="mentors-carousel" className={styles.carousel}>
-  <div className={styles.MentorsCarouselHeader}>
-    <div>
-      <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
-      <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
-    </div>
-    <div className={styles.controls}>
-      <button 
-        onClick={handlePrev} 
-        className={styles.arrow}
-        disabled={startIndex === 0}
-      >
-        <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
-      </button>
-      <button 
-        onClick={handleNext} 
-        className={styles.arrow}
-        disabled={startIndex >= mentorsData.length - cardsToShow}
-      >
-        <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
-      </button>
-    </div>
-  </div>
-
-  <div className={styles.mentorsWrapperScroll}>
-    <div 
-      className={styles.mentorsWrapper}
-      style={{
-        transform: `translateX(-${startIndex * (100 / cardsToShow)}%)`,
-      }}
-    >
-      {mentorsData.map((mentor, index) => (
-        <div
-          key={index}
-          className={styles.card}
-        >
-          <div className={styles.imageWrapper}>
-            <img
-              src={mentor.image}
-              alt={mentor.name}
-              className={styles.image}
-            />
-          </div>
-          <div className={styles.MentorsCarouselContent}>
-            <p className={styles.name}>{mentor.name}</p>
-            <p className={styles.title}>{mentor.title}</p>
-          </div>
-          <div className={styles.linkedinbox}>
-                              <img
-                                src={mentor.linkedinPic}
-                                alt="LinkedIn Logo"
-                                className={styles.linkedinPic}
-                              />
-                              <a
-                                href={mentor?.linkedinURL}
-                                className={styles.linkedin}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                              >
-                                {mentor.linkedin}
-                              </a>
-                              </div>
-              </div>
-            ))}
-          </div>
-      </div>
+  return (
+    <div className={styles.carousel}>
+      <div className={styles.MentorsCarouselHeader}>
+        <div>
+          <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
+          <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
         </div>
-     
-);
+        <div className={styles.controls}>
+          <button
+            onClick={handlePrev}
+            className={styles.arrow}
+            disabled={startIndex === 0}
+          >
+            <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+          </button>
+          <button
+            onClick={handleNext}
+            className={styles.arrow}
+            disabled={startIndex >= mentorsData.length - cardsToShow}
+          >
+            <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+          </button>
+        </div>
+      </div>
+
+      <div className={styles.mentorsWrapperScroll}>
+        <div
+          className={styles.mentorsWrapper}
+          style={{
+            transform: `translateX(-${startIndex * (100 / cardsToShow)}%)`,
+          }}
+        >
+          {mentorsData.map((mentor, index) => (
+            <div
+              key={index}
+              className={styles.card}
+            >
+              <div className={styles.imageWrapper}>
+                <img
+                  src={mentor.image}
+                  alt={mentor.name}
+                  className={styles.image}
+                />
+              </div>
+              <div className={styles.MentorsCarouselContent}>
+                <p className={styles.name}>{mentor.name}</p>
+                <p className={styles.title}>{mentor.title}</p>
+                <div className={styles.linkedinbox}>
+                  <img
+                    src={mentor.linkedinPic}
+                    alt="LinkedIn Logo"
+                    className={styles.linkedinPic}
+                  />
+                  <a
+                    href={mentor?.linkedinURL}
+                    className={styles.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {mentor.linkedin}
+                  </a>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default MentorsCarousel;
