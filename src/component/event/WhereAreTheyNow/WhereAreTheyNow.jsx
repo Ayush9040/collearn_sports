@@ -55,7 +55,7 @@ const sliderData = [
   {
     name: "Manonmayee",
     course: "Sports Event Management Course",
-    role: "sports analyst",
+    role: "Sports Analyst",
     logo: sportsauthorityofgujrat,
     image: Manonmayee,
   },

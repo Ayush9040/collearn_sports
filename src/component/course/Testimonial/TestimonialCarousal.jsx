@@ -214,16 +214,16 @@ const testimonials = [
     linkedinURL: "https://www.linkedin.com/posts/vigneshram-s-4003a0203_sports-analytics-certification-activity-7172931073595625472-MPa4?utm_source=share&utm_medium=member_desktop",
     linkedinPic: LinkedinPicture,
   },
-  {
-    name: "Rajat Katyal",
-    title: "Head Aikyam - JSW Steel",
-    feedback:
-      "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
-    linkedin: "LinkedIn",
-    // profilePic: Vigneshram,
-    linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
-    linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "Rajat Katyal",
+  //   title: "Head Aikyam - JSW Steel",
+  //   feedback:
+  //     "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
+  //   linkedin: "LinkedIn",
+  //   // profilePic: Vigneshram,
+  //   linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
+  //   linkedinPic: LinkedinPicture,
+  // },
   {
     name: "Omkar Gaonkar",
     title: "Freelancer - Sports For All",
@@ -241,7 +241,7 @@ const testimonials = [
       "Very happy to state that have taken another step towards my passion in Cricket & Sports. Thanks a lot Team CoLLearn and Gaurav for the excellent course which gives a very accurate picture of the World Of Sports in India and things to do to succeed in the same.",
     linkedin: "LinkedIn",
     profilePic: AswathGanesh,
-    linkedinURL: "https://www.linkedin.com/posts/rajat-katyal-594b901a_one-more-step-activity-6785936266190966784-rXr4/",
+    linkedinURL: "https://www.linkedin.com/posts/aswathganesh_some-of-you-guys-wouldve-noticed-me-talk-activity-6744286495772962816-_cfI/",
     linkedinPic: LinkedinPicture,
   },
   {
@@ -305,7 +305,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Amey Kulkkarni",
+    name: "Amey Kulkarni",
     title: "Golf Writer - Sportskeeda",
     feedback:
       "CoLLearn It was a great course about sports analytics learnt a lot of new things from Gaurav Sundararaman about sports data and how to use it effectively not only by just looking at it but also how to dig deep into it. It was also great to hear different experiences from him and how to deal with the problems and situations in the sports industry.",
@@ -335,7 +335,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Roham Swarnkar",
+    name: "Rohan Swarnkar",
     title: "Cricket Statistician",
     feedback:
       "Thanks Gaurav Sundararaman for this very insightful course and sharing your experience with us. For me, this course has been a great learning, expanding my understanding of sports and data associated with it. Special mention to CoLLearn for bringing out this amazing course.",

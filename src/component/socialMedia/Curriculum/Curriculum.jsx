@@ -100,7 +100,8 @@ const Curriculum = () => {
           <h2 className={styles.title}>Comprehensive, Hands-on Learning </h2>
         </div>
         <div>
-          <button className={styles.downloadbutton}>Download Brochure</button>
+          <button className={styles.downloadbutton}>
+            <a href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"}>Download Brochure</a></button>
         </div>
       </div>
       <div className={showmore ? styles.fullboxcontainer : styles.boxcontainer}>

@@ -48,7 +48,9 @@ document.body.appendChild(s);
 
         <div className={styles.buttons}>
           <button className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a counselor</button>
-          <button className={styles.secondaryButton}>Download Brochure</button>
+          <button className={styles.secondaryButton}>
+            <a
+            href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"}>Download Brochure</a></button>
         </div>
 
         <div className={styles.logo}>
