@@ -120,6 +120,10 @@ html {
   all: unset;
   display: block;
 }
+.downloadBrochure:hover {
+  background-color: transparent; /* Change the background on hover */
+  transform: scale(1.05);
+}
 
 .cursor {
   cursor: pointer !important;

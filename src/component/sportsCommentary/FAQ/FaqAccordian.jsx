@@ -33,19 +33,19 @@ const faqData = [
     question:
       "What does the program offer in terms of instruction?",
     answer:
-      "Our program includes over 6 weeks of LIVE-Online Classes conducted by an experienced commentator. You'll receive in-depth training on the intricacies of commentary and then 6 months of Mentorship cum Support.",
+      "Our program includes over 6 weeks of LIVE-Online Classes conducted by an experienced Sports Commentator. You will receive in-depth training on the intricacies of sports commentary and then 6 months of mentorship cum support.",
   },
   {
     question:
       "I have registered for the course but I haven’t received any confirmation message. What should I do?",
     answer:
-      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@thecollearn.com and we will get in touch with you.",
+      "No worries, please WhatsApp us your query at +91-9108981949 or email us at learn@collearnsports.com and we will get in touch with you.",
   },
   {
     question:
       "What is the duration of the mentorship program?",
     answer:
-      "The mentorship program spans six months. During this period, you'll have the opportunity to officiate in practical matches and even participate in practice matches at the Karnataka Institute of Cricket in Bangalore. Food and accommodation during your stay in Bangalore will be taken care of.",
+      "The mentorship program extends across six months. This will start after the live classes under the guidance of our expert. You will get an assignments or commentary gigs with leading sports companies like SportVot, SportsKPI etc. We will help you build a strong body of work, enhance your portfolio, and increase your visibility. Our guidance will refine your skills, showcase your expertise, and elevate your professional presence. We will also arrange one-on-one discussions with the mentors.",
   },
   {
     question: "What exams will I be prepared for during the mentorship program?",
@@ -55,25 +55,25 @@ const faqData = [
     question:
       "  Is there a community or network of commentators I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you'll become a part of a vibrant community of commentators and presenters.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of sports commentary professionals and aspirants.",
   },
   {
     question:
       "When do the classes start, and what is the schedule?",
     answer:
-      "Dates are not fixed yet. You can expect classes on Tuesdays & Thursdays, timing of the classes will be 07:00 pm to 9:00 pm.(*Schedule is subject to change in case of inevitable circumstances)",
+      "Dates change with every new batch. You can expect classes on Mondays & Fridays, timing of the classes will be 08:00 pm to 10:00 pm [IST].(*Schedule is subject to change in case of inevitable circumstances). Please email us at learn@collearnsports.com or WhatsApp us at +919108981949 for further queries.",
   },
   {
     question:
       "How do I enroll in the program, and what are the prerequisites?",
     answer:
-      "To enroll in our program, you have to clear the next round of personal interview with a Senior consultant. In the event of your selection our team will inform you of the further process. ",
+      "To enroll in our program, you have to clear an assessment test. In the event of your selection, our team will inform you of the further process. ",
   },
   {
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide Certificate in collaboration with NSDC and collearn and our program provides you with the training and preparation needed to excel in commentating. We offer guidance and mentorship to help you succeed in the commentating and broadcasting field.",
+      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports commentary.",
   },
   {
     question:
@@ -85,7 +85,7 @@ const faqData = [
     question:
       "What should I expect after completing this program and mentorship?",
     answer:
-      "After successfully completing our program and mentorship program, you'll be able to kickstart your commentary journey. You'll have the knowledge, practical experience, and a supportive network to launch your commentary career.",
+      "After successfully completing our program and mentorship program, you will be able to kicakstart your commentary journey. You will have the knowledge, practical experience, and a supportive network to launch your sports commentary career.",
   },
 ];
 const FAQAccordion1 = () => {
