@@ -26,7 +26,7 @@ import SudharshanSridharan from "../../../assets/SudharshanSridharan_Linkedin.pn
 import LinkedinPicture from "../../../assets/linkedin_logo.png";
 import real_stories_linkedin1 from "../../../assets/real_stories_linkedin1.jpg";
 import Aaniqa_real_stories_2 from "../../../assets/Aaniqa_real_stories_2.jpg";
-import Swati_bhatia_3 from "../../../assets/Swati_bhatia_3.jpg";
+import Swati_bhatia_3 from "../../../assets/Swati.jpg"
 import Snigdha from "../../../assets/Snighdha.png";
 import Avdhoot from "../../../assets/Avdhoot.jpg";
 import Nandana from "../../../assets/Nandana.jpg"
@@ -66,7 +66,7 @@ const testimonials = [
   
   {
     name: "Anusha Ramachandran",
-    title: "Sports For All (SFA), Head of Customer Experience",
+    // title: "Sports For All (SFA), Head of Customer Experience",
     feedback:
       "I am so happy to have completed the Sports journalism course by Snehal Pradhan, conducted by CoLLearn. I enjoy talking, writing, reading about sports and used to do it without any guidance. Hence, decided to take up this course & it was a superb decision! The course covered writing, video & podcasts and provided a well rounded view of the journalism opportunities. The structure was brilliant & it flowed seamlessly from one part to the other.Snehal also told us the ground realities of the journalism world & gave some incredible tips to start/progress in the field. We all think writing, creating videos or podcasts are too complicated. Just attend this course and it will open your eyes to the endless opportunities that exist in journalism. All this, with a lot of fun! Thank you Snehal Pradhan & Srishty Jain, CFA, CAIA for this wonderful course! I thoroughly enjoyed it!",
     linkedin: "LinkedIn",
@@ -76,7 +76,7 @@ const testimonials = [
   },
   {
     name: "Aaniqa Hemnani",
-    title: "The Aga Khan Academy Hyderabad, Professional Communications @ TMU",
+    // title: "The Aga Khan Academy Hyderabad, Professional Communications @ TMU",
     feedback:
       "I've always loved sports, but as I grew, I discovered another passion: writing. Why not combine two of my favourite things and create a career out of it? This is how I considered pursuing a degree in sports journalism at the university level. This course by CoLLearn was given by someone who is not only a great journalist but also a great cricketer Snehal Pradhan. Ms Snehal provided us with an overview of how multimedia sports journalism works and what we may expect from the organization. The training exposed me to a variety of writing styles and forms. Not only that, but the three-month mentorship will be quite beneficial. Can't wait to be writing as she taught this IPL season! Thank you for having such effective courses CoLLearn  Special thanks to Srishty Jain, CFA, CAIA and Tawfiq Ismail! ",
     linkedin: "LinkedIn",
@@ -86,8 +86,8 @@ const testimonials = [
   },
   {
     name: "Swati Bhatia",
-    title:
-      "The Playoffs, Sports Editor | Content Strategist | Creative Consultant",
+    // title:
+    //   "The Playoffs, Sports Editor | Content Strategist | Creative Consultant",
     feedback:
       "Another course done and what a course it was. Learned about the fine art of writing from one and only Snehal Pradhan. Thank You CoLLearn.",
     linkedin: "LinkedIn",

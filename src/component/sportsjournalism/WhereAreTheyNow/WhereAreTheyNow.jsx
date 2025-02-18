@@ -26,29 +26,30 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
-import Swati_bhatia_3 from '../../../assets/Swati_bhatia_3.jpg'
-import company9 from '../../../assets/company9.jpg'
-import krithika_2 from '../../../assets/krithika_2.jpg'
+import Swati_bhatia_3 from '../../../assets/Swati.jpg'
+import company9 from '../../../assets/The Playoffs.jpg'
+import krithika_2 from '../../../assets/Krithika P.png'
 import company10 from '../../../assets/company10.jpg'
-import samarth_joshi from '../../../assets/samarth_joshi.jpg'
-import career_io_logo from '../../../assets/career_io_logo.jpg'
+import samarth_joshi from '../../../assets/SamarthJoshi_2.jpg'
+import career_io_logo from '../../../assets/42 TV.jpg'
 import Neha_Shenoy from "../../../assets/Neha Shenoy.jpg"
 import Neha_Shenoy_logo from "../../../assets/Bengaluru Torpedoes.jpg"
+import Mohit from "../../../assets/Mohit Raghav 2.jpg"
 
 const sliderData = [
   {
     name: "Swati Bhatia",
     course: "Sports Journalism",
     company: "Inside Sports",
-    role: "Senior Sub Editor",
+    role: "Content Strategist(The Playoffs ) Sports Senior Sub-Editor (sports tiger)",
     logo: company9,
     image: Swati_bhatia_3,
   },
   {
-    name: "P Kruthika ",
+    name: "P Kruthika",
     course: "Sports Journalism",
-    company: "TING",
-    role: "Content (Sports)",
+    company: "Yuva Kabbadi Series - Freelance",
+    role: "Associate - Content (Sports)",
     logo: company10,
     image: krithika_2,
   },
@@ -56,6 +57,7 @@ const sliderData = [
     name: "Samarth Joshi",
     course: "Sports Journalism",
     role: "Content Writer",
+    company:"Fortytwo(TV 42)Content Producer",
     logo: career_io_logo,
     image: samarth_joshi,
   },
@@ -63,45 +65,19 @@ const sliderData = [
     name: "Neha Shenoy",
     course: "Sports Journalism",
     role: "Content Writer",
+    company:"bangalore torpedoes volleyball Volunteering namma Bengaluru league Media",
     logo: Neha_Shenoy_logo,
     image: Neha_Shenoy,
   },
+  {
+    name: "Mohit Raghav",
+    course: "Sports Journalism",
+    role: "Content Writer",
+    company:"TV 42",
+    logo: career_io_logo,
+    image: Mohit,
+  },
   
-  // {
-  //   name: "Pranav Khandale",
-  //   course: " Sports Analytics Course",
-  //   role: "Team Manager",
-  //   logo: company4,
-  //   image: alumini4,
-  // },
-  // {
-  //   name: "Krishna Reddy",
-  //   course: "Sports Analytics Course",
-  //   role: "Performance Analyst",
-  //   logo: company5,
-  //   image: alumini5,
-  // },
-  // {
-  //   name: "Deep Gadhia",
-  //   course: "Sports Analytics Course",
-  //   role: "Analyst",
-  //   logo: company6,
-  //   image: alumini6,
-  // },
-  // {
-  //   name: "Shikar Mehrotra",
-  //   course: "Sports Analytics Course",
-  //   role: "Executive Producer",
-  //   logo: company7,
-  //   image: alumini7,
-  // },
-  // {
-  //   name: "Okechukwu Jamal",
-  //   course: "Sports Analytics Course",
-  //   role: "Team Performance Analyst",
-  //   logo: company8,
-  //   image: alumini8,
-  // },
 ];
 
 

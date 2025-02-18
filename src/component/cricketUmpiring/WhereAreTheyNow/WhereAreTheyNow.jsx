@@ -50,6 +50,17 @@ import Gururaj from "../../../assets/Gururaj Rao - KSCA,CSA.jpg"
 import Santhosh from "../../../assets/Santhosh - CSA.jpg"
 import Siddarth from "../../../assets/Siddarth - CSA, Jodhpur Cricket Association.jpg"
 import Remesh from "../../../assets/Remesh R Krishnan -  MCA, CSA.jpg"
+import Taljeet from "../../../assets/Taljeet - DDCA.jpg"
+import TaljeetLogo from "../../../assets/umpireBrandLogo/Delhi district CA.png"
+import RohitHande from "../../../assets/Rohit Hande - PDCA.jpg"
+import RohitHandeLogo from "../../../assets/pune district CA (2).png"
+import RaghavendraLogo from "../../../assets/umpireBrandLogo/COIMBATORE district CA.png"
+import Raghavendra from "../../../assets/raghavendra.png"
+import RohithMelkoteLogo from "../../../assets/Karnataka State cricket association.png"
+import RohithMelkote from "../../../assets/Rohith Melkot - KSCA.jpg"  
+import SrinikethRao from "../../../assets/Sriniketh - CSA.jpg"
+import RohanJadhav from "../../../assets/Rohan Jadhav3.jpg"
+
 const sliderData = [
   {
     name: "Akshay Chitre",
@@ -75,19 +86,10 @@ const sliderData = [
     logo: csa_1,
     image: Ashish_CU_1,
   },
- 
-  {
-    name: "Darish",
-    course: "Cricket Umpiring",
-    company: "Cricket South Africa",
-    // role: "Team Manager",
-    logo: csa_1,
-    image: Darish_1,
-  },
   {
     name: "Datrim Ray",
     course: "Cricket Umpiring",
-    company: "Cricket South Africa",
+    company: "KSCA, Cricket South Africa",
     // role: "Performance Analyst",
     logo: csa_1,
     image: Datrim_1,
@@ -95,7 +97,7 @@ const sliderData = [
   {
     name: "Gururaj Rao",
     course: "Cricket Umpiring",
-    company: "Cricket South Africa",
+    company: "KSCA, Cricket South Africa",
     // role: "Analyst",
     logo: csa_1,
     image: Gururaj_1,
@@ -116,14 +118,7 @@ const sliderData = [
     logo: hca_1,
     image: Navateja_1,
   },
-  {
-    name: "Nithini",
-    course: "Cricket Umpiring",
-    company: "Maharashtra Cricket Association",
-    // role: "Executive Producer",
-    logo: mhc_1,
-    image: Nithini_hca,
-  },
+
   {
     name: "Dr. Robin Luke Varghese",
     // course: "Cricket Umpiring",
@@ -132,14 +127,7 @@ const sliderData = [
     logo: csa_1,
     image: RobinLuke,
   },
-  {
-    name: "Gururaj Rao",
-    // course: "Cricket Umpiring",
-    company: "KSCA, Cricket South Africa",
-    // role: "Senior Sub Editor",
-    logo: csa_1,
-    image: Gururaj,
-  },
+
   {
     name: "Santhosh Srinivasan",
     // course: "Cricket Umpiring",
@@ -169,64 +157,64 @@ const sliderData = [
     // course: "Cricket Umpiring",
     company: "DDCA",
     // role: "Senior Sub Editor",
-    logo: csa_1,
-    // image: Remesh,
+    logo: TaljeetLogo,
+    image: Taljeet,
   },
   {
     name: "Rohit Hande",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "PDCA",
     // role: "Senior Sub Editor",
-    logo: csa_1,
-    // image: Remesh,
+    logo: RohitHandeLogo,
+    image: RohitHande,
   },
   {
     name: "Darish Antony",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "Cricket South Africa",
-    // role: "Senior Sub Editor",
+    // role: "Team Manager",
     logo: csa_1,
-    // image: Remesh,
+    image: Darish_1,
   },
   {
     name: "Nitin Murage",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "Maharashtra Cricket Association",
     // role: "Senior Sub Editor",
-    logo: csa_1,
-    // image: Remesh,
+    logo: mca_1,
+    image: Nithini_hca,
   },
   {
     name: "Raghavendra C",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "CDCA",
     // role: "Senior Sub Editor",
-    logo: csa_1,
-    // image: Remesh,
+    logo: RaghavendraLogo,
+    image: Raghavendra,
   },
   {
     name: "Rohith Melkote",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "KSCA",
     // role: "Senior Sub Editor",
-    logo: csa_1,
-    // image: Remesh,
+    logo: RohithMelkoteLogo,
+    image: RohithMelkote,
   },
   {
     name: "Sriniketh Rao",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "KSCA",
     // role: "Senior Sub Editor",
     logo: csa_1,
-    // image: Remesh,
+    image: SrinikethRao,
   },
   {
     name: "Rohan Jadhav",
-    // course: "Cricket Umpiring",
-    company: "CSA",
+    course: "Cricket Umpiring",
+    company: "Cricket South Africa",
     // role: "Senior Sub Editor",
     logo: csa_1,
-    // image: Remesh,
+    image: RohanJadhav,
   },
   
 ];
