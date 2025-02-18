@@ -98,7 +98,7 @@ import Anmol_1 from '../../../assets/Anmol_1.jpg'
 import Nikhil_1 from '../../../assets/Nikhil_1.jpg'
 import Debayan_1 from '../../../assets/Debayan_1.jpeg'
 import mentor25 from '../../../assets/mentor_25.svg'
-
+import mentor3 from '../../../assets/mentor3.png'
 import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 
 const mentorsData = [
