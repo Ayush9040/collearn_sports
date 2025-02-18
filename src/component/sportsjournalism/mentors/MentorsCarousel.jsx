@@ -91,7 +91,7 @@ import leftArrow from "../../../assets/left_arrow.svg";
 import rightArrow from "../../../assets/right_arrow.svg";
 import { Sayanta_Sengupta } from "../../../images/images";
 import Rica_Roy from "../../../assets/Rica Roy.jpg";
-import Liam_Bain from "../../../assets/mentor_21.svg";
+import Liam_Bain from "../../../assets/Liam Bain_2.jpg"
 import { A11y } from "swiper/modules";
 import { Collearn_Short_Logo } from "../../../images/images";
 import Vaswar_1 from "../../../assets/Vaswar_1.jpg";
@@ -125,7 +125,8 @@ const mentorsData = [
   },
   {
     name: "Sayanta Sengupta",
-    title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
+    title:
+      "National Sports Presenter & Commentator, Worked with Kolkata Knight Riders, Star Sports, East Bengal FC, Sports For All, Times Now.",
     image: mentor_15,
   },
   {
@@ -260,7 +261,7 @@ const MentorsCarousel = () => {
           1024: { slidesPerView: 3 }, // Desktop
         }}
         className={` pagination-spacing`}
-        style={{paddingBottom:"2rem"}}
+        style={{ paddingBottom: "2rem" }}
         onSwiper={(swiper) => {
           setTimeout(() => {
             swiper.params.navigation.prevEl = prevRef.current;
@@ -271,7 +272,7 @@ const MentorsCarousel = () => {
         }}
       >
         {mentorsData.map((mentor, index) => (
-          <SwiperSlide key={index} >
+          <SwiperSlide key={index}>
             <div
               key={index}
               className={`${styles.card} ${
