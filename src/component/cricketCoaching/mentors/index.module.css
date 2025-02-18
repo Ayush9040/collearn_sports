@@ -366,7 +366,7 @@
 
 .linkedin {
   font-family: var(--font-urbanist);
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 600;
   line-height: 28px;
   text-align: left;
@@ -383,8 +383,8 @@
 }
 
 .linkedinPic {
-  width: 20px;
-  height: 20px;
+  width: 28px;
+  height: 28px;
   display: inline-block;
   vertical-align: middle;
 }
@@ -396,8 +396,8 @@
 }
 
 .wikipediaPic {
-  width: 20px;
-  height: 20px;
+  width: 28px;
+  height: 28px;
   display: block;
 }
 
