@@ -97,12 +97,18 @@ import Roshan_sc from '../../../assets/Roshan_sc.jpg'
 import Anmol_1 from '../../../assets/Anmol_1.jpg'
 import Nikhil_1 from '../../../assets/Nikhil_1.jpg'
 import Debayan_1 from '../../../assets/Debayan_1.jpeg'
+import mentor25 from '../../../assets/mentor_25.svg'
+
+import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 
 const mentorsData = [
   {
     name: "Roshan Shetty",
-    title: "Sports Presenter & Commentator | Worked with ICC, Star Sports, and Pro Kabaddi ",
+    title: "International Sports Commentator & TV Presenter | Founder & Director : Sportytude ",
     image: Roshan_sc, // Replace with actual image path
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/roshan-shetty-6a2692a9",
+    linkedinPic: LinkedinPicture,
   },
   // {
   //   name: "Anmol",
@@ -113,11 +119,33 @@ const mentorsData = [
     name: "Nikhil Kulkarni",
     title: "Voice Commentator, Sports Anchor, Text Commentator",
     image: Nikhil_1,
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/nikkulkarni",
+    linkedinPic: LinkedinPicture,
   },
   {
     name: "Debayan Sen",
     title: "ex-ESPN, Zee, ESPN star",
     image: Debayan_1,
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/debayan-sen-2027532",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Susan D'Silva",
+    title: "Ex HR head of Upgrad",
+    image: mentor3,
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/susandsilva",
+    linkedinPic: LinkedinPicture,
+  },
+  {
+    name: "Rohan Cariappa",
+    title: "Commentator, Actor, Social Media influencer",
+    image: mentor25,
+    linkedin: "LinkedIn",
+    linkedinURL:"https://www.linkedin.com/in/a-navateja-reddy-1644b2178/",
+    linkedinPic: LinkedinPicture,
   },
   // {
   //   name: "Zoshua Colah",
@@ -126,13 +154,13 @@ const mentorsData = [
   // },
 ];
 
-
 const MentorsCarousel = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const prevRef = useRef(null);
-  const nextRef = useRef(null);
+
   const handleNext = () => {
-    setCurrentIndex((prevIndex) => (prevIndex + 1) % mentorsData.length);
+    setStartIndex((prevIndex) => 
+      Math.min(prevIndex + 1, mentorsData.length - cardsToShow)
+    );
   };
 
   const handlePrev = () => {
@@ -141,133 +169,45 @@ const MentorsCarousel = () => {
     );
   };
 
-  // Swiper if required
-
-  {
-    /* <div className={styles.carousel}>
-<div className={styles.MentorsCarouselHeader}>
-    <div>
-        <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
-        <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
-    </div>
-    
-</div>
- <div className={styles.mentorsWrapperScroll}>
-   
-
-<Swiper
-      modules={[A11y]}
-      slidesPerView={4}
-      navigation={{ nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev', hideOnClick: true, }}
-      scrollbar={{ draggable: true }}
-      pagination={{ 
-        clickable: false, 
-        el: `.${styles.customPagination}`,
-        type: 'bullets' 
-      }}
-      onClick={(swiper) => swiper.slideNext()}
-      style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }} 
-      speed={1500}
-      className={styles.ProgramsOfExperts_Slider}
-    >
-       {mentorsData.map((mentor, index) => ( 
-        <SwiperSlide key={index}> 
-             <div
-          key={index}
-          className={`${styles.card} ${
-            index === currentIndex ? styles.active : styles.inactive
-          }`}
-        >
-          <img
-            src={mentor.image}
-            alt={mentor.name}
-            className={styles.image}
-          />
-          <div className={styles.MentorsCarouselContent}>
-              <p className={styles.name}>{mentor.name}</p>
-              <p className={styles.title}>{mentor.title}</p>
-          </div>
-        </div>
-        </SwiperSlide>
-     ))}
-    </Swiper>  
-    <div style={{display: 'none'}} className={`swiper-pagination ${styles.customPagination}`}></div> 
-            <div className={`${styles.buttonArrangment}`}> 
-                <div className={`${styles.buttonSwiper}`}> 
-                    <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div> 
-                    <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div> 
-                </div>
-            </div> 
-
-
-</div>
-</div> */
-  }
-
   return (
     <div className={styles.carousel}>
       <div className={styles.MentorsCarouselHeader}>
-        <div>
-          <p className={styles.subtitle}>
-            Guiding you with Real-World Insights
-          </p>
-          <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
-        </div>
-        <div className={styles.controls}>
-          <button onClick={handlePrev} className={styles.arrow} ref={prevRef}>
-            <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
-          </button>
-          <button onClick={handleNext} className={styles.arrow} ref={nextRef}>
-            <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
-          </button>
-        </div>
+          <div>
+              <p className={styles.subtitle}>Guiding you with Real-World Insights</p>
+              <h2 className={styles.titles}>Meet Your Expert Mentors</h2>
+          </div>
+          <div className={styles.controls}>
+            <button onClick={handlePrev} className={styles.arrow}>
+              <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+            </button>
+            <button onClick={handleNext} className={styles.arrow}>
+              <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+            </button>
+          </div>
+      </div>
+       <div className={styles.mentorsWrapperScroll}>
+          <div className={styles.mentorsWrapper}>
+            {mentorsData.map((mentor, index) => (
+              <div
+                key={index}
+                className={`${styles.card} ${
+                  index === currentIndex ? styles.active : styles.inactive
+                }`}
+              >
+                <img
+                  src={mentor.image}
+                  alt={mentor.name}
+                  className={styles.image}
+                />
+                <div className={styles.MentorsCarouselContent}>
+                    <p className={styles.name}>{mentor.name}</p>
+                    <p className={styles.title}>{mentor.title}</p>
+                </div>
+              </div>
+            ))}
+          </div>
       </div>
 
-      <Swiper
-        modules={[Navigation, Pagination]}
-        slidesPerView={1}
-        spaceBetween={20}
-        navigation={{
-          prevEl: prevRef.current,
-          nextEl: nextRef.current,
-        }}
-        pagination={{ clickable: true }}
-        breakpoints={{
-          640: { slidesPerView: 2 }, // Tablet
-          1024: { slidesPerView: 3 }, // Desktop
-        }}
-        className={` pagination-spacing`}
-        style={{ paddingBottom: "2rem" }}
-        onSwiper={(swiper) => {
-          setTimeout(() => {
-            swiper.params.navigation.prevEl = prevRef.current;
-            swiper.params.navigation.nextEl = nextRef.current;
-            swiper.navigation.init();
-            swiper.navigation.update();
-          });
-        }}
-      >
-        {mentorsData.map((mentor, index) => (
-          <SwiperSlide key={index}>
-            <div
-              key={index}
-              className={`${styles.card} ${
-                index === currentIndex ? styles.active : styles.inactive
-              }`}
-            >
-              <img
-                src={mentor.image}
-                alt={mentor.name}
-                className={styles.image}
-              />
-              <div className={styles.MentorsCarouselContent}>
-                <p className={styles.name}>{mentor.name}</p>
-                <p className={styles.title}>{mentor.title}</p>
-              </div>
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
     </div>
   );
 };

@@ -205,7 +205,7 @@ const WhereAreTheyNow = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}>Overall CoLLearn Alumni</h3>
+        <h3 className={styles.subheading}>CoLLearn Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
         </div>

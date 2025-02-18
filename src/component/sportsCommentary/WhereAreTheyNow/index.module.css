@@ -93,10 +93,12 @@
   }
   .image {
     width: 275px;
-    height: 275px;
-    object-fit: cover;
-    border-radius: 8px;
-    box-shadow: #00000029;
+  height: 275px;
+  aspect-ratio: 4/4;
+  object-position: top;
+  object-fit: cover; 
+  border-radius: 8px;
+  box-shadow: #00000029;
   }
   
   .name {
@@ -1002,7 +1004,7 @@
 
 .buttonSwiper {
     padding: 20px;
-    width: 150px;
+    width: 144px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1012,21 +1014,20 @@
        bottom: unset !important;
        left: unset !important;
        right: unset !important;
-       /* width: auto !important; */
+       width: auto !important;
        position:unset !important;
        
   }
   .swiperButtonNext,.swiperButtonPrev{
-       border: 2px solid var(--Prussian-Blue);
-       padding: 18px;
-       border-radius:100%;
-       width: 44px;
-       height: 44px;
+    border: 2px solid var(--Prussian-Blue);
+    padding: 18px;
+    border-radius:100%;
   }
 
  .swiperButtonNext::after,.swiperButtonPrev::after{
     color: var(--Prussian-Blue);
-    font-size:22px;
+    font-size:17px;
+    font-weight: 900;
  }
  .customPagination{
     position: absolute;

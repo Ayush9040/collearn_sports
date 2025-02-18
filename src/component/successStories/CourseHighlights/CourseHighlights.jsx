@@ -132,7 +132,7 @@ const AchievementCard = () => {
           <h3 className={styles.subtitle}>Your Path to Success</h3>
           <h2 className={styles.title}>What You &apos;ll Achieve</h2>
 
-          <div className={styles.stats}>
+          {/* <div className={styles.stats}>
             <div className={styles.statItem}>
               <span className={styles.rating}>4.9 ★</span>
               <p>Program Rating</p>
@@ -148,12 +148,12 @@ const AchievementCard = () => {
             <div className={styles.statItem}>
               <span className={styles.rating}>50+</span>
               <p>Hiring Partners</p>
-            </div>
+            </div> */}
             {/* <div className={styles.statItem}>
               <span className={styles.rating}>79%</span>
               <p>Students Placed</p>
             </div> */}
-          </div>
+          {/* </div> */}
 
           <div className={styles.accordionContainer}>
             {visibleItems.map((item, index) => (

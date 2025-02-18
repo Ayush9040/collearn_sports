@@ -123,8 +123,10 @@
   cursor: pointer;
 }
 .getStartedButton:hover {
-  background-color: none;
+  background-color: #3a65b2; /* Change the background on hover */
+  transform: scale(1.05);
 }
+
 
 .downloadButton {
   padding: 10px 20px;
@@ -139,7 +141,8 @@
 }
 
 .downloadButton:hover {
-  background-color: none;
+  background-color: rgba(238, 236, 227, 1); /* Change the background on hover */
+  transform: scale(1.05);
 }
 .company3 {
   display: flex;
