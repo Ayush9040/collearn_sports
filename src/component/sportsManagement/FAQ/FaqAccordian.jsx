@@ -55,7 +55,7 @@ const faqData = [
     question:
       "Is there a community or network of alumni’s I can be a part of?",
     answer:
-      "Yes, as a participant in our program, you will become a part of a vibrant community of sports sports managementprofessionals and aspirants.",
+      "Yes, as a participant in our program, you will become a part of a vibrant community of sports management professionals and aspirants.",
   },
   {
     question:
@@ -73,7 +73,7 @@ const faqData = [
     question:
       "Is this program recognized or certified?",
     answer:
-      "Yes, we do provide certificates in collaboration with NSDC and CoLLearn and our program provides you with the training and preparation needed to excel in sports management.",
+      "Yes, we do provide certificates in collaboration with IITM Pravartak and CoLLearn and our program provides you with the training and preparation needed to excel in sports management.",
   },
   {
     question:
@@ -120,7 +120,7 @@ const faqData = [
   //   question:
   //     "Is this program recognized or certified?",
   //   answer:
-  //     "Yes, we do provide Certificate in collaboration with NSDC and collearn and our program provides you with the training and preparation needed to excel in umpiring. We offer guidance and mentorship to help you succeed in various umpiring exams, both at the state and international levels.",
+  //     "Yes, we do provide Certificate in collaboration with IITM Pravartak and collearn and our program provides you with the training and preparation needed to excel in umpiring. We offer guidance and mentorship to help you succeed in various umpiring exams, both at the state and international levels.",
   // },
   // {
   //   question:

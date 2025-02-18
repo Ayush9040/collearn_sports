@@ -309,7 +309,7 @@ const GuidedLearning = () => {
             }`}
             onClick={() => setActiveTab("placement")}
           >
-            Exam Preparation
+           Placement Assistance 
           </button>
         </div>
       </div>

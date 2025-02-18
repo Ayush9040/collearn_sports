@@ -38,7 +38,7 @@
 
 .hero_buttons {
   display: flex;
-  gap: 32px;
+  gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
 }

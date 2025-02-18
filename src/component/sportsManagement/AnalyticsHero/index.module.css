@@ -232,6 +232,7 @@
   background-color: #ffff; /* Change the background on hover */
   transform: scale(1.05);
 }
+
 @media (min-width: 1300px) and (max-width: 1420px) {
   /* .title{
     font-size: 30px;

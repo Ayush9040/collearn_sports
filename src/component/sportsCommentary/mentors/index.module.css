@@ -322,20 +322,24 @@
   object-position: top;
 }
 
+/* .MentorsCarouselContent {
+  padding: 20px;
+} */
+
 .MentorsCarouselContent {
   padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 280px); /* Adjust height based on imageWrapper height */
 }
 
 .linkedinbox {
   display: flex;
   align-items: center;
-  width: 115px;
-  height: 28px;
-  gap: 12px;
-  /* margin-top: 28px; */
-  padding-left: 8px;
-  margin-bottom: 12px;
-  margin-top: auto;
+  gap: 8px;
+  margin-top: auto; /* This pushes the linkedinbox to the bottom */
+  margin-bottom: 0;
+  padding-top: 16px;
 }
 
 .linkedin {
@@ -349,16 +353,19 @@
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
   color: rgba(0, 118, 178, 1);
+  vertical-align: middle;
 }
 
 .linkedin:hover {
   text-decoration: none;
 }
+
 .linkedinPic {
   width: 28px;
   height: 28px;
+  display: inline-block;
+  vertical-align: middle;
 }
-
 
 .name {
   font-family: var(--font-urbanist);
@@ -376,8 +383,8 @@
   line-height: 20px;
   color: #666666;
   margin: 0;
+  flex-grow: 1;
 }
-
 
 
 .controls {
