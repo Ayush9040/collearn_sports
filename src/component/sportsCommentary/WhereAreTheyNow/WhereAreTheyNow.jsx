@@ -175,10 +175,7 @@ const sliderData = [
 ];
 
 
-
-
-
-const WhereAreTheyNow = () => {
+const AluminiSlider1 = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const handlePrev = () => {
@@ -261,86 +258,85 @@ const WhereAreTheyNow = () => {
         />
       </div> */}
 
-      <Swiper
-        modules={[A11y]}
-        loop={true}
-        spaceBetween={19}
-        slidesPerView={1}
-        speed={1000}
-        navigation={{
-          nextEl: `.${styles.swiperButtonNext}`,
-          prevEl: `.${styles.swiperButtonPrev}`
-        }}
-        pagination={{
-          clickable: true,
-          el: `.${styles.customPagination}`,
-          type: 'bullets'
-        }}
-        scrollbar={{ draggable: true }}
-        style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }}
-      >
-        {sliderData.map((data, index) => (
-          <SwiperSlide className={styles.WhatAreTheyNow_Cards} key={index}>
-            <div className={styles.slide}>
-
-              <div className={styles.Details}>
-                <p className={styles.name}>{data.name}</p>
-                <p className={styles.course}>{data.course}</p>
-              </div>
-
-
-              <div className={styles.imagecontainer}>
-                <div className={styles.leftSection}>
-                  <img
-                    src={data.image}
-                    alt={data.name}
-                    className={styles.image}
-                  />
-                </div>
-
-
-
-                <div className={styles.arrow_container}>
-                  <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
-                </div>
-
-
-                <div className={styles.rightSection}>
-                  <p className={styles.placedText}>Now Placed In:</p>
-                  <hr className={styles.divider} />
-                  <img
-                    src={data.logo}
-                    alt="Company Logo"
-                    className={styles.logo}
-                  />
-                  <p className={styles.company}>{data.company}</p>
-                  <p className={styles.role}>{data.role}</p>
-                </div>
-              </div>
-
-              <img
-                src={background1}
-                alt="background1"
-                className={styles.background1}
-              />
-              <img
-                src={background2}
-                alt="background2"
-                className={styles.background2}
-              />
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
-      <div className={`${styles.buttonArrangment}`}>
-        <div className={`${styles.buttonSwiper}`}>
-          <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div>
-          <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div>
+<Swiper
+                modules={[A11y]}
+                loop={true}
+                spaceBetween={19}
+                slidesPerView={1}
+                speed={1000}
+                navigation={{
+                    nextEl: `.${styles.swiperButtonNext}`, 
+                    prevEl: `.${styles.swiperButtonPrev}`
+                }}
+                pagination={{ 
+                    clickable: true, 
+                    el: `.${styles.customPagination}`,
+                    type: 'bullets' }}
+                scrollbar={{ draggable: true }}
+                style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }} 
+            >
+                {sliderData.map((data, index) => ( 
+                    <SwiperSlide className={styles.WhatAreTheyNow_Cards} key={index}>
+                       <div className={styles.slide}>
+        
+        <div className={styles.Details}>
+          <p className={styles.name}>{data.name}</p>
+          <p className={styles.course}>{data.course}</p>
         </div>
+
+        
+        <div className={styles.imagecontainer}>
+          <div className={styles.leftSection}>
+            <img
+              src={data.image}
+              alt={data.name}
+              className={styles.image}
+            />
+          </div>
+
+          
+
+          <div className={styles.arrow_container}>
+            <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
+          </div>
+
+       
+          <div className={styles.rightSection}>
+            <p className={styles.placedText}>Now Placed In:</p>
+            <hr className={styles.divider} />
+            <img
+              src={data.logo}
+              alt="Company Logo"
+              className={styles.logo}
+            />
+            <p className={styles.company}>{data.company}</p>
+            <p className={styles.role}>{data.role}</p>
+          </div>
+        </div>
+       
+        <img
+          src={background1}
+          alt="background1"
+          className={styles.background1}
+        />
+        <img
+          src={background2}
+          alt="background2"
+          className={styles.background2}
+        />
       </div>
-      <div className={`swiper-pagination ${styles.customPagination}`}></div>
+                    </SwiperSlide>
+                ))}
+            </Swiper>
+            <div className={`${styles.buttonArrangment}`}> 
+                <div className={`${styles.buttonSwiper}`}> 
+                    <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div> 
+                    <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div> 
+                </div>
+            </div> 
+            <div className={`swiper-pagination ${styles.customPagination}`}></div>
 
-
+     
       {/* <div className={styles.dots}>
         {sliderData.map((_, index) => (
           <span
@@ -356,4 +352,4 @@ const WhereAreTheyNow = () => {
   );
 };
 
-export default WhereAreTheyNow;
+export default AluminiSlider1;

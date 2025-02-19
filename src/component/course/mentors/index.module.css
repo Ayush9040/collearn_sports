@@ -45,6 +45,13 @@
   border: 1px 0px 0px 0px;
 }
 
+.mentorsWrapperScroll {
+  width: 100%;
+  /* overflow: hidden;  */
+  overflow-x: hidden;
+   overflow-y: visible
+}
+
 .card {
   width: 328px;
   display: flex;
@@ -57,7 +64,6 @@
   
 }
 .card:hover {
-  transform: scale(1.05);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
@@ -260,6 +266,8 @@
     width:98% !important;
     height: 177px;
     padding: 4px !important;
+    object-position: top;
+    object-fit: cover;
   }
   .mentorsWrapper{
     width: 800px;

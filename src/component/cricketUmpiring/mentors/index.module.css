@@ -46,6 +46,12 @@
   gap: 24px;
   border: 1px 0px 0px 0px;
 }
+.mentorsWrapperScroll {
+  width: 100%;
+  /* overflow: hidden;  */
+  overflow-x: hidden;
+   overflow-y: visible
+}
 
 .card {
   /* width: 265px; */
@@ -61,6 +67,10 @@
   min-height: 412px;
   
 }
+.card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
 .MentorsCarouselContent{
   padding:16px 8px;
 }

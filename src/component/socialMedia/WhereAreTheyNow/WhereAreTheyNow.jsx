@@ -113,11 +113,7 @@ const sliderData = [
   // },
 ];
 
-
-
-
-
-const WhereAreTheyNow = () => {
+const AluminiSlider1 = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const handlePrev = () => {
@@ -294,4 +290,4 @@ const WhereAreTheyNow = () => {
   );
 };
 
-export default WhereAreTheyNow;
+export default AluminiSlider1;

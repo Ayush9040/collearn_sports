@@ -1,9 +1,10 @@
 import styles from "./index.module.css";
 import nsdc_imaginefuture from "../../../assets/nsdc_imagine future.svg";
 import certificateImage from "../../../assets/certificateImage.png";
-import CU_Certificate from '../../../assets/CU_Certificate.jpg'
+import IITM_Pravartak_Certificate from '../../../assets/IITM Pravartak - Certificate.jpg'
 import SportsManagement_cert_1 from '../../../assets/SportsManagement_cert_1.jpg'
 import IIT_Madras_Logo from '../../../assets/IIT_Madras_Logo.png'
+import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 
 const CertificateSection = () => {
 
@@ -45,7 +46,7 @@ const CertificateSection = () => {
         <div className={styles.bodysection}>
              <div className={styles.rightsection}> 
                 <div className={styles.logoContainer}>
-                  <img src={IIT_Madras_Logo} alt="IIT Logo" className={styles.logo} />
+                  <img src={IITM_Pravartak_logo} alt="IIT Logo" className={styles.logo} />
                   <p className={styles.text}>
                   This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
                     </p>
@@ -68,7 +69,7 @@ const CertificateSection = () => {
               <div className={styles.leftsection}>
                     <div className={styles.imageSection}>
                       <img
-                        src={SportsManagement_cert_1}
+                        src={IITM_Pravartak_Certificate}
                         alt="Certificate"
                         className={styles.certificateImage}
                       />

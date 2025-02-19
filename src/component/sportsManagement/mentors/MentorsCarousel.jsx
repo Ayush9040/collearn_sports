@@ -105,7 +105,7 @@ import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 const mentorsData = [
   {
     name: "Anand Balakrishnan",
-    title: "Senior Athlete Manager",
+    title: "Senior Athlete Manager | Go Sports, ex-Vedanta Limited, Kalam Sports",
     image: AAnand_SM_1, // Replace with actual image path
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/anand-balakrishnan-97332723b/",
@@ -113,7 +113,7 @@ const mentorsData = [
   },
   {
     name: "Gaurav Sundararaman",
-    title: "Performance Analyst",
+    title: "Performance Analyst | SRH, ex-ESPN Cricinfo",
     image: mentor1, // Replace with actual image path
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/gaurav-sundararaman-81b3295/",
@@ -121,7 +121,7 @@ const mentorsData = [
   },
   {
     name: "Karthik Shenoy",
-    title: "Indian Sports Industry Worker",
+    title: "Indian Sports Industry Worker |  Sports Authority of India | Hockey & Cricket World cups | London 2012 Olympics",
     image: Karthik_2,
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/karthikshenoy",
@@ -129,7 +129,7 @@ const mentorsData = [
   },
   {
     name: "Ujjwal Bhalla",
-    title: "Sports Management Consultant",
+    title: "Sports Management Consultant| Paris Olympics & Paralympics 2024, Tokyo Olympics & Paralympics 2020, Winter Youth Olympic Games Lausanne 2020",
     image: Ujjwal_4,
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/ujjwal-bhalla-73a8418",
@@ -137,7 +137,7 @@ const mentorsData = [
   },
   {
     name: "Sayanta Sengupta",
-    title: "TV Presenter & Commentator",
+    title: "TV Presenter & Commentator | Worked with Star Sports, Kolkata Knight Riders, Times Now & East Bengal FC",
     image: SayantaSengupta1, // Replace with actual image path
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/sayanta-sengupta-0970791b1/",
@@ -145,7 +145,7 @@ const mentorsData = [
   },
   {
     name: "Navateja Reddy",
-    title: "Sports Analyst",
+    title: "Sports Analyst | Kadamba Technologies Pvt Ltd, Viacom18 Media Private Limited, ESPN STAR Sports",
     image: Navatejareddy, // Replace with actual image path
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/a-navateja-reddy-1644b2178/",
@@ -153,7 +153,7 @@ const mentorsData = [
   },
   {
     name: "Amit Sinha",
-    title: "Social Media Manager",
+    title: "Social Media Manager | Meraki Sport and Entertainment, Koninklijke Nederlandse Cricket Bond (KNCB), SunRisers Hyderabad",
     image: AmitSinha, // Replace with actual image path
     linkedin: "LinkedIn",
     linkedinURL:"https://www.linkedin.com/in/amit-sinha-61368a164/",

@@ -310,7 +310,10 @@
 
 .mentorsWrapperScroll {
   width: 100%;
-  overflow: hidden; /* Hide horizontal overflow */
+  min-height: 75vh;
+  /* overflow: hidden; */
+  overflow-x: hidden; 
+  overflow-y: visible
 }
 
 .card {
@@ -324,7 +327,6 @@
 }
 
 .card:hover {
-  transform: scale(1.05);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
@@ -448,12 +450,28 @@
   .carousel {
     padding: 60px 80px;
   }
+  .mentorsWrapperScroll {
+    width: 100%;
+    min-height: 75vh;
+    /* overflow: hidden; */
+    overflow-x: hidden; 
+    overflow-y: visible
+  }
+  
 }
 
 @media (max-width: 1200px) {
   .carousel {
     padding: 40px 40px;
   }
+  .mentorsWrapperScroll {
+    width: 100%;
+    min-height: 75vh;
+    /* overflow: hidden; */
+    overflow-x: hidden; 
+    overflow-y: visible
+  }
+  
   
   .card {
     width: calc((100% - 24px) / 3);
@@ -474,6 +492,7 @@
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     -ms-overflow-style: none;
+    min-height: 25vh;
   }
 
   .mentorsWrapperScroll::-webkit-scrollbar {
@@ -518,6 +537,7 @@
   
   .mentorsWrapper {
     grid-auto-columns: unset !important;
+   
    }
 
   .card {

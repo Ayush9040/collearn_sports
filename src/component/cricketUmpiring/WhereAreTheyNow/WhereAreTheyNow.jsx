@@ -220,10 +220,7 @@ const sliderData = [
 ];
 
 
-
-
-
-const WhereAreTheyNow = () => {
+const AluminiSlider1 = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const handlePrev = () => {
@@ -350,7 +347,7 @@ const WhereAreTheyNow = () => {
 
        
           <div className={styles.rightSection}>
-            <p className={styles.placedText}>Working  In</p>
+            <p className={styles.placedText}>Now Placed In:</p>
             <hr className={styles.divider} />
             <img
               src={data.logo}
@@ -400,4 +397,7 @@ const WhereAreTheyNow = () => {
   );
 };
 
-export default WhereAreTheyNow;
+export default AluminiSlider1;
+
+
+

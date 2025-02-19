@@ -310,7 +310,9 @@
 
 .mentorsWrapperScroll {
   width: 100%;
-  overflow: hidden; /* Hide horizontal overflow */
+  /* overflow: hidden;  */
+  overflow-x: hidden;
+   overflow-y: visible
 }
 
 .card {
@@ -324,7 +326,6 @@
 }
 
 .card:hover {
-  transform: scale(1.05);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 

@@ -11,6 +11,7 @@ import aakash_em from "../../../../src/assets/aakash_em.jpeg";
 import em_akash from "../../../../src/assets/em_akash.png";
 import Anand_SM_1 from "../../../assets/Anand_SM_1.png";
 import IIT_Madras_Logo from "../../../assets/IIT_Madras_Logo.png";
+import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -117,7 +118,7 @@ const AnalyticsHero1 = () => {
           </div>
 
           <div className={"NSDCCertificate"}>
-            <img src={IIT_Madras_Logo} alt="IIT Logo" />
+            <img src={IITM_Pravartak_logo} alt="IIT Logo" />
             <p >
             This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
             </p>

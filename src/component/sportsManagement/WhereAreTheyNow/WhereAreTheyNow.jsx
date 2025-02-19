@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import styles from "./index.module.css";
 import leftArrow from "../../../assets/left_arrow.svg";
 import rightArrow from "../../../assets/right_arrow.svg";
@@ -271,11 +271,7 @@ const sliderData = [
         
 ];
 
-
-
-
-
-const WhereAreTheyNow = () => {
+const AluminiSlider1 = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const handlePrev = () => {
@@ -293,7 +289,7 @@ const WhereAreTheyNow = () => {
   return (
     <div className={styles.aluminicontainer}>
       <div className={styles.headerSection}>
-        <h3 className={styles.subheading}> Overall CoLLearn's Alumni</h3>
+        <h3 className={styles.subheading}>Overall CoLLearn's Alumni</h3>
         <div className={styles.headerwithArrow}>
           <h2 className={styles.heading}>Where are they Now?</h2>
           {/* <div className={styles.slider}>
@@ -452,4 +448,306 @@ const WhereAreTheyNow = () => {
   );
 };
 
-export default WhereAreTheyNow;
+export default AluminiSlider1;
+
+
+// const WhereAreTheyNow = () => {
+//   const [currentIndex, setCurrentIndex] = useState(0);
+//   const [sliding, setSliding] = useState(false);
+//   const [slideDirection, setSlideDirection] = useState('');
+  
+//   // Animation duration in milliseconds
+//   const animationDuration = 1200;
+  
+//   const handlePrev = () => {
+//     if (sliding) return;
+    
+//     setSliding(true);
+//     setSlideDirection('left');
+//     setCurrentIndex((prevIndex) =>
+//       prevIndex === 0 ? sliderData.length - 1 : prevIndex - 1
+//     );
+//   };
+
+//   const handleNext = () => {
+//     if (sliding) return;
+    
+//     setSliding(true);
+//     setSlideDirection('right');
+//     setCurrentIndex((prevIndex) =>
+//       prevIndex === sliderData.length - 1 ? 0 : prevIndex + 1
+//     );
+//   };
+  
+//   // Reset sliding state after animation completes
+//   useEffect(() => {
+//     if (sliding) {
+//       const timer = setTimeout(() => {
+//         setSliding(false);
+//       }, animationDuration);
+//       return () => clearTimeout(timer);
+//     }
+//   }, [sliding, animationDuration]);
+
+  
+ 
+
+//   return (
+//     <div className={styles.aluminicontainer}>
+//       <div className={styles.headerSection}>
+//         <h3 className={styles.subheading}>Overall CoLLearn's Alumni</h3>
+//         <div className={styles.headerwithArrow}>
+//           <h2 className={styles.heading}>Where are they Now?</h2>
+//           <div className={styles.slider}>
+//             <button className={styles.arrowButton} onClick={handlePrev}>
+//               <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+//             </button>
+//             <button className={styles.arrowButton} onClick={handleNext}>
+//               <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+//             </button>
+//           </div>
+//         </div>
+//       </div>
+
+//       <div 
+//         className={styles.slideContainer} 
+//         style={{'--animation-duration': `${animationDuration}ms`}}
+//       >
+//         <div 
+//           className={`${styles.slide} ${sliding ? styles.sliding : ''} ${slideDirection ? styles[slideDirection] : ''}`}
+//         >
+//           <div className={styles.Details}>
+//             <p className={styles.name}>{sliderData[currentIndex].name}</p>
+//             <p className={styles.course}>{sliderData[currentIndex].course}</p>
+//           </div>
+
+//           <div className={styles.imagecontainer}>
+//             <div className={styles.leftSection}>
+//               <img
+//                 src={sliderData[currentIndex].image}
+//                 alt={sliderData[currentIndex].name}
+//                 className={styles.image}
+//               />
+//             </div>
+
+//             <div className={styles.arrow_container}>
+//               <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
+//             </div>
+
+//             <div className={styles.rightSection}>
+//               <p className={styles.placedText}>Now Placed In:</p>
+//               <hr className={styles.divider} />
+//               <img
+//                 src={sliderData[currentIndex].logo}
+//                 alt="Company Logo"
+//                 className={styles.logo}
+//               />
+//               <p className={styles.company}>{sliderData[currentIndex].company}</p>
+//               <p className={styles.role}>{sliderData[currentIndex].role}</p>
+//             </div>
+//           </div>
+         
+//           <img
+//             src={background1}
+//             alt="background1"
+//             className={styles.background1}
+//           />
+//           <img
+//             src={background2}
+//             alt="background2"
+//             className={styles.background2}
+//           />
+//         </div>
+//       </div>
+
+//       {/* Pagination dots for direct navigation */}
+//       <div className={styles.pagination}>
+//         {sliderData.map((_, index) => (
+//           <span
+//             key={index}
+//             className={`${styles.paginationDot} ${index === currentIndex ? styles.activeDot : ''}`}
+//             onClick={() => {
+//               if (!sliding) {
+//                 setCurrentIndex(index);
+//               }
+//             }}
+//           />
+//         ))}
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default WhereAreTheyNow;
+
+
+// const WhereAreTheyNow = () => {
+//   const [currentIndex, setCurrentIndex] = useState(0);
+//   const handlePrev = () => {
+//     setCurrentIndex((prevIndex) =>
+//       prevIndex === 0 ? sliderData.length - 1 : prevIndex - 1
+//     );
+//   };
+
+//   const handleNext = () => {
+//     setCurrentIndex((prevIndex) =>
+//       prevIndex === sliderData.length - 1 ? 0 : prevIndex + 1
+//     );
+//   };
+
+//   const currentSlide = sliderData[currentIndex];
+
+
+//   return (
+//     <div className={styles.aluminicontainer}>
+//       <div className={styles.headerSection}>
+//         <h3 className={styles.subheading}> Overall CoLLearn's Alumni</h3>
+//         <div className={styles.headerwithArrow}>
+//           <h2 className={styles.heading}>Where are they Now?</h2>
+//           {/* <div className={styles.slider}>
+//             <button className={styles.arrowButton} onClick={handlePrev}>
+             
+//               <img src={leftArrow} alt="Left Arrow" className={styles.icon} />
+//             </button>
+//             <button className={styles.arrowButton} onClick={handleNext}>
+              
+//               <img src={rightArrow} alt="Right Arrow" className={styles.icon} />
+//             </button>
+//           </div> */}
+//         </div>
+//       </div>
+
+//       {/* <div className={styles.slide}>
+        
+//         <div className={styles.Details}>
+//           <p className={styles.name}>{sliderData[currentIndex].name}</p>
+//           <p className={styles.course}>{sliderData[currentIndex].course}</p>
+//         </div>
+
+        
+//         <div className={styles.imagecontainer}>
+//           <div className={styles.leftSection}>
+//             <img
+//               src={sliderData[currentIndex].image}
+//               alt={sliderData[currentIndex].name}
+//               className={styles.image}
+//             />
+//           </div>
+
+          
+
+//           <div className={styles.arrow_container}>
+//             <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
+//           </div>
+
+       
+//           <div className={styles.rightSection}>
+//             <p className={styles.placedText}>Now Placed In:</p>
+//             <hr className={styles.divider} />
+//             <img
+//               src={sliderData[currentIndex].logo}
+//               alt="Company Logo"
+//               className={styles.logo}
+//             />
+//             <p className={styles.company}>{sliderData[currentIndex].company}</p>
+//             <p className={styles.role}>{sliderData[currentIndex].role}</p>
+//           </div>
+//         </div>
+       
+//         <img
+//           src={background1}
+//           alt="background1"
+//           className={styles.background1}
+//         />
+//         <img
+//           src={background2}
+//           alt="background2"
+//           className={styles.background2}
+//         />
+//       </div> */}
+
+// <Swiper
+//                 modules={[A11y]}
+//                 loop={true}
+//                 spaceBetween={19}
+//                 slidesPerView={1}
+//                 speed={1000}
+//                 navigation={{
+//                     nextEl: `.${styles.swiperButtonNext}`, 
+//                     prevEl: `.${styles.swiperButtonPrev}`
+//                 }}
+//                 pagination={{ 
+//                     clickable: true, 
+//                     el: `.${styles.customPagination}`,
+//                     type: 'bullets' }}
+//                 scrollbar={{ draggable: true }}
+//                 style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }} 
+//             >
+//                 {sliderData.map((data, index) => ( 
+//                     <SwiperSlide className={styles.WhatAreTheyNow_Cards} key={index}>
+//                        <div className={styles.slide}>
+        
+//         <div className={styles.Details}>
+//           <p className={styles.name}>{data.name}</p>
+//           <p className={styles.course}>{data.course}</p>
+//         </div>
+
+        
+//         <div className={styles.imagecontainer}>
+//           <div className={styles.leftSection}>
+//             <img
+//               src={data.image}
+//               alt={data.name}
+//               className={styles.image}
+//             />
+//           </div>
+
+          
+
+//           <div className={styles.arrow_container}>
+//             <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
+//           </div>
+
+       
+//           <div className={styles.rightSection}>
+//             <p className={styles.placedText}>Now Placed In:</p>
+//             <hr className={styles.divider} />
+//             <img
+//               src={data.logo}
+//               alt="Company Logo"
+//               className={styles.logo}
+//             />
+//             <p className={styles.company}>{data.company}</p>
+//             <p className={styles.role}>{data.role}</p>
+//           </div>
+//         </div>
+       
+//         <img
+//           src={background1}
+//           alt="background1"
+//           className={styles.background1}
+//         />
+//         <img
+//           src={background2}
+//           alt="background2"
+//           className={styles.background2}
+//         />
+//       </div>
+//                     </SwiperSlide>
+//                 ))}
+//             </Swiper>
+//             <div className={`${styles.buttonArrangment}`}> 
+//                 <div className={`${styles.buttonSwiper}`}> 
+//                     <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div> 
+//                     <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div> 
+//                 </div>
+//             </div> 
+//             <div className={`swiper-pagination ${styles.customPagination}`}></div>
+
+     
+     
+//     </div>
+//   );
+// };
+
+// export default WhereAreTheyNow;

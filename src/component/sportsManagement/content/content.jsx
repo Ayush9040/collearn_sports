@@ -5,6 +5,7 @@ import content_img from "../../../assets/content_img.png";
 import fistoSports from "../../../assets/fistoSports.png";
 import CU_logo from "../../../assets/CU_logo.png";
 import IIT_1 from "../../../assets/IIT_1.png";
+import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 
 const Content1 = () => {
    const addClassToButton = () => {
@@ -54,7 +55,7 @@ const Content1 = () => {
         <div className={style.companycontainer}>
           <div className={style.company1}>
             <img
-              src={IIT_1}
+              src={IITM_Pravartak_logo}
               alt="Ludimos Logo"
               className={style.companyLogo1}
             />
