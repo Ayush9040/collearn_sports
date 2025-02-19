@@ -54,7 +54,7 @@ import AnmolLogo from "../../../assets/FMSCI.png"
 
 const sliderData = [
   {
-    name: "Manonmayee",
+    name: "Manonmayee Padubidri",
     course: "Sports Event Management Course",
     role: "Sports Analyst",
     logo: sportsauthorityofgujrat,
@@ -317,11 +317,20 @@ const AluminiSlider1 = () => {
           <div className={styles.rightSection}>
             <p className={styles.placedText}>Now Placed In:</p>
             <hr className={styles.divider} />
-            <img
+            {/* <img
               src={data.logo}
               alt="Company Logo"
               className={styles.logo}
-            />
+            /> */}
+            <div className={styles.logo_parent}>
+                                    <div className={styles.logo_actual}>
+                                    <img
+                                      src={data.logo}
+                                      alt="Company Logo"
+                                      className={styles.logo}
+                                    />
+                                    </div>
+                                    </div>
             <p className={styles.company}>{data.company}</p>
             <p className={styles.role}>{data.role}</p>
           </div>

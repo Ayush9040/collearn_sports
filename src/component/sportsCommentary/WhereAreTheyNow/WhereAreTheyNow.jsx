@@ -65,22 +65,22 @@ const sliderData = [
     logo: logo_2_sc,
     image: joy_sc,
   },
-  {
-    name: "Mohit Raghav",
-    course: "Sports Commentary",
-    // company: "Indian Deaf Cricket",
-    // role: "Content (Sports)",
-    // logo: logo_2_sc,
-    image: Mohit_Raghav,
-  },
-  {
-    name: "Anmol",
-    course: "Sports Commentary",
-    // company: "Indian Deaf Cricket",
-    // role: "Content (Sports)",
-    // logo: logo_2_sc,
-    image: Anmol,
-  },
+  // {
+  //   name: "Mohit Raghav",
+  //   course: "Sports Commentary",
+  //   // company: "Indian Deaf Cricket",
+  //   // role: "Content (Sports)",
+  //   // logo: logo_2_sc,
+  //   image: Mohit_Raghav,
+  // },
+  // {
+  //   name: "Anmol",
+  //   course: "Sports Commentary",
+  //   // company: "Indian Deaf Cricket",
+  //   // role: "Content (Sports)",
+  //   // logo: logo_2_sc,
+  //   image: Anmol,
+  // },
   {
     name: "Junaid Ahmed",
     course: "Sports Commentary",
@@ -97,14 +97,14 @@ const sliderData = [
     logo: Squashworldcup,
     image: NeeravWedhwani,
   },
-  {
-    name: "Allen James",
-    course: "Sports Commentary",
-    //company: "All India Football federation",
-    // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
-    // logo: logo_2_sc,
-    image: AllenJames,
-  },
+  // {
+  //   name: "Allen James",
+  //   course: "Sports Commentary",
+  //   //company: "All India Football federation",
+  //   // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+  //   // logo: logo_2_sc,
+  //   image: AllenJames,
+  // },
   {
     name: "Pari Shukla",
     course: "Sports Commentary",
@@ -304,11 +304,20 @@ const AluminiSlider1 = () => {
           <div className={styles.rightSection}>
             <p className={styles.placedText}>Now Placed In:</p>
             <hr className={styles.divider} />
-            <img
+            {/* <img
               src={data.logo}
               alt="Company Logo"
               className={styles.logo}
-            />
+            /> */}
+            <div className={styles.logo_parent}>
+                                                <div className={styles.logo_actual}>
+                                                <img
+                                                  src={data.logo}
+                                                  alt="Company Logo"
+                                                  className={styles.logo}
+                                                />
+                                                </div>
+                                                </div>
             <p className={styles.company}>{data.company}</p>
             <p className={styles.role}>{data.role}</p>
           </div>

@@ -62,12 +62,16 @@ import NeeravWedhwani from '../../../assets/Neerav Wadhwani.jpg'
 import Squashworldcup from '../../../assets/Squashworldcup.png'
 import AllenJames from '../../../assets/Allen James.jpg'
 import IDCA from '../../../assets/IDCA.png'
+// import espn from "../../../images/AnalyticsBrandLogoImage"
+import { espn } from "../../../images/AnalyticsBrandLogoImage";
 import { Junaid_Ahmed } from "../../../images/images";
+import fmsci__ from '../../../assets/fmsci__.png'
+import logo_SM_WTN from '../../../assets/logo_SM_WTN.png'
 
 const sliderData = [
   {
     name: "Apurva Popat",
-    course: "Sports Management Program",
+    // course: "Sports Management Program",
     company: "Inspire Institute of Sport",
     role: "Data Consultant",
     logo: company1,
@@ -75,58 +79,63 @@ const sliderData = [
   },
   {
     name: "Gaurav Shinkar",
-    course: "Sports Analytics Course",
-
+    // course: "Sports Analytics Course",
+    company: "Reliance Foundation",
     role: "Senior Data Analyst",
     logo: company2,
     image: alumini2,
   },
   {
     name: "Aakash D K",
-    course: "Sports Analytics Course",
-
+    // course: "Sports Analytics Course",
+    company: "Stupa Sports Analytics",
     role: "COO Desk - Founder's Office",
     logo: company3,
     image: alumini3,
   },
   {
     name: "Pranav Khandale",
-    course: " Sports Analytics Course",
+    // course: " Sports Analytics Course",
+    company: "Raigad Royals",
     role: "Team Manager",
     logo: company4,
     image: alumini4,
   },
   {
     name: "Krishna Reddy",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
+    company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
     logo: company5,
     image: alumini5,
   },
   {
     name: "Deep Gadhia",
-    course: "Sports Analytics Course",
-    role: "Editorial Analyst at Disney Star and ESPN Cricinfo",
-    logo: company6,
+    // course: "Sports Analytics Course",
+    role: "Editorial Analyst",
+    company: "Disney Star and ESPN Cricinfo",
+    logo: espn,
     image: alumini6,
   },
   {
     name: "Shikar Mehrotra",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
+    company: "Nodwin Games",
     role: "Executive Producer",
     logo: company7,
     image: alumini7,
   },
   {
     name: "Okechukwu Jamal",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
+    company: "Nigeria Cricket Association",
     role: "Team Performance Analyst",
     logo: company8,
     image: alumini8,
   },
   {
       name: "Swati Bhatia",
-      course: "Sports Journalism",
+      // course: "Sports Journalism",
       company: "Inside Sports",
       role: "Senior Sub Editor",
       logo: company9,
@@ -134,7 +143,7 @@ const sliderData = [
     },
     {
       name: "P Kruthika ",
-      course: "Sports Journalism",
+      // course: "Sports Journalism",
       company: "TING",
       role: "Content (Sports)",
       logo: company10,
@@ -142,56 +151,58 @@ const sliderData = [
     },
     {
       name: "Samarth Joshi",
-      course: "Sports Journalism",
-  
+      // course: "Sports Journalism",
+      company: "career.io",
       role: "Content Writer",
       logo: career_io_logo,
       image: samarth_joshi,
     },
     {
         name: "Anurag Banerjee",
-        course: "Sports Commentary",
+        // course: "Sports Commentary",
         company: "All India Football federation",
-        // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+        role: "Commentator",
         logo: logo_1_sc,
         image: Anurag_Banerjee,
       },
       {
         name: "Joy Roy",
-        course: "Sports Commentary",
+        // course: "Sports Commentary",
         company: "Indian Deaf Cricket",
-        // role: "Content (Sports)",
+        role: "Commentator",
         logo: logo_2_sc,
         image: joy_sc,
       },
       {
         name: "Manonmayee Padubidri",
-        course: "Sports Analyst",
+        // course: "Sports Analyst",
         //company: "Indian deaf cricket",
+        company: "Sports Authority of Gujarat",
         role: "Sports Analyst",
         logo: sportsauthorityofgujrat,
         image: Manonmayee,
       },
       {
         name: "Vasanth Manohar",
-        course: "Operation Management",
-        //company: "Indian deaf cricket",
-        // role: "Content (Sports)",
+        // course: "Operation Management",
+        company: "Bengaluru Torpedoes",
+        role: "Operation Manager",
         logo: BengaluruTorpedoes ,
         image: VasanthManoharan,
       },
       {
-        name: "Manoj Badrinath",
+        name: "Manoj Chaudhary",
         // course: "Sports Journalism",
-        // company: "Inside Sports",
+        company: "DNA Network",
         // role: "Senior Sub Editor",
+        role: "Operations Executive",
         logo: dnalogo,
         image: ManojB,
       },
       {
         name: "Vigneshram ",
-        course: "Sports Journalism",
-        //company: "TING",
+        // course: "Sports Journalism",
+        company: "Spoda ",
         role: "Intern",
         logo: spoda_logo,
         image: Vigneshram,
@@ -200,14 +211,17 @@ const sliderData = [
         name: "Sujay Shetty",
         //course: "Sports Journalism",
         role: "Business Director",
+        company: "Group M",
         logo: groupmworldwide_logo,
         image: Sujayshetty,
       },
       {
           name: "Hardik Mehta",
-          course: "Sports Operation",
+          // course: "Sports Operation",
           //company: "All India Football federation",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          company: "Fancode",
+          role: "Sports Operation",
           logo: fancode_logo,
           image: HardikMehta,
         },
@@ -215,15 +229,18 @@ const sliderData = [
           name: "Anusha Ramchandran",
           //course: "Sports Commentary",
           //company: "All India Football federation",
+         company: "Sports For All",
           role: "Ex Head of Customer Experience",
           logo: SFA,
           image: anusha,
         },
         {
           name: "Ashish Jadhav",
-          course: "Operations",
+          // course: "Operations",
           //company: "All India Football federation",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          company: "Sports Authority of Goa",
+          role: "Operations",
           logo: SportsAuthority ,
           image: Ashish,
         },
@@ -231,38 +248,45 @@ const sliderData = [
           name: "Sayem Hosen",
           //course: "Sports Commentary",
           //company: "All India Football federation",
+          company: "Bangladesh Cricket Board",
           role: "Performance Analyst",
           logo: Bangladesh_Cricket_Board_Logo,
           image: SayemHossen,
         },
         {
           name: "Anmol",
-          course: "Commentary",
+          // course: "Commentary",
           //company: "All India Football federation",
           role: "MRF MMSC FMSCI National Car Racing Championship, 2023",
-          //logo: logo_1_sc,
+          logo: fmsci__,
           image: Anmol,
         },
         {
           name: "Junaid Ahmed",
-          course: "Commentary",
+          // course: "Commentary",
           //company: "All India Football federation",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+          company: "Santhosh Trophy",
+          role : "Commentator",
           logo: santhoshtrophy,
           image: JunaidAhmed,
         },
         {
           name: "Nirav Wedhwani",
-          course: "Commentary",
+          // course: "Commentary",
           //company: "All India Football federation",
+          company: "Squash World Cup",
+          role: "Commentator",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
-          logo: Squashworldcup,
+          logo: logo_SM_WTN,
           image: NeeravWedhwani,
         },
         {
           name: "Allen James",
-          course: "Commentary",
+          // course: "Commentary",
           //company: "All India Football federation",
+          company: "Indian Deaf Cricket Association",
+          role: "Commentator",
           // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
           logo: IDCA,
           image: AllenJames,
@@ -400,11 +424,20 @@ const AluminiSlider1 = () => {
           <div className={styles.rightSection}>
             <p className={styles.placedText}>Now Placed In:</p>
             <hr className={styles.divider} />
-            <img
+            {/* <img
               src={data.logo}
               alt="Company Logo"
               className={styles.logo}
-            />
+            /> */}
+            <div className={styles.logo_parent}>
+                                                            <div className={styles.logo_actual}>
+                                                            <img
+                                                              src={data.logo}
+                                                              alt="Company Logo"
+                                                              className={styles.logo}
+                                                            />
+                                                            </div>
+                                                            </div>
             <p className={styles.company}>{data.company}</p>
             <p className={styles.role}>{data.role}</p>
           </div>

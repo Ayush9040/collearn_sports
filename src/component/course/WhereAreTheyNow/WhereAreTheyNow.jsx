@@ -381,13 +381,19 @@ const AluminiSlider1 = () => {
           <div className={styles.rightSection}>
             <p className={styles.placedText}>Now Placed In:</p>
             <hr className={styles.divider} />
+            <div className={styles.logo_parent}>
+            <div className={styles.logo_actual}>
             <img
               src={data.logo}
               alt="Company Logo"
               className={styles.logo}
             />
+            </div>
+            </div>
+            <div className={styles.container_wtn_desc}>
             <p className={styles.company}>{data.company}</p>
             <p className={styles.role}>{data.role}</p>
+            </div>
           </div>
         </div>
        

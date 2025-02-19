@@ -280,3 +280,10 @@
     border-top-right-radius: 8px;
   }
 }
+
+@media(min-width: 1040px) {
+  .mentorsWrapper {
+    /* min-height: 75vh; */
+    padding-bottom: 10px;
+  }
+}

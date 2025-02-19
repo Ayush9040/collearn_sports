@@ -1151,3 +1151,78 @@ background: linear-gradient(white, white) padding-box,
 margin: 0px !important;
 margin-right: -2px !important;
 }
+
+/* @media(max-width: 780px) {
+  .customPagination {
+    transform: translateX(-0%);
+  }
+} */
+
+.logo_actual {
+  width: 132px;
+  height: 132px;
+}
+
+.logo_parent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  margin-top: 0px;
+  
+}
+
+.role {
+  width: 100%;
+  padding: 0px 18px;
+  height: auto;
+  margin-top: 2px;
+  
+}
+
+.company {
+  width: 100%;
+  margin-bottom: 3px;
+  margin-top: 8px;
+  height: auto;
+}
+
+.container_wtn_desc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+@media(max-width: 768px) {
+  .logo_actual {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .logo_parent {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 4px;
+  }
+
+  .company {
+    line-height: normal;
+    margin-top: 4px;
+  }
+
+  .role {
+    margin-top: 3px;
+    font-size: 7px;
+    padding: 0px 10px;
+  }
+}
+

@@ -43,6 +43,7 @@
   grid-auto-columns: calc(25% - 18px); /* 4 cards per view with gap consideration */
   gap: 24px;
   transition: transform 0.3s ease-in-out;
+  padding-bottom: 10px;
 }
 
 .mentorsWrapperScroll {
