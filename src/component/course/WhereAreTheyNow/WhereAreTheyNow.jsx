@@ -23,8 +23,8 @@ import company7 from "../../../assets/company7.png";
 import company8 from "../../../assets/company8.png";
 import SayemHossen from '../../../assets/Sayem Hossen.jpg'
 import Bangladesh_Cricket_Board_Logo from '../../../assets/Bangladesh_Cricket_Board_Logo.png'
-import Manonmayee from '../../../assets/Manonmayee.jpg'
-import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.png'
+import Manonmayee from '../../../assets/Manonmayee.svg'
+import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.svg'
 import Ajay from '../../../assets/Ajay.jpg'
 //import sportsauthorityofgujrat from '../../../assets/sportsauthorityofgujrat.png'
 import Sujayshetty from '../../../assets/Sujay Shetty.jpg'
@@ -72,7 +72,7 @@ const sliderData = [
   {
     name: "Gaurav Shinkar",
     course: "Sports Analytics Course",
-
+    company: "Reliance Foundation",
     role: "Senior Data Analyst",
     logo: company2,
     image: alumini2,
@@ -80,7 +80,7 @@ const sliderData = [
   {
     name: "Aakash D K",
     course: "Sports Analytics Course",
-
+    company: "Stupa Sports Analytics",
     role: "COO Desk - Founder's Office",
     logo: company3,
     image: alumini3,
@@ -88,6 +88,7 @@ const sliderData = [
   {
     name: "Pranav Khandale",
     course: " Sports Analytics Course",
+    company: "Raigad Royals",
     role: "Team Manager",
     logo: company4,
     image: alumini4,
@@ -95,6 +96,7 @@ const sliderData = [
   {
     name: "Krishna Reddy",
     course: "Sports Analytics Course",
+    company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
     logo: company5,
     image: alumini5,
@@ -102,6 +104,7 @@ const sliderData = [
   {
     name: "Deep Gadhia",
     course: "Sports Analytics Course",
+    company: "Disney Star and ESPN Cricinfo",
     role: "Editorial Analyst at Disney Star and ESPN Cricinfo",
     logo: company6,
     image: alumini6,
@@ -109,6 +112,7 @@ const sliderData = [
   {
     name: "Shikar Mehrotra",
     course: "Sports Analytics Course",
+    company: "Nodwin Games",
     role: "Executive Producer",
     logo: company7,
     image: alumini7,
@@ -116,6 +120,7 @@ const sliderData = [
   {
     name: "Okechukwu Jamal",
     course: "Sports Analytics Course",
+    company: "Nigeria Cricket Association",
     role: "Team Performance Analyst",
     logo: company8,
     image: alumini8,
@@ -124,6 +129,8 @@ const sliderData = [
             name: "Sayem Hosen",
             //course: "Sports Commentary",
             //company: "All India Football federation",
+            course: "Sports Event Management Course",
+            company: "Bangladesh Cricket Board",
             role: "Performance Analyst",
             logo: Bangladesh_Cricket_Board_Logo,
             image: SayemHossen,
@@ -131,6 +138,7 @@ const sliderData = [
   {
           name: "Manonmayee Padubidri",
           course: "Sports Analyst",
+          company: "Sports Authority of Gujarat",
           //company: "Indian deaf cricket",
           role: "Sports Analyst",
           logo: sportsauthorityofgujrat,
@@ -146,6 +154,8 @@ const sliderData = [
   {
           name: "Sujay Shetty",
           //course: "Sports Journalism",
+          course: "Sports Analytics Course",
+          company: "Group M",
           role: "Business Director",
           logo: groupmworldwide_logo,
           image: Sujayshetty,
@@ -203,6 +213,8 @@ const sliderData = [
            name: "Anusha Ramchandran",
            //course: "Sports Commentary",
            //company: "All India Football federation",
+           course: "Sports Journalism Course",
+           company: "Sports For All",
            role: "Ex Head of Customer Experience",
            logo: SFA,
            image: anusha,

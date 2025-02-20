@@ -159,6 +159,7 @@
     /* justify-content: center; */
 }
 
+
 .courses_link:hover {
     cursor: pointer;
     color: rgba(18, 102, 171);
@@ -206,6 +207,13 @@
   .arrow_icon {
     margin-left: 8px;
   }
+ 
+  .dropDown_container:hover .arrow_icon {
+    transform: rotate(180deg);
+    transition: transform 0.3s ease-in-out;
+    color: rgba(18, 102, 171, 1);
+}
+
 
   .dropdown_content div {
     margin: 3px 0px;

@@ -44,7 +44,6 @@
   align-items: center;
   width: 100%;
   flex-wrap: wrap !important;
-  margin-top: 2rem;
 }
 
 .cards {
@@ -60,10 +59,10 @@
 
 .card {
   width: 396px;
-  height: 330px;
+  height: 318px;
   background: #ffffff;
   border-radius: 8px;
-  padding: 25px 24px 29px 12px;
+  padding: 25px 24px 29px 24px;
   text-align: left;
   position: relative;
   border: 1px solid #e4e4e4;
@@ -74,9 +73,9 @@
 }
 
 .profilePic {
+  object-position: top;
   width: 64px;
   height: 64px;
-  min-width: 64px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -137,6 +136,8 @@
   margin-top: 28px;
 }
 
+
+
 .linkedin {
   font-family: var(--font-urbanist);
   font-size: 20px;
@@ -168,11 +169,11 @@
 }
 
 .dot {
-  width: 12px;
-  height: 12px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background-color: #E4E4E4;
-  margin: 0 8px;
+  margin: 0 4px;
   cursor: pointer;
   transition: background 0.3s ease;
 }
@@ -292,8 +293,8 @@
   border-radius: 8px;
   padding: 24px 24px 28px 24px;
   position: relative;
-  width: 1251px;
-   height: 358px;
+  width: 1251px; 
+  height: 358px;
 }
 
 .closeButton {
@@ -366,7 +367,7 @@
   margin: 20px 0px 16px 0px;
   text-align: justify;
 }
-
+ 
 @media (min-width:1280px) and (max-width: 1380px){
   .cards {
     gap:16px;
@@ -406,8 +407,8 @@ font-size: 29px;
   display: none;
 }
 .dot{
-  width: 10px;
-  height: 10px;
+  width: 8px;
+  height: 8px;
 
 }
 .modalOverlay {
@@ -484,8 +485,8 @@ font-size: 25px;
  
 }
 .dot{
-  width: 10px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
 
 }
 
@@ -602,7 +603,7 @@ font-size: 23px;
   }
   
   .card {
-    /* flex: 0 0 80%;  */
+    flex: 0 0 80%; /* Set card width (80% of the container) */
     background-color: #f8f9fa;
     border-radius: 8px;
     padding: 16px;
@@ -612,10 +613,6 @@ font-size: 23px;
 
   .title {
     text-align: start;
-  }
-
-  .modalFeedback {
-    overflow: scroll;
   }
   
 }

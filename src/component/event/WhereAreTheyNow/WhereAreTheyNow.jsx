@@ -7,10 +7,10 @@ import leftArrow from "../../../assets/left_arrow.svg";
 import rightArrow from "../../../assets/right_arrow.svg";
 import erfanullah from "../../../assets/cricketcoaching where are they/Erfanullah Syed.jpg";
 import Australia from "../../../assets/cricketcoaching where are they/Cricket Australia.webp";
-import Manonmayee from "../../../assets/Manonmayee.jpg";
+import Manonmayee from "../../../assets/Manonmayee.svg";
 import alumini3 from "../../../assets/alumini3.png";
 import company3 from "../../../assets/company3.png";
-import sportsauthorityofgujrat from "../../../assets/sportsauthorityofgujrat.png";
+import sportsauthorityofgujrat from "../../../assets/sportsauthorityofgujrat.svg";
 import Vigneshram from "../../../assets/Vigneshram.jpg";
 import spoda_logo from "../../../assets/spoda_logo.svg";
 import Sujayshetty from "../../../assets/Sujay Shetty.jpg";
@@ -19,17 +19,17 @@ import HardikMehta from "../../../assets/Hardik Mehta.jpg";
 import fancode_logo from "../../../assets/fancode_logo.jpg";
 import company7 from "../../../assets/company7.png";
 import alumini7 from "../../../assets/alumini7.png";
-import SFA from "../../../assets/SFA.png";
+import SFA from "../../../assets/SFA.svg";
 import anusha from "../../../assets/anusha.jpeg";
-import Ashish from "../../../assets/Ashish.jpg";
+import Ashish from "../../../assets/Ashish.svg";
 import SportsAuthority from "../../../assets/Sports Authority.jpg";
 import Vasanth from "../../../assets/coachingWTN/Bengaluru Torpedoes.jpg";
 import VasanthLogo from "../../../assets/coachingWTN/Vasanth Manoharan.jpg";
-import Pranav from "../../../assets/coachingWTN/Pranav Khandale.jpeg";
+import Pranav from "../../../assets/coachingWTN/Pranav.svg";
 import PranavLogo from "../../../assets/coachingWTN/raigadroyals (1).png";
 import Krishna from "../../../assets/coachingWTN/Krishna Reddy.jpeg";
 import KrishnaLogo from "../../../assets/coachingWTN/stupalogo.png";
-import DeepGadhia from "../../../assets/coachingWTN/Deep Gadhiya.jpeg";
+import DeepG from "../../../assets/coachingWTN/DeepG.svg";
 import DeepGadhiaLogo from "../../../assets/coachingWTN/ESPN (1).png";
 import Sayem from "../../../assets/coachingWTN/SAYEM hossen.jpg";
 import SayemLogo from "../../../assets/coachingWTN/Bangladesh_Cricket_Board_Logo.svg.png";
@@ -41,6 +41,7 @@ import JunaidAhmed from "../../../assets/coachingWTN/Junaid Ahmed.jpg";
 import JunaidAhmedLogo from "../../../assets/coachingWTN/santhosh trophy.png";
 import NeeravWadhwani from "../../../assets/coachingWTN/Neerav Wadhwani.jpg";
 import NeeravWadhwaniLogo from "../../../assets/coachingWTN/Squashworldcup.png";
+import logo_SM_WTN from '../../../assets/logo_SM_WTN.png'
 import AllenJames from "../../../assets/coachingWTN/Allen James.jpg";
 import AllenJamesLogo from "../../../assets/coachingWTN/IDCA.png";
 
@@ -56,6 +57,7 @@ const sliderData = [
   {
     name: "Manonmayee Padubidri",
     course: "Sports Event Management Course",
+    company: "Sports Authority of Gujarat",
     role: "Sports Analyst",
     logo: sportsauthorityofgujrat,
     image: Manonmayee,
@@ -63,6 +65,7 @@ const sliderData = [
   {
     name: "Aakash D K",
     course: "Sports Event Management Course",
+    company: "Stupa Sports Analytics",
     role: "Founder's Office - COO Desk",
     logo: company3,
     image: alumini3,
@@ -70,6 +73,7 @@ const sliderData = [
   {
     name: "Vasanth Manoharan",
     course: "Sports Event Management Course",
+    company: "Bengaluru Torpedoes",
     role: "Operation Management",
     logo: Vasanth,
     image: VasanthLogo,
@@ -77,6 +81,7 @@ const sliderData = [
   {
     name: "Vigneshram",
     course: "Sports Event Management Course",
+    company: "Spoda ",
     role: "Intern",
     logo: spoda_logo,
     image: Vigneshram,
@@ -84,6 +89,7 @@ const sliderData = [
   {
     name: "Sujay Shetty",
     course: "Sports Event Management Course",
+    company: "Group M",
     role: "Business Director",
     logo: groupmworldwide_logo,
     image: Sujayshetty,
@@ -91,6 +97,7 @@ const sliderData = [
   {
     name: "Hardik Mehta",
     course: "Sports Event Management Course",
+    company: "Fancode",
     role: "Sports Operation",
     logo: fancode_logo,
     image: HardikMehta,
@@ -98,6 +105,7 @@ const sliderData = [
   {
     name: "Shrikar Mehrotra",
     course: "Sports Event Management Course",
+    company: "Nodwin Games",
     role: "Graphic Designer",
     logo: company7,
     image: alumini7,
@@ -105,6 +113,7 @@ const sliderData = [
   {
     name: "Anusha Ramchandran",
     course: "Sports Journalism Course",
+    company: "Sports For All",
     role: "Ex Head of Customer Experience",
     logo: SFA,
     image: anusha,
@@ -112,6 +121,7 @@ const sliderData = [
   {
     name: "Ashish Jadhav",
     course: "Sports Event Management Course",
+    company: "Sports Authority of Goa",
     role: "Operations",
     logo: SportsAuthority,
     image: Ashish,
@@ -119,6 +129,7 @@ const sliderData = [
   {
     name: "Pranav Khandale",
     course: "Sports Event Management Course",
+    company: "Raigad Royals",
     role: "Team Manager",
     logo: PranavLogo,
     image: Pranav,
@@ -126,6 +137,7 @@ const sliderData = [
   {
     name: "Krishna Reddy",
     course: "Sports Event Management Course",
+    company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
     logo: KrishnaLogo,
     image: Krishna,
@@ -133,13 +145,15 @@ const sliderData = [
   {
     name: "Deep Gadhia",
     course: "Sports Event Management Course",
+    company: "Disney Star and ESPN Cricinfo",
     role: "Editorial Analyst",
     logo: DeepGadhiaLogo,
-    image: DeepGadhia,
+    image: DeepG,
   },
   {
     name: "Sayem Hossen",
     course: "Sports Event Management Course",
+    company: "Bangladesh Cricket Board",
     role: "Performance Analyst",
     logo: SayemLogo,
     image: Sayem,
@@ -147,6 +161,7 @@ const sliderData = [
   {
     name: "Okechukwu Jamal",
     course: "Sports Event Management Course",
+    company: "Nigeria Cricket Association",
     role: "Team Performance Analyst",
     logo: OkechukwuLogo,
     image: Okechukwu,
@@ -161,6 +176,7 @@ const sliderData = [
   {
     name: "Anurag Banerjee",
     course: "Sports Commentary Course",
+    company: "All India Football federation",
     role: "Commentator",
     logo: AnuragLogo,
     image: Anurag,
@@ -168,20 +184,23 @@ const sliderData = [
   {
     name: "Junaid Ahmed",
     course: "Sports Commentary Course",
+    company: "Santhosh Trophy",
     role: "Commentator",
     logo: JunaidAhmedLogo,
     image: JunaidAhmed,
   },
   {
-    name: "Neerav Wadhwani",
+    name: "Nirav Wadhwani",
     course: "Sports Commentary Course",
+    company: "Squash World Cup",
     role: "Commentator",
-    logo: NeeravWadhwaniLogo,
+    logo: logo_SM_WTN,
     image: NeeravWadhwani,
   },
   {
     name: "Allen James",
     course: "Sports Commentary Course",
+    company: "Indian Deaf Cricket Association",
     role: "Commentator",
     logo: AllenJamesLogo,
     image: AllenJames,

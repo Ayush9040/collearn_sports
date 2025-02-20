@@ -42,6 +42,7 @@ import JunaidAhmed from '../../../assets/Junaid Ahmed.jpg'
 import santhoshtrophy from '../../../assets/santhoshtrophy.png'
 import NeeravWedhwani from '../../../assets/Neerav Wadhwani.jpg'
 import Squashworldcup from '../../../assets/Squashworldcup.png'
+import logo_SM_WTN from '../../../assets/logo_SM_WTN.png'
 import AllenJames from '../../../assets/Allen James.jpg'
 import Pari from '../../../assets/Pari.jpg'
 import SporiaSports from '../../../assets/SporiaSports.jpg'
@@ -61,7 +62,7 @@ const sliderData = [
     name: "Joy Roy",
     course: "Sports Commentary",
     company: "Indian Deaf Cricket",
-    // role: "Content (Sports)",
+    role: "Commentator",
     logo: logo_2_sc,
     image: joy_sc,
   },
@@ -84,17 +85,17 @@ const sliderData = [
   {
     name: "Junaid Ahmed",
     course: "Sports Commentary",
-    //company: "All India Football federation",
-    // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
+    company: "Sathosh Trophy",
+    role: "Commentator",
     logo: santhoshtrophy,
     image: JunaidAhmed,
   },
   {
     name: "Nirav Wedhwani",
     course: "Sports Commentary",
-    //company: "All India Football federation",
-    // role: "All India Football federation, I league, Hockey India, Sikkim womens super league",
-    logo: Squashworldcup,
+    company: "Squash World Cup",
+    role: "Commentator",
+    logo: logo_SM_WTN,
     image: NeeravWedhwani,
   },
   // {
@@ -258,94 +259,95 @@ const AluminiSlider1 = () => {
         />
       </div> */}
 
-<Swiper
-                modules={[A11y]}
-                loop={true}
-                spaceBetween={19}
-                slidesPerView={1}
-                speed={1000}
-                navigation={{
-                    nextEl: `.${styles.swiperButtonNext}`, 
-                    prevEl: `.${styles.swiperButtonPrev}`
-                }}
-                pagination={{ 
-                    clickable: true, 
-                    el: `.${styles.customPagination}`,
-                    type: 'bullets' }}
-                scrollbar={{ draggable: true }}
-                style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }} 
-            >
-                {sliderData.map((data, index) => ( 
-                    <SwiperSlide className={styles.WhatAreTheyNow_Cards} key={index}>
-                       <div className={styles.slide}>
-        
-        <div className={styles.Details}>
-          <p className={styles.name}>{data.name}</p>
-          <p className={styles.course}>{data.course}</p>
-        </div>
+      <Swiper
+        modules={[A11y]}
+        loop={true}
+        spaceBetween={19}
+        slidesPerView={1}
+        speed={1000}
+        navigation={{
+          nextEl: `.${styles.swiperButtonNext}`,
+          prevEl: `.${styles.swiperButtonPrev}`
+        }}
+        pagination={{
+          clickable: true,
+          el: `.${styles.customPagination}`,
+          type: 'bullets'
+        }}
+        scrollbar={{ draggable: true }}
+        style={{ '--swiper-scrollbar-size': '0px', display: 'none !important' }}
+      >
+        {sliderData.map((data, index) => (
+          <SwiperSlide className={styles.WhatAreTheyNow_Cards} key={index}>
+            <div className={styles.slide}>
 
-        
-        <div className={styles.imagecontainer}>
-          <div className={styles.leftSection}>
-            <img
-              src={data.image}
-              alt={data.name}
-              className={styles.image}
-            />
-          </div>
+              <div className={styles.Details}>
+                <p className={styles.name}>{data.name}</p>
+                <p className={styles.course}>{data.course}</p>
+              </div>
 
-          
 
-          <div className={styles.arrow_container}>
-            <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
-          </div>
+              <div className={styles.imagecontainer}>
+                <div className={styles.leftSection}>
+                  <img
+                    src={data.image}
+                    alt={data.name}
+                    className={styles.image}
+                  />
+                </div>
 
-       
-          <div className={styles.rightSection}>
-            <p className={styles.placedText}>Now Placed In:</p>
-            <hr className={styles.divider} />
-            {/* <img
+
+
+                <div className={styles.arrow_container}>
+                  <img src={arrowline} alt="Arrow" className={styles.arrow_line} />
+                </div>
+
+
+                <div className={styles.rightSection}>
+                  <p className={styles.placedText}>Now Placed In:</p>
+                  <hr className={styles.divider} />
+                  {/* <img
               src={data.logo}
               alt="Company Logo"
               className={styles.logo}
             /> */}
-            <div className={styles.logo_parent}>
-                                                <div className={styles.logo_actual}>
-                                                <img
-                                                  src={data.logo}
-                                                  alt="Company Logo"
-                                                  className={styles.logo}
-                                                />
-                                                </div>
-                                                </div>
-            <p className={styles.company}>{data.company}</p>
-            <p className={styles.role}>{data.role}</p>
-          </div>
-        </div>
-       
-        <img
-          src={background1}
-          alt="background1"
-          className={styles.background1}
-        />
-        <img
-          src={background2}
-          alt="background2"
-          className={styles.background2}
-        />
-      </div>
-                    </SwiperSlide>
-                ))}
-            </Swiper>
-            <div className={`${styles.buttonArrangment}`}> 
-                <div className={`${styles.buttonSwiper}`}> 
-                    <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div> 
-                    <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div> 
+                  <div className={styles.logo_parent}>
+                    <div className={styles.logo_actual}>
+                      <img
+                        src={data.logo}
+                        alt="Company Logo"
+                        className={styles.logo}
+                      />
+                    </div>
+                  </div>
+                  <p className={styles.company}>{data.company}</p>
+                  <p className={styles.role}>{data.role}</p>
                 </div>
-            </div> 
-            <div className={`swiper-pagination ${styles.customPagination}`}></div>
+              </div>
 
-     
+              <img
+                src={background1}
+                alt="background1"
+                className={styles.background1}
+              />
+              <img
+                src={background2}
+                alt="background2"
+                className={styles.background2}
+              />
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+      <div className={`${styles.buttonArrangment}`}>
+        <div className={`${styles.buttonSwiper}`}>
+          <div className={`swiper-button-prev ${styles.swiperButtonPrev}`}></div>
+          <div className={`swiper-button-next ${styles.swiperButtonNext}`}></div>
+        </div>
+      </div>
+      <div className={`swiper-pagination ${styles.customPagination}`}></div>
+
+
       {/* <div className={styles.dots}>
         {sliderData.map((_, index) => (
           <span

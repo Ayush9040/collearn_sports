@@ -17,7 +17,7 @@ import RoshanSuvarna from "../../../assets/RoshanSuvarna_Linkedin.png";
 import AdityaKulyelekhar from '../../../assets/AdityaKukalyekar_Linkedin.png'
 import KshitijKumar from '../../../assets/KshitijKumar_Linkedin.png'
 import PranavKhandele from '../../../assets/PranavKhandale_Linkedin.png'
-import SayemHosen from '../../../assets/SayemHosen_Linkedin.png'
+import SayemHosen from '../../../assets/Sayem Hossen.jpg'
 import OmkarGaonkar from '../../../assets/OmkarGaonkar_Linkedin.png'
 import SudharshanSridharan from '../../../assets/SudharshanSridharan_Linkedin.png'
 import LinkedinPicture   from '../../../assets/linkedin_logo.png'
@@ -174,16 +174,16 @@ const testimonials = [
   //   profilePic: OmkarGaonkar,
   //   linkedinPic: LinkedinPicture,
   // },
-  {
-    name: "SudharshanSridharan",
-    title: "Sports Statistician - Sports Tiger",
-    feedback:
-      "Being very much passionate about cricket stats and numbers I decided to do this course to get to know more about the Sports Analytics and its wide range of application in Sports industry. This course gave a clarity of how Sports Industry works and how it is viewed in a different perspective from the point of an analyst and the media house. Real-time case studies and class assignments have been very integral in the learning process, Thanks to my team mate Sahil Mathur who helped our team in a tough situation to deal those case studies in an effective manner.",
-    linkedin: "LinkedIn",
-    profilePic: SudharshanSridharan,
-    linkedinURL: "https://www.linkedin.com/posts/sudharshan-sridharan-95b5a4156_sports-analytics-ugcPost-6807267970419703808-9W4O/",
-    linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "SudharshanSridharan",
+  //   title: "Sports Statistician - Sports Tiger",
+  //   feedback:
+  //     "Being very much passionate about cricket stats and numbers I decided to do this course to get to know more about the Sports Analytics and its wide range of application in Sports industry. This course gave a clarity of how Sports Industry works and how it is viewed in a different perspective from the point of an analyst and the media house. Real-time case studies and class assignments have been very integral in the learning process, Thanks to my team mate Sahil Mathur who helped our team in a tough situation to deal those case studies in an effective manner.",
+  //   linkedin: "LinkedIn",
+  //   profilePic: SudharshanSridharan,
+  //   linkedinURL: "https://www.linkedin.com/posts/sudharshan-sridharan-95b5a4156_sports-analytics-ugcPost-6807267970419703808-9W4O/",
+  //   linkedinPic: LinkedinPicture,
+  // },
   {
     name: "Deep Gadhia",
     title: "Editorial Analyst - ESPN",

@@ -35,7 +35,7 @@ import career_io_logo from '../../../assets/career_io_logo.jpg'
 import Akshay_1 from '../../../assets/Akshay_1.jpg'
 import mca_1 from '../../../assets/mca_1.png'
 import csa_1 from '../../../assets/csa_1.jpg'
-import Ashish_CU_1 from '../../../assets/Ashish_CU_1.jpg'
+import Ashish from '../../../assets/Ashish.svg'
 import Bhavesh_CU_1 from '../../../assets/Bhavesh_CU_1.jpg'
 import Darish_1 from '../../../assets/Darish_1.jpg'
 import Datrim_1 from '../../../assets/Datrim_1.jpg'
@@ -82,9 +82,10 @@ const sliderData = [
     name: "Ashish",
     course: "Cricket Umpiring",
     company: "Cricket South Africa",
+    role: "Operations",
     // role: "Content (Sports)",
     logo: csa_1,
-    image: Ashish_CU_1,
+    image: Ashish,
   },
   {
     name: "Datrim Ray",
