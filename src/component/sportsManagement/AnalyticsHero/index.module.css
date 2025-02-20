@@ -904,3 +904,7 @@
     width: 100%;
   }
 }
+
+.mentorImage {
+  cursor: pointer;
+}

@@ -39,7 +39,9 @@ const SportsManagement = () => {
    <LiveSessions1/>
     <GuidedLearning/>
     <NeedMoreHelp1/>
+    <div id="ourmentors">
      <MentorsCarousel/>
+     </div>
     <TestimonialsCarousel2/>
     <CertificateSection/>
    <FAQAccordion1/> 

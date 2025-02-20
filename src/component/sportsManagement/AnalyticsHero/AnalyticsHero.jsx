@@ -12,6 +12,7 @@ import em_akash from "../../../../src/assets/em_akash.png";
 import Anand_SM_1 from "../../../assets/Anand_SM_1.png";
 import IIT_Madras_Logo from "../../../assets/IIT_Madras_Logo.png";
 import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
+import SM_New_hero from '../../../assets/SM_New_hero.png'
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -125,13 +126,18 @@ const AnalyticsHero1 = () => {
           </div>
         </div>
 
-        {/* <img
+        <img
                   className={styles.mentorImage}
-                  src={AnalyticMentor}
+                  src={SM_New_hero}
+                  onClick={() => {
+                    document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
+                  }}
                   alt="Gaurav Sundararaman"
-                />   */}
+                />  
 
-        <div className={styles.mentorPhoto}>
+        {/* <div className={styles.mentorPhoto} onClick={() => {
+            document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
+          }}>
           <div className={styles.clippath}></div>
           <div className={styles.img_wrapper}>
             <img src={Anand_SM_1} />
@@ -143,11 +149,11 @@ const AnalyticsHero1 = () => {
             </p>
           </div>
           <div className={styles.mentor_logo_page_container} 
-      onClick={scrollToMentors}
+      // onClick={scrollToMentors}
       style={{ cursor: 'pointer' }} >
       <img src={mentor_logo_2} alt="Mentor Logo" />
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );
