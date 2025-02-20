@@ -12,8 +12,8 @@ import downarrow from "../../assets/down_arrow.svg";
 const CollearnLayout=()=>{
     const navigate=useNavigate();
     const [ShowSidebar,setShowSidebar]=useState(false);
-    // const [isDropdownOpen, setDropdownOpen] = useState(false);
-    const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+    const [isDropdownOpen, setDropdownOpen] = useState(false);
+    // const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     // const dropdownRef = useRef(null);
   const dropdownRef = useRef(null);
     const logoclick=()=>{
@@ -100,8 +100,8 @@ document.body.appendChild(s);
                 <div className={style.CollearnHeader}>
                     <div className={style.CollearnHeader_nav_container}>
                     <img className={style.CollearnHeader_logo} loading='lazy' src={CollearnLogo} alt='loading' onClick={()=>navigate('/')}/>
-                    {/* <p className={style.dropDown_container} ref={dropdownRef} onClick={toggleDropdown}><span className={style.courses_link}>Courses</span> */}
-                    <p 
+                    <p className={style.dropDown_container} ref={dropdownRef} onClick={toggleDropdown}><span className={style.courses_link}>Courses</span>
+                    {/* <p 
                 className={style.dropDown_container} 
                 ref={dropdownRef} 
                 onClick={toggleDropdown} 
@@ -109,13 +109,13 @@ document.body.appendChild(s);
                 onMouseLeave={() => setIsDropdownOpen(false)}
             >
                <span className={style.courses_link}>Courses</span>
-                    <span><span className={style.icon}>
+                    <span><span className={style.icon}> */}
                   <img
                     src={downarrow}
                     alt="arrow"
                     className={style.arrow_icon}
                   />
-                </span></span>
+                {/* </span></span> */}
                     {isDropdownOpen && (
                     <div className={style.dropdown_content}>
                             <div><a href="/sportsanalytics">Sports Analytics</a></div>
