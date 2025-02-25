@@ -59,8 +59,8 @@ const Content1 = () => {
             />
 
             <p className={style.line1}>
-              
-            <strong>SportVot</strong> is an Indian Sports platform where you can watch local match live streams, highlights and emerging athletes of India. This is made possible with SportVot's unique media technology to make local sports streaming more easy, cheap and accessible to the sports ecosystem, called the SportVot Broadcasting Suite.  
+
+              <strong>SportVot</strong> is an Indian Sports platform where you can watch local match live streams, highlights and emerging athletes of India. This is made possible with SportVot's unique media technology to make local sports streaming more easy, cheap and accessible to the sports ecosystem, called the SportVot Broadcasting Suite.
               <br></br><br></br>
               Get a unique opportunity to showcase your skills and be part of India's sports revolution!
 
@@ -85,13 +85,17 @@ const Content1 = () => {
 
         <div className={style.last_container}>
           <div className={style.actions}>
-            <button className={`${style.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
-                          onClick={addClassToButton}>Get Started</button>
+            <button
+              className={`${style.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+              onClick={addClassToButton}
+            >
+              Get Started
+            </button>
             <button className={style.downloadButton}><a
-                href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
-                target="_blank"
-                className={'downloadBrochure'}
-              >Download Brochure</a></button>
+              href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
+              target="_blank"
+              className={'downloadBrochure'}
+            >Download Brochure</a></button>
           </div>
 
           {/* <div className={style.company3}>

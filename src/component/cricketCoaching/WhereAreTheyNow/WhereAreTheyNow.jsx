@@ -28,7 +28,7 @@ import VasanthLogo from "../../../assets/coachingWTN/Vasanth Manoharan.jpg"
 import Pranav from "../../../assets/coachingWTN/Pranav.svg"
 import PranavLogo from "../../../assets/coachingWTN/raigadroyals (1).png"
 import Krishna from "../../../assets/coachingWTN/Krishna Reddy.jpeg"
-import KrishnaLogo from "../../../assets/coachingWTN/stupalogo.png"
+import KrishnaLogo1 from "../../../assets/coachingWTN/KrishnaLogo1.png"
 import DeepG from "../../../assets/coachingWTN/DeepG.svg"
 import DeepGadhiaLogo from "../../../assets/coachingWTN/ESPN (1).png"
 import Sayem from "../../../assets/coachingWTN/SAYEM hossen.jpg"
@@ -54,14 +54,14 @@ import "swiper/css/pagination";
 const sliderData = [
   {
     name: "Erfanullah Syed",
-    course: "Cricket Umpiring Course",
+    // course: "Cricket Umpiring Course",
     role: "Cricket Australia Level 2 Coach.",
     logo: Australia,
     image: erfanullah,
   },
   {
     name: "Manonmayee Padubidri",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Sports Authority of Gujarat",
     role: "Sports Analyst",
     logo: sportsauthorityofgujrat,
@@ -69,7 +69,7 @@ const sliderData = [
   },
   {
     name: "Aakash D K",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Stupa Sports Analytics",
     role: "Founder's Office - COO Desk",
     logo: company3,
@@ -77,15 +77,15 @@ const sliderData = [
   },
   {
     name: "Vasanth Manoharan",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Bengaluru Torpedoes",
     role: "Operation Management",
     logo: Vasanth,
     image: VasanthLogo,
   },
   {
-    name: "Vigneshram",
-    course: "Sports Analytics Course",
+    name: "Vigneshram S",
+    // course: "Sports Analytics Course",
     company: "Spoda ",
     role: "Intern",
     logo: spoda_logo,
@@ -93,7 +93,7 @@ const sliderData = [
   },
   {
     name: "Sujay Shetty",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Group M",
     role: "Business Director",
     logo: groupmworldwide_logo,
@@ -101,7 +101,7 @@ const sliderData = [
   },
   {
     name: "Hardik Mehta",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Fancode",
     role: "Sports Operation",
     logo: fancode_logo,
@@ -109,7 +109,7 @@ const sliderData = [
   },
   {
     name: "Shrikar Mehrotra",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Nodwin Games",
     role: "Graphic Designer",
     logo: company7,
@@ -117,7 +117,7 @@ const sliderData = [
   },
   {
     name: "Anusha Ramchandran",
-    course: "Sports Journalism Course",
+    // course: "Sports Journalism Course",
     company: "Sports For All",
     role: "Ex Head of Customer Experience",
     logo: SFA,
@@ -125,7 +125,7 @@ const sliderData = [
   },
   {
     name: "Ashish Jadhav",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Sports Authority of Goa",
     role: "Operations",
     logo: SportsAuthority,
@@ -133,7 +133,7 @@ const sliderData = [
   },
   {
     name: "Pranav Khandale",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Sports Authority of Goa",
     role: "Team Manager",
     logo: PranavLogo,
@@ -141,15 +141,15 @@ const sliderData = [
   },
   {
     name: "Krishna Reddy",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
-    logo: KrishnaLogo,
+    logo: KrishnaLogo1,
     image: Krishna,
   },
   {
     name: "Deep Gadhia",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Disney Star and ESPN Cricinfo",
     role: "Editorial Analyst",
     logo: DeepGadhiaLogo,
@@ -157,7 +157,7 @@ const sliderData = [
   },
   {
     name: "Sayem Hosen",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Bangladesh Cricket Board",
     role: "Performance Analyst",
     logo: SayemLogo,
@@ -165,7 +165,7 @@ const sliderData = [
   },
   {
     name: "Okechukwu Jamal",
-    course: "Sports Analytics Course",
+    // course: "Sports Analytics Course",
     company: "Nigeria Cricket Association",
     role: "Team Performance Analyst",
     logo: OkechukwuLogo,
@@ -173,14 +173,14 @@ const sliderData = [
   },
   {
     name: "Anurag Banerjee",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     role: "Commentator",
     logo: AnuragLogo,
     image: Anurag,
   },
   {
     name: "Junaid Ahmed",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Santhosh Trophy",
     role: "Commentator",
     logo: JunaidAhmedLogo,
@@ -188,7 +188,7 @@ const sliderData = [
   },
   {
     name: "Nirav Wadhwani",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Squash World Cup",
     role: "Commentator",
     logo: logo_SM_WTN,
@@ -196,7 +196,7 @@ const sliderData = [
   },
   {
     name: "Allen James",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Indian Deaf Cricket Association",
     role: "Commentator",
     logo: AllenJamesLogo,

@@ -112,9 +112,15 @@ const AchievementCard = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   const accordionData = [
-    "Enjoying the cricket from a seat which is central to the game",
-    "Understand what process goes in the minds of umpires before arriving at a decision ",
-    "Turn from a fan to an analyst applying the laws of cricket ",
+    " Master the Laws of Cricket – Gain in-depth knowledge of MCC Laws and ICC playing conditions to make accurate and confident decisions.",
+    " On-Field Decision-Making Skills – Develop the ability to make quick, fair, and unbiased calls under pressure during live matches.",
+    " Enhance Focus & Confidence – Improve concentration, judgment, and composure to make the right decisions even in high-pressure moments.",
+    " Practical Training & Real-Game Exposure – Get hands-on experience with match simulations, case studies, and real-world umpiring opportunities.",
+    " Pathway to Professional Umpiring – Build a strong foundation to umpire at club, state, and even international levels.",
+    " Join a Umpiring Community – Network with experienced umpires, mentors, and cricket professionals to accelerate your career growth.",
+   // "Enjoying the cricket from a seat which is central to the game",
+    //"Understand what process goes in the minds of umpires before arriving at a decision ",
+    //"Turn from a fan to an analyst applying the laws of cricket ",
     // "Real-World Case Study: Work on a detailed case study led by Madan Raj, CEO of Ludimos, analyzing match footage and generating reports.",
     // "Career Opportunities: Explore job roles, global opportunities, and insights into the Indian sports analytics market.",
     //  "Personal Branding & Data Journalism: Build your personal brand, leverage data in journalism, and tell impactful stories using data.",
@@ -168,6 +174,15 @@ const AchievementCard = () => {
               className={styles.showMoreButton}
               onClick={() => setIsExpanded(!isExpanded)}
             >
+              <span className={styles.showMoreLess}>
+                              {isExpanded ? "Show Less" : "Show More"}
+                            </span>
+                            <img
+                              src={isExpanded ? upponarrow : downarrow}
+                              alt={isExpanded ? "Collapse" : "Expand"}
+                              className={styles.icon} 
+                              // Add a class for styling the icon
+                            />
               {/* <span className={styles.showMoreLess}>
                 {isExpanded ? "Show Less" : "Show More"}
               </span> */}

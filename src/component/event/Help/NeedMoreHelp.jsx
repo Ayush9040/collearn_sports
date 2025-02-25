@@ -40,7 +40,7 @@ const NeedMoreHelp1 = () => {
         <div className={styles.rectangularbox}>
           <h2 className={styles.title}>Need More Help?</h2>
           <p className={styles.description}>
-            Dive deeper into our Sports Analytics course by downloading the
+            Dive deeper into our Sports Event Management course by downloading the
             brochure or talking to our counselor.
           </p>
 

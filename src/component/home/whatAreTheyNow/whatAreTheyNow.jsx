@@ -6,7 +6,8 @@ import WTN_1 from '../../../assets/WTN_1.png'
 import WTN_2 from '../../../assets/WTN_2.png'
 import WTN_3 from '../../../assets/WTN_3.svg'
 import WTN_4 from '../../../assets/WTN_4.png'
-import WTN_5 from '../../../assets/WTN_5.png'
+//import WTN_5 from '../../../assets/WTN_5.png'
+import deepgadhialogo from '../../../assets/deepgadhialogo.png'
 import WTN_6 from '../../../assets/WTN_6.png'
 import 'swiper/css';
 import 'swiper/css/navigation';
@@ -16,7 +17,7 @@ const WhatAreTheyNow=()=>{
         {name: "Apurva Popat", role: "Sports Analytics",img:WTN_2},
         {name: "Aakash D K", role: "Sports Analytics",img:WTN_3},
         {name: "Krishna Reddy", role: "Sports Analytics",img:WTN_4},
-        {name: "Deep Gadhia", role: "Sports Analytics",img:WTN_5},
+        {name: "Deep Gadhia", role: "Editorial Analyst",img:deepgadhialogo},
         {name: "Shikar Mehrotra", role: "Sports Analytics",img:WTN_6},
     ]
     return(

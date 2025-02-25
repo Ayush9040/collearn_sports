@@ -7,7 +7,7 @@ import socialMedia_1 from '../../../assets/socialMedia_1.jpg'
 const CertificateSection = () => {
 
   const addClassToButton = () => {
-    const button = document.querySelector(`.${styles.downloadButton}`); 
+    const button = document.querySelector(`.${styles.downloadButton}`);
 
     let npfWfa8d07853144ca84bf26c589c41b9a9f = new NpfWidgetsInit({
       widgetId: "fa8d07853144ca84bf26c589c41b9a9f", // Ensure this matches your widget ID
@@ -19,12 +19,12 @@ const CertificateSection = () => {
       buttonbgColor: "#4c79dc", // Button background color
       buttonTextColor: "#FFF", // Button text color
       //referrer: "http://localhost:8000" // Update to match your domain or localhost URL
-  });
+    });
 
-  var s=document.createElement("script"); 
-s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
-document.body.appendChild(s); 
-    
+    var s = document.createElement("script");
+    s.type = "text/javascript"; s.async = true; s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
+    document.body.appendChild(s);
+
     // Select the button using its class
     // if (button) {
     //   button.classList.add("npfWidget-fa8d07853144ca84bf26c589c41b9a9f"); // Add the specified class
@@ -36,62 +36,72 @@ document.body.appendChild(s);
   };
 
   return (
-     <div className={styles.certificateLayout}>
-        <div className={styles.headersection}>
-                <h4 className={styles.subtitle}>Certificate on Completion</h4>
-                <h2 className={styles.title}>Certify Your Learning</h2>
-        </div>
-        <div className={styles.bodysection}>
-             <div className={styles.rightsection}> 
-                <div className={styles.logoContainer}>
-                  <img src={nsdc_imaginefuture} alt="NSDC Logo" className={styles.logo} />
-                  <p className={styles.text}>
-                    This course is recognized by the National Skill Development
-                    Corporation. You will receive a certificate cobranded by NSDC and
-                    Skill India on successful completion.
-                    </p>
-                </div>
-                 <div className={styles.leftparabutton}>
-                    <p className={styles.additionalInfo}>
-                          Take our <strong>Eligibility Test</strong> to unlock{" "}
-                          <strong>Scholarship opportunities</strong> and assess your readiness
-                          for the Sports Social Media Management course. Based on your results, you can
-                          qualify for financial aid and secure your spot in the program.
-                        </p>
-                        <div className={styles.actions}>
-                          <button className={styles.getStartedButton}>Take Test</button>
-                          <button className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>
-                            Talk to a counselor
-                          </button>
-                        </div>
-                  </div>
-              </div>
-              <div className={styles.leftsection}>
-                    <div className={styles.imageSection}>
-                      <img
-                        src={socialMedia_1}
-                        alt="Certificate"
-                        className={styles.certificateImage}
-                      />
-                     </div>
+    <div className={styles.certificateLayout}>
+      <div className={styles.headersection}>
+        <h4 className={styles.subtitle}>Certificate on Completion</h4>
+        <h2 className={styles.title}>Certify Your Learning</h2>
+      </div>
+      <div className={styles.bodysection}>
+        <div className={styles.rightsection}>
+          <div className={styles.logoContainer}>
+            <img src={nsdc_imaginefuture} alt="NSDC Logo" className={styles.logo} />
+            <p className={styles.text}>
+              This course is recognized by the National Skill Development
+              Corporation. You will receive a certificate cobranded by NSDC and
+              Skill India on successful completion.
+            </p>
+          </div>
+          <div className={styles.leftparabutton}>
+            <p className={styles.additionalInfo}>
+              Take our <strong>Eligibility Test</strong> to unlock{" "}
+              <strong>Scholarship opportunities</strong> and assess your readiness
+              for the Sports Social Media Management course. Based on your results, you can
+              qualify for financial aid and secure your spot in the program.
+            </p>
+            <div className={styles.actions}>
+              <button
+                className={` ${styles.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+                onClick={addClassToButton}
+              >
+                Take Test
+              </button>
+              <button className={`${styles.downloadButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>
+                Talk to a counselor
+              </button>
             </div>
-            <div className={styles.leftparabutton1}>
-              <p className={styles.additionalInfo}>
-                    Take our <strong>Eligibility Test</strong> to unlock{" "}
-                    <strong>Scholarship opportunities</strong> and assess your readiness
-                    for the Sports Analytics course. Based on your results, you can
-                    qualify for financial aid and secure your spot in the program.
-                  </p>
-                  <div className={styles.actions}>
-                    <button className={styles.getStartedButton}>Take Test</button>
-                    <button className={styles.downloadButton}>
-                      Talk to a counselor
-                    </button>
-                  </div>
           </div>
         </div>
+        <div className={styles.leftsection}>
+          <div className={styles.imageSection}>
+            <img
+              src={socialMedia_1}
+              alt="Certificate"
+              className={styles.certificateImage}
+            />
+          </div>
+        </div>
+        <div className={styles.leftparabutton1}>
+          <p className={styles.additionalInfo}>
+            Take our <strong>Eligibility Test</strong> to unlock{" "}
+            <strong>Scholarship opportunities</strong> and assess your readiness
+            for the Sports Analytics course. Based on your results, you can
+            qualify for financial aid and secure your spot in the program.
+          </p>
+          <div className={styles.actions}>
+            <button
+              className={` ${styles.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`}
+              onClick={addClassToButton}
+            >
+              Take Test
+            </button>
+            <button className={styles.downloadButton}>
+              Talk to a counselor
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
-   
+
   );
 };
 

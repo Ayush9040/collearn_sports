@@ -152,7 +152,7 @@ const testimonials = [
   },
   {
     name: "Yashraj Kulkarni",
-    title: "Postdoc Københavns Universitet - University of Copenhagen",
+    // title: "Postdoc Københavns Universitet - University of Copenhagen",
     feedback:
       "I had an absolutely lovely experience of attending and completing the #Cricket #Umpiring online course offered through CoLLearn and taught by sriharsha kuchimanchi. The sessions were well organized over Zoom, thanks to Srishty Jain, CFA, CAIA. It was a pleasure listening to Sriharsha, who was extremely patient in explaining the Laws of Cricket and answering all our questions to our satisfaction.",
     linkedin: "LinkedIn",
@@ -278,7 +278,7 @@ const testimonials = [
       "Thank you CoLLearn sriharsha kuchimanchi for getting opportunity to learn more about cricket umpiring.Let's start dreaming to catch our passion",
     linkedin: "LinkedIn",
     linkedinURL:
-      "https://www.linkedin.com/posts/remesh-krishnan-b2700716_cricket-umpiring-with-sriharsha-activity-6845021791447076864-06ZF/",
+      "https://www.linkedin.com/in/remesh-krishnan-b2700716/",
     profilePic: Ramesh,
     linkedinPic: LinkedinPicture,
   },

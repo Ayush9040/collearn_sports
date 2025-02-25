@@ -53,7 +53,7 @@ import {
 
 const testimonials = [
   {
-    name: "Vigneshram",
+    name: "Vigneshram S",
     // title: "Team Manager, Raigad Royals",
     feedback:
       "🌟 Thrilled to announce my completion of the Sports Analytics course conducted by Srishty Jain and the entire CoLLearn team ,  under the invaluable guidance of Gaurav Sundararaman.Throughout the course, I worked on hands on projects in cricket, football, and tennis, collaborating with two renowned industry companies to gain practical experience.",

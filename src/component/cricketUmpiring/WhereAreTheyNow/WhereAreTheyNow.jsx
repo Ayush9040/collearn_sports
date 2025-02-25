@@ -38,7 +38,7 @@ import csa_1 from '../../../assets/csa_1.jpg'
 import Ashish from '../../../assets/Ashish.svg'
 import Bhavesh_CU_1 from '../../../assets/Bhavesh_CU_1.jpg'
 import Darish_1 from '../../../assets/Darish_1.jpg'
-import Datrim_1 from '../../../assets/Datrim_1.jpg'
+import DatrimRay from '../../../assets/DatrimRay.jpg'
 import Gururaj_1 from '../../../assets/Gururaj_1.jpg'
 import mhc_1 from '../../../assets/mhc_1.jpg'
 import Kunal_1 from '../../../assets/Kunal_1.jpg'
@@ -82,7 +82,7 @@ const sliderData = [
     name: "Ashish",
     course: "Cricket Umpiring",
     company: "Cricket South Africa",
-    role: "Operations",
+    // role: "Operations",
     // role: "Content (Sports)",
     logo: csa_1,
     image: Ashish,
@@ -93,7 +93,7 @@ const sliderData = [
     company: "KSCA, Cricket South Africa",
     // role: "Performance Analyst",
     logo: csa_1,
-    image: Datrim_1,
+    image: DatrimRay,
   },
   {
     name: "Gururaj Rao",
@@ -113,7 +113,7 @@ const sliderData = [
   },
   {
     name: "A Navateja Reddy",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "Hyderabad Cricket Association",
     // role: "Team Performance Analyst",
     logo: hca_1,
@@ -122,7 +122,7 @@ const sliderData = [
 
   {
     name: "Dr. Robin Luke Varghese",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "CDCA, Cricket South Africa",
     // role: "Senior Sub Editor",
     logo: csa_1,
@@ -131,7 +131,7 @@ const sliderData = [
 
   {
     name: "Santhosh Srinivasan",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "Cricket South Africa",
     // role: "Senior Sub Editor",
     logo: csa_1,
@@ -139,7 +139,7 @@ const sliderData = [
   },
   {
     name: "Siddharth Panwar",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "Cricket South Africa",
     // role: "Senior Sub Editor",
     logo: csa_1,
@@ -147,7 +147,7 @@ const sliderData = [
   },
   {
     name: "Remesh R Krishnan",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "MCA, Cricket South Africa",
     // role: "Senior Sub Editor",
     logo: csa_1,
@@ -155,7 +155,7 @@ const sliderData = [
   },
   {
     name: "Taljeet Singh",
-    // course: "Cricket Umpiring",
+    course: "Cricket Umpiring",
     company: "DDCA",
     // role: "Senior Sub Editor",
     logo: TaljeetLogo,
@@ -348,7 +348,10 @@ const AluminiSlider1 = () => {
 
        
           <div className={styles.rightSection}>
-            <p className={styles.placedText}>Now Placed In:</p>
+            <p className={styles.placedText}>
+              {/* Now Placed In: */}
+              Cleared Exam at
+              </p>
             <hr className={styles.divider} />
             {/* <img
               src={data.logo}

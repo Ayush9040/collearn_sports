@@ -42,7 +42,7 @@ document.body.appendChild(s);
      
         <h2 className={styles.title}>Need More Help?</h2>
         <p className={styles.description}>
-          Dive deeper into our Sports Analytics course by downloading the brochure or
+          Dive deeper into our Sports Social Media Management course by downloading the brochure or
           talking to our counselor.
         </p>
 

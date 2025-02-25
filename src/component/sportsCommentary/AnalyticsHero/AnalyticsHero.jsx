@@ -7,7 +7,7 @@ import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
 import Roshan_sc from "../../../assets/Roshan_sc.jpg";
-import sc_roshan from "../../../assets/sc_roshan.png";
+import RoshanShetty from "../../../assets/RoshanShetty.jpg";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -131,7 +131,7 @@ const AnalyticsHero1 = () => {
         <div className={styles.mentorPhoto}>
           <div className={styles.clippath}></div>
           <div className={styles.img_wrapper}>
-            <img src={sc_roshan} className="cursor"     onClick={() => {
+            <img src={RoshanShetty} className="cursor"     onClick={() => {
                 document
                   .getElementById("ourmentors")
                   ?.scrollIntoView({ behavior: "smooth" });
@@ -140,7 +140,8 @@ const AnalyticsHero1 = () => {
           <div className={styles.mentor_desc}>
             <p className={styles.mentor_desc_name}>Roshan Shetty</p>
             <p className={styles.mentor_desc_profile}>
-              Leading Sports Commentator
+            International Sports Commentator & TV Presenter | Founder & Director : Sportytude
+              {/* Leading Sports Commentator */}
             </p>
           </div>
           <div className={styles.mentor_logo_page_container}

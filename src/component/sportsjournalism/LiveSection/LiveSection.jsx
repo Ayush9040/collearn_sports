@@ -41,9 +41,9 @@ import styles from "./index.module.css";
 
 const LiveSessions1 = () => {
   const sessionData = [
-    "Why Sports Analytics? Passion or Compulsion",
-    "Application of Performance Analytics in Sports",
-    "Data Lifecycle and Management",
+    "Sensationalism in Journalism",
+    "Vox Pop Fundamentals",
+    "Media Coverage of Sachin’s retirement",
   ];
 
   return (

@@ -237,7 +237,7 @@ const testimonials = [
 
 const additionalTestimonials = [
   {
-    name: "Vigneshram",
+    name: "Vigneshram S",
     title: "Sports Data Analyst Intern - Spoda AI",
     feedback: "Thrilled to announce my completion of the Sports Analytics course conducted by Srishty Jain and the entire CoLLearn team.",
     linkedinURL: "https://www.linkedin.com/posts/vigneshram-s-4003a0203_sports-analytics-certification-activity-7172931073595625472-MPa4",

@@ -123,6 +123,14 @@ const mentorsData = [
     wikipediaPic: WikipediaPicture,
   },
   {
+    name: "Srisha Bhalle",
+    title: "ICC Level II Coach | Director - Da One Sports",
+    image: sirsha_mentor,
+    linkedin: "LinkedIn",
+    linkedinURL: "http://linkedin.com/in/srisha-bhalle-raghavendra-4414a6b9",
+    linkedinPic: LinkedinPicture,
+  },
+  {
     name: "Gaurav Sundararaman",
     title: "Performance Analyst, SRH, ex-ESPN Cricinfo",
     image: mentor1,
@@ -138,14 +146,7 @@ const mentorsData = [
     linkedinURL: "https://www.linkedin.com/in/susandsilva/",
     linkedinPic: LinkedinPicture,
   },
-  {
-    name: "Srisha Bhalle",
-    // title: "ICC Level 2 Coach and Director at Da One Sports, former Bangalore Zone U17 and U19 player, and Jain University cricketer (2011-14). Holds a Master’s in Sports Management and KSCA Level 0 certification, with coaching experience since 2019.",
-    image: sirsha_mentor,
-    linkedin: "LinkedIn",
-    // linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-    linkedinPic: LinkedinPicture,
-  },
+ 
   // {
   //   name: "Zoshua Colah",
   //   title: "Sr. Product Designer @ Zesty.io | Founder of UX Library",

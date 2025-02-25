@@ -42,7 +42,7 @@ const NeedMoreHelp1 = () => {
      
         <h2 className={styles.title}>Need More Help?</h2>
         <p className={styles.description}>
-          Dive deeper into our Cricket Coach course by downloading the brochure or
+          Dive deeper into our Cricket Coach Education course by downloading the brochure or
           talking to our counselor.
         </p>
 

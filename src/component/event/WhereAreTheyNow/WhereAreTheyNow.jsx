@@ -56,31 +56,31 @@ import AnmolLogo from "../../../assets/FMSCI.png"
 const sliderData = [
   {
     name: "Manonmayee Padubidri",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Sports Authority of Gujarat",
     role: "Sports Analyst",
     logo: sportsauthorityofgujrat,
     image: Manonmayee,
   },
-  {
-    name: "Aakash D K",
-    course: "Sports Event Management Course",
-    company: "Stupa Sports Analytics",
-    role: "Founder's Office - COO Desk",
-    logo: company3,
-    image: alumini3,
-  },
+  // {
+  //   name: "Aakash D K",
+  //   course: "Sports Event Management Course",
+  //   company: "Stupa Sports Analytics",
+  //   role: "Founder's Office - COO Desk",
+  //   logo: company3,
+  //   image: alumini3,
+  // },
   {
     name: "Vasanth Manoharan",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Bengaluru Torpedoes",
     role: "Operation Management",
     logo: Vasanth,
     image: VasanthLogo,
   },
   {
-    name: "Vigneshram",
-    course: "Sports Event Management Course",
+    name: "Vigneshram S",
+    // course: "Sports Event Management Course",
     company: "Spoda ",
     role: "Intern",
     logo: spoda_logo,
@@ -88,7 +88,7 @@ const sliderData = [
   },
   {
     name: "Sujay Shetty",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Group M",
     role: "Business Director",
     logo: groupmworldwide_logo,
@@ -96,7 +96,7 @@ const sliderData = [
   },
   {
     name: "Hardik Mehta",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Fancode",
     role: "Sports Operation",
     logo: fancode_logo,
@@ -104,7 +104,7 @@ const sliderData = [
   },
   {
     name: "Shrikar Mehrotra",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Nodwin Games",
     role: "Graphic Designer",
     logo: company7,
@@ -112,7 +112,7 @@ const sliderData = [
   },
   {
     name: "Anusha Ramchandran",
-    course: "Sports Journalism Course",
+    // course: "Sports Journalism Course",
     company: "Sports For All",
     role: "Ex Head of Customer Experience",
     logo: SFA,
@@ -120,7 +120,7 @@ const sliderData = [
   },
   {
     name: "Ashish Jadhav",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Sports Authority of Goa",
     role: "Operations",
     logo: SportsAuthority,
@@ -128,7 +128,7 @@ const sliderData = [
   },
   {
     name: "Pranav Khandale",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Raigad Royals",
     role: "Team Manager",
     logo: PranavLogo,
@@ -136,7 +136,7 @@ const sliderData = [
   },
   {
     name: "Krishna Reddy",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
     logo: KrishnaLogo,
@@ -144,7 +144,7 @@ const sliderData = [
   },
   {
     name: "Deep Gadhia",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Disney Star and ESPN Cricinfo",
     role: "Editorial Analyst",
     logo: DeepGadhiaLogo,
@@ -152,7 +152,7 @@ const sliderData = [
   },
   {
     name: "Sayem Hossen",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Bangladesh Cricket Board",
     role: "Performance Analyst",
     logo: SayemLogo,
@@ -160,7 +160,7 @@ const sliderData = [
   },
   {
     name: "Okechukwu Jamal",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     company: "Nigeria Cricket Association",
     role: "Team Performance Analyst",
     logo: OkechukwuLogo,
@@ -168,14 +168,14 @@ const sliderData = [
   },
   {
     name: "Anmol",
-    course: "Sports Event Management Course",
+    // course: "Sports Event Management Course",
     role: "Sports Commentator",
     logo: AnmolLogo,
     image: Anmol,
   },
   {
     name: "Anurag Banerjee",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "All India Football federation",
     role: "Commentator",
     logo: AnuragLogo,
@@ -183,7 +183,7 @@ const sliderData = [
   },
   {
     name: "Junaid Ahmed",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Santhosh Trophy",
     role: "Commentator",
     logo: JunaidAhmedLogo,
@@ -191,7 +191,7 @@ const sliderData = [
   },
   {
     name: "Nirav Wadhwani",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Squash World Cup",
     role: "Commentator",
     logo: logo_SM_WTN,
@@ -199,7 +199,7 @@ const sliderData = [
   },
   {
     name: "Allen James",
-    course: "Sports Commentary Course",
+    // course: "Sports Commentary Course",
     company: "Indian Deaf Cricket Association",
     role: "Commentator",
     logo: AllenJamesLogo,

@@ -45,7 +45,7 @@ import Chaya_Mughal from "../../../assets/Chaya Mughal.jpg"
 const testimonials = [
   {
     name: "Pranav Khandale",
-    title: "Team Manager, Raigad Royals",
+    // title: "Team Manager, Raigad Royals",
     feedback:
       "Last few months have been pretty exciting with CoLLearn, Thanks to Gaurav Sundararaman and Roshan Shetty I got a complete different perspective over sports. After a long time I felt that i had taken a right decisions to enrol for the Sports Analysis and Sports Commentary courses. Don't know how far would i go, but trust me this has been an excellent start to a new career. Thanks Srishty Jain, CFA, CAIA for providing this platform.",
     linkedin: "LinkedIn",
@@ -55,7 +55,7 @@ const testimonials = [
   },
   {
     name: "Sayanta Sengupta",
-    title: "Lead Commentator, Disney Star",
+    // title: "Lead Commentator, Disney Star",
     feedback:
       "Completed an insightful, detailed and practical-oriented sports broadcasting course organized by CoLLearn and Roshan Shetty sir. My aim in life is to get into the sports broadcasting industry and there was absolutely no better way I could get an insight and top-class advice than this amazing course. A huge shout-out to Srishty Jain, CFA, CAIA ma'am and Team CoLLearn for successfully organizing this course and I would like to convey my gratitude and appreciation to Roshan Shetty sir for his valuable advices. A stalwart in the sports broadcasting industry, sir gave us his first-hand experiences and knowledge, which really helped us dive deep into this enigmatic world of sports broadcasting! :D ",
     linkedin: "LinkedIn",
@@ -65,7 +65,7 @@ const testimonials = [
   },
   {
     name: "Vivek Tyagi",
-    title: "Senior Data Analyst, Nagarro",
+    // title: "Senior Data Analyst, Nagarro",
     feedback:
       "One day I saw a post on LinkedIn about a course on sports broadcasting and commentary from CoLLearn, being a cricket enthusiast myself and knowing how big part commentary play in live sports, my curiosity motivated me to know more nuances about it and I registered myself without a second thought. Now after completing and attaining the classes over the span of 4 weeks , I can say I got to learn a lot about the field , loved each piece of information told by Roshan Shetty. Really enjoyed and looked forward to his each and every session. Most importantly made some really cool friends and get to learn form them along the way. Thank you Srishty for providing this amazing platform.",
     linkedin: "LinkedIn",
@@ -76,7 +76,7 @@ const testimonials = [
 
   {
     name: "CA Aneesh Chitale",
-    title: "SMFG, India Credit",
+    // title: "SMFG, India Credit",
     feedback:
       "I am an extremely passionate guy when it comes to sports especially cricket and football. I had this thought of somehow trying to enter this industry, when I came across this education management startup CoLLearn managed by Srishty Jain, CFA, CAIA who is its founder and CEO, who were offering a course around Sports Commentary and Broadcasting with Roshan Shetty as our Instructor, who is a National Sports Commentator and Presenter. I must say it was an absolute pleasure to be a part of this. It was quite comprehensive covering the overview of the functioning of sports industry, different tips, nuances, skills and approach required to be a successful commentator, host/ co- host of a TV channel/ show, was highly interactive, including coming up with practical assignments for practice. So overall, it was a great learning experience coupled with fun and that I would like to thank the CoLlearn team for coming up with such unique interesting course. Cheers!",
     linkedin: "LinkedIn",

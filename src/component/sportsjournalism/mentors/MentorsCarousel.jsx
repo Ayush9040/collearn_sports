@@ -126,14 +126,6 @@ const mentorsData = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Liam Bain",
-    title: "Commentator | Presenter | Content Writer",
-    image: Liam_Bain,
-    linkedin: "LinkedIn",
-    linkedinURL:"http://linkedin.com/in/liam-bain-682b84195",
-    linkedinPic: LinkedinPicture,
-  },
-  {
     name: "Sayanta Sengupta",
     title:
       "National Sports Presenter & Commentator, Worked with Kolkata Knight Riders, Star Sports, East Bengal FC, Sports For All, Times Now.",
@@ -143,11 +135,19 @@ const mentorsData = [
     linkedinPic: LinkedinPicture,
   },
   {
+    name: "Liam Bain",
+    title: "Commentator | Presenter | Content Writer",
+    image: Liam_Bain,
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/liam-bain-682b84195",
+    linkedinPic: LinkedinPicture,
+  },
+  {
     name: "Susan D'silva",
     title: "Ex HR head of Upgrad",
     image: mentor_17,
     linkedin: "LinkedIn",
-    linkedinURL:"https://www.linkedin.com/in/anand-balakrishnan-97332723b/",
+    linkedinURL:"http://linkedin.com/in/susandsilva",
     linkedinPic: LinkedinPicture,
   },
   {

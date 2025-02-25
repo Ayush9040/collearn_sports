@@ -202,7 +202,7 @@ const sliderData = [
         image: ManojB,
       },
       {
-        name: "Vigneshram ",
+        name: "Vigneshram S",
         // course: "Sports Journalism",
         company: "Spoda ",
         role: "Intern",

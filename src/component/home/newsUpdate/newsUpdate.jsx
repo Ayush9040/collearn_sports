@@ -16,7 +16,7 @@ const NewsUpdate = () => {
   };
   const RecentNews = [
     {
-      link: "https://economictimes.indiatimes.com/tech/startups/first-cohort-of-google-for-startups-accelerator-for-indian-women-founders-concludes/articleshow/98482691.cms",
+      link: "https://www.linkedin.com/posts/infosys-springboard_sportsinternship-sportstech-infosysspringboard-activity-7282370518643589120-caiu?utm_source=share&utm_medium=member_desktop",
       img: infosysImg,
       news: "Infosys Springboard, in collaboration with CoLLearn, presents an exciting...",
     },
