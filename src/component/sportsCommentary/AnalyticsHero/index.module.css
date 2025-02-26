@@ -179,7 +179,6 @@
   border-radius: 4px;
   cursor: pointer;
 }
-
 .joinButton {
   width: fit-content;
   height: 48px;
@@ -206,7 +205,6 @@
   background-color: #3a65b2; /* Change the background on hover */
   transform: scale(1.05);
 }
-
 .downloadButton {
   width: 194px;
   /* width: fit-content; */
@@ -228,10 +226,13 @@
   align-items: center;
   justify-content: center; */
 }
+
 .downloadButton:hover {
   background-color: #ffff; /* Change the background on hover */
   transform: scale(1.05);
 }
+
+
 
 @media (min-width: 1300px) and (max-width: 1420px) {
   /* .title{
@@ -876,32 +877,8 @@
   bottom: 0;
 }
 
-@media(max-width: 720px) {
-  .img_wrapper {
-    width: 100%;
-  }
-}
-
-@media(max-width: 720px) {
-  .mentor_desc {
-    position: absolute;
-        width: 228px;
-        background-color: #fff;
-        bottom: 54px;
-        left: 8px;
-        padding: 8px;
-        border: 1px solid rgba(228, 228, 228, 1);
-        border-radius: 8px;
-  }
-
-  .mentor_desc_profile {
-    line-height: 20px;
-  }
-
-  .mentor_logo_page_container{
-    position: absolute;
-        bottom: 139px;
-        width: 129px;
-        right: 12px;
+@media(max-width:1050px) {
+  .features {
+    margin-top: 40px;
   }
 }

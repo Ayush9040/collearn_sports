@@ -4,7 +4,7 @@ import { A11y } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Collearn_Short_Logo } from "../../../images/images";
 import HB_1 from "../../../assets/HB_1.svg";
-import HB_2 from "../../../assets/HB_2.svg";
+import Namooh_Shah from "../../../assets/Namooh_Shah.png";
 import HB_3 from "../../../assets/HB_3.svg";
 import HB_4 from "../../../assets/HB_4.svg";
 import HB_5 from "../../../assets/HB_5.svg";
@@ -53,7 +53,7 @@ const InstructorSwiperContent = [
     backgroundimg: Instructorbackground,
   },
   {
-    name: "Namoo Shah",
+    name: "Namooh Shah",
     img: Namoo_Shah,
     imgwidth: "300px",
     imgheight: "550px",
@@ -140,7 +140,7 @@ const InstructorSwiperContent2 = [
     img: HB_1,
   },
   {
-    img: HB_2,
+    img: Namooh_Shah,
   },
   {
     img: HB_3,

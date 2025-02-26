@@ -8,7 +8,7 @@ import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
 import Roshan_sc from "../../../assets/Roshan_sc.jpg";
 import aakash_em from "../../../../src/assets/aakash_em.jpeg";
-import em_akash from "../../../../src/assets/em_akash.png";
+import em_akash1 from "../../../../src/assets/em_akash1.png";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -123,11 +123,11 @@ const AnalyticsHero1 = () => {
                   alt="Gaurav Sundararaman"
                 />   */}
 
-        <div className={styles.mentorPhoto}>
+        {/* <div className={styles.mentorPhoto}>
           <div className={styles.clippath}></div>
-          <div className={styles.img_wrapper}>
+          <div className={styles.img_wrapper}> */}
             <img
-              src={em_akash}
+              src={em_akash1}
               className="cursor"
               onClick={() => {
                 document
@@ -135,7 +135,7 @@ const AnalyticsHero1 = () => {
                   ?.scrollIntoView({ behavior: "smooth" });
               }}
             />
-          </div>
+          {/* </div>
           <div className={styles.mentor_desc}>
             <p className={styles.mentor_desc_name}>Aakash D K</p>
             <p className={styles.mentor_desc_profile}>
@@ -152,10 +152,10 @@ const AnalyticsHero1 = () => {
                   ?.scrollIntoView({ behavior: "smooth" });
               }}
             />
-          </div>
+          </div> */}
         </div>
-      </div>
-    </div>
+       </div>
+    // </div>
   );
 };
 

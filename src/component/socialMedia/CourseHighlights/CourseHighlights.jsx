@@ -105,7 +105,7 @@ import upponarrow from "../../../assets/uppon_arrow.svg";
 import downarrow from "../../../assets/down_arrow.svg";
 import student_name_sec_2 from "../../../assets/student_name_sec_2.jpg"
 import Anmol_sc from "../../../assets/anmol.png"
-import Neha_1 from '../../../assets/Neha_1.jpg'
+import Neha1 from '../../../assets/Neha1.png'
 
 const AchievementCard = () => {
 
@@ -184,7 +184,7 @@ const AchievementCard = () => {
 
            <div className={styles.imageSection}>
             <img
-              src={Neha_1}
+              src={Neha1}
               alt="Sujay Shetty"
               className={styles.image}
             />

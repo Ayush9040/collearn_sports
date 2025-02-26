@@ -7,7 +7,7 @@ import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
 import Roshan_sc from "../../../assets/Roshan_sc.jpg";
-import RoshanShetty from "../../../assets/RoshanShetty.jpg";
+import RoshanShetty1 from "../../../assets/RoshanShetty1.png";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -41,12 +41,12 @@ const AnalyticsHero1 = () => {
     // }
   };
 
-  const scrollToMentors = () => {
-    const mentorsSection = document.getElementById('mentors-carousel');
-    if (mentorsSection) {
-      mentorsSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  // const scrollToMentors = () => {
+  //   const mentorsSection = document.getElementById('mentors-carousel');
+  //   if (mentorsSection) {
+  //     mentorsSection.scrollIntoView({ behavior: 'smooth' });
+  //   }
+  // };
 
   return (
     <div className={styles.container}>
@@ -128,30 +128,30 @@ const AnalyticsHero1 = () => {
                   alt="Gaurav Sundararaman"
                 />   */}
 
-        <div className={styles.mentorPhoto}>
+        {/* <div className={styles.mentorPhoto}>
           <div className={styles.clippath}></div>
-          <div className={styles.img_wrapper}>
-            <img src={RoshanShetty} className="cursor"     onClick={() => {
+          <div className={styles.img_wrapper}> */}
+            <img src={RoshanShetty1} className="cursor"     onClick={() => {
                 document
                   .getElementById("ourmentors")
                   ?.scrollIntoView({ behavior: "smooth" });
               }} />
           </div>
-          <div className={styles.mentor_desc}>
-            <p className={styles.mentor_desc_name}>Roshan Shetty</p>
-            <p className={styles.mentor_desc_profile}>
+          {/* <div className={styles.mentor_desc}>
+            {/* <p className={styles.mentor_desc_name}>Roshan Shetty</p> */}
+            {/* <p className={styles.mentor_desc_profile}>
             International Sports Commentator & TV Presenter | Founder & Director : Sportytude
               {/* Leading Sports Commentator */}
-            </p>
-          </div>
+            {/* </p> */}
+          {/* </div>
           <div className={styles.mentor_logo_page_container}
            onClick={scrollToMentors}
            style={{ cursor: 'pointer' }} >
             <img src={mentor_logo_2} className="cursor" />
-          </div>
+          </div> */} 
         </div>
-      </div>
-    </div>
+    //   </div>
+    // </div>
   );
 };
 
