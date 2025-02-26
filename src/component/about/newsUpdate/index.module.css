@@ -191,6 +191,7 @@
 .NewsUpdate_Card_News p{
     font-family:var(--font-figtree);
     font-size: 14px;
+    height: 50px;
     font-weight: 400;
     line-height: 20px;
     text-align: justify;
@@ -327,6 +328,7 @@
         font-family: var(--font-figtree);
         font-size: 14px;
         font-weight: 400;
+        height: 40px;
         line-height: 20px;
         text-align: left;
         padding-top: 0px;

@@ -3,7 +3,9 @@ import { useState } from "react";
 import styles from "./index.module.css";
 import LeftArrow from "../../../assets/left_arrow.svg";
 import RightArrow from "../../../assets/right_arrow.svg";
-
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 import ANavatejaReddy from "../../../assets/ANavatejaReddy_Linkedin.png";
 import GauravShinkar from "../../../assets/GauravShinkar_Linkedin.png";
 import OkechukwuJamal from "../../../assets/OmkarGaonkar_Linkedin.png";

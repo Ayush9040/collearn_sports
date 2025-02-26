@@ -367,7 +367,7 @@
   margin: 20px 0px 16px 0px;
   text-align: justify;
 }
- 
+
 @media (min-width:1280px) and (max-width: 1380px){
   .cards {
     gap:16px;

@@ -10,8 +10,7 @@
   min-height: 418px;
   text-align: center;
   align-items: center;
-  /* background: #eeece3; */
-  background-color: #FFFFFF;
+  background: #FFFFFF;
   padding: 80px 30px;
   display: flex;
     flex-direction: column;
@@ -31,80 +30,102 @@
 }
 
 .hero_description {
+  width: 55%;
   font-family: var(--font-figtree);
-  font-size: 18px;
+  font-size: var(--font-bodytext);
   font-weight: 400;
   line-height: 32px;
   text-align: center;
-  margin: 20px auto;
-  width: 58%;
   opacity: 1;
-  /* margin-bottom: 48px; */
+  /* margin-bottom: 28px; */
 }
 
 .hero_buttons {
-  /* margin-top: 32px; */
   display: flex;
-  gap: 32px;
-  /* display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 16px;
-  margin: 20px auto; */
+  margin: 20px auto;
 }
 
-.btn_primary,
-.btn_secondary {
+.btn_primary, .btn_secondary{
   width: fit-content;
-  padding: 8px 24px;
+  padding: 8px 24px 8px 24px;
   border-radius: 4px;
   font-weight: 400;
   border: none;
   outline: none;
   cursor: pointer;
-  font-family: var(--font-figtree);
+}
+/* Primary button styles */
+.hero_content1 .btn_primary {
+  background-color: var(--Sapphire-Blue);
+  color: var(--White);
+  font-family:var(--font-figtree);
   font-size: 16px;
+  font-weight: 700;
   line-height: 32px;
   text-align: left;
 }
 
-.btn_primary {
-  /* background-color: var(--Sapphire-Blue);
-  color: var(--White);
-  font-family:var(--font-figtree);
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 32px;
-  text-align: left; */
-  background-color: var(--Sapphire-Blue);
-  color: var(--White);
-  font-weight: 700;
-}
-
-.btn_primary:hover {
+.hero_content1 .btn_primary:hover {
   background-color: #3a65b2; /* Change the background on hover */
   transform: scale(1.05); /* Slightly scale the button */
 }
 
-.btn_secondary {
-  /* color: var(--Sapphire-Blue);
+/* Secondary button styles */
+.hero_content1 .btn_secondary {
+  color: var(--Sapphire-Blue);
   border: 1px solid var(--Sapphire-Blue);
-  background-color: var(--White);
+  background-color:  var(--White);
   font-family:var(--font-figtree);
   font-size: 16px;
   font-weight: 600;
   line-height: 32px;
-  text-align: left; */
-  color: var(--Sapphire-Blue);
-  border: 1px solid var(--Sapphire-Blue);
-  background-color: var(--White);
-  font-weight: 600;
+  text-align: left;
 }
 
-.btn_secondary:hover {
-  background-color: #ffff; /* Change the background on hover */
+.hero_content1 .btn_secondary:hover {
+  background-color:var(--White); /* Change the background on hover */
 transform: scale(1.05); /* Slightly scale the button */
 }
+
+
+/* .btn_primary,
+.btn_secondary {
+  font-family: var(--font-figtree);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+} */
+
+/* .btn_primary {
+  border: 1px solid #1473c3;
+  background-color: transparent;
+  color: #1266ab; */
+  /* background-color: rgba(18, 102, 171, 1); */
+  /* background-color: #1266ab;
+  color: #FFFFFF;
+} */
+/* 
+.btn_primary:hover {
+  background-color: transparent;
+  color: #1266ab;
+} */
+
+/* .btn_secondary {
+  background-color: transparent;
+  color: #1473c3;
+  border: 1px solid #1473c3;
+} */
+
+/* .btn_secondary:hover {
+  background-color: #1266ab;
+  color: #fff;
+} */
 
 /* Responsive Media Queries */
 

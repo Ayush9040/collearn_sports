@@ -219,14 +219,14 @@ const NewsUpdate=()=>{
     };
     
     // Style for limiting text to 2 lines with ellipsis
-    const twoLineTextStyle = {
-        display: '-webkit-box',
-        WebkitLineClamp: 2,
-        WebkitBoxOrient: 'vertical',
-        overflow: 'hidden',
-        textOverflow: 'ellipsis',
-        margin: 0
-    };
+    // const twoLineTextStyle = {
+    //     display: '-webkit-box',
+    //     WebkitLineClamp: 2,
+    //     WebkitBoxOrient: 'vertical',
+    //     overflow: 'hidden',
+    //     textOverflow: 'ellipsis',
+    //     margin: 0
+    // };
     
     // Reordered news data with links
     const RecentNews=[
@@ -361,7 +361,7 @@ const NewsUpdate=()=>{
                         </div>
                         <div className={style.NewsUpdate_Card_News} >
                             <a href={data.link} target="_blank" rel="noopener noreferrer" style={linkStyle}>
-                                <p style={twoLineTextStyle}>{data.news}</p>
+                                <p >{data.news}</p>
                             </a>
                         </div>
                     </div>
@@ -378,7 +378,7 @@ const NewsUpdate=()=>{
                         </div>
                         <div className={style.NewsUpdate_Card_News} >
                             <a href={data.link} target="_blank" rel="noopener noreferrer" style={linkStyle}>
-                                <p style={twoLineTextStyle}>{data.news}</p>
+                                <p >{data.news}</p>
                             </a>
                         </div>
                     </div>
@@ -397,7 +397,7 @@ const NewsUpdate=()=>{
                                 </div>
                                 <div className={style.NewsUpdate_Card_News} >
                                     <a href={data.link} target="_blank" rel="noopener noreferrer" style={linkStyle}>
-                                        <p style={twoLineTextStyle}>{data.news}</p>
+                                        <p >{data.news}</p>
                                     </a>
                                 </div>
                             </div>
@@ -414,7 +414,7 @@ const NewsUpdate=()=>{
                                 </div>
                                 <div className={style.NewsUpdate_Card_News} >
                                     <a href={data.link} target="_blank" rel="noopener noreferrer" style={linkStyle}>
-                                        <p style={twoLineTextStyle}>{data.news}</p>
+                                        <p >{data.news}</p>
                                     </a>
                                 </div>
                             </div>
@@ -431,7 +431,7 @@ const NewsUpdate=()=>{
                                 </div>
                                 <div className={style.NewsUpdate_Card_News} >
                                     <a href={data.link} target="_blank" rel="noopener noreferrer" style={linkStyle}>
-                                        <p style={twoLineTextStyle}>{data.news}</p>
+                                        <p >{data.news}</p>
                                     </a>
                                 </div>
                             </div>
