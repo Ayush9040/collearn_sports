@@ -1,6 +1,6 @@
 .container {
   width: 100%;
-  min-height: 600px; /* Reduced from 800px */
+  min-height: 500px; /* Reduced from 800px */
   padding: 60px 80px; /* Reduced padding */
   background: #ffffff;
   overflow-y: hidden;
@@ -142,7 +142,7 @@ ul li::marker {
 .image {
   width: 513px;
   height: 513px;
-   margin-top: 140px; 
+   margin-top: 0px; 
   margin-left: 38px;
   /* margin-top: 30px; */
     height: 100%;

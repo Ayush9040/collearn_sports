@@ -279,3 +279,10 @@
         width: 90%;
     }
 }
+
+@media(max-width: 840px) {
+    .mission, .vision, .core_vision {
+        width: 90%; 
+        text-align: left;
+}
+}
