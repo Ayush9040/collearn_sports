@@ -4,7 +4,7 @@ import GuidedLearning from "../../component/cricketCoaching/GuidedLearning/Guide
 import CertificateSection from "../../component/cricketCoaching/certificate/CertificateSection"
 import Content1 from "../../component/cricketCoaching/content/content"
 import HeroSection1 from "../../component/cricketCoaching/Herosection/HeroSection"
-import LiveSessions1 from "../../component/cricketCoaching/LiveSection/LiveSection"
+//import LiveSessions1 from "../../component/cricketCoaching/LiveSection/LiveSection"
 
 import AnalyticsHero1 from "../../component/cricketCoaching/AnalyticsHero/AnalyticsHero"
 import TestimonialsCarousel2 from "../../component/cricketCoaching/Testimonial/TestimonialCarousal"

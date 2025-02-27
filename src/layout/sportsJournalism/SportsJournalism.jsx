@@ -5,7 +5,7 @@ import GuidedLearning from "../../component/sportsjournalism/GuidedLearning/Guid
 import CertificateSection from "../../component/sportsjournalism/certificate/CertificateSection";
 import Content1 from "../../component/sportsjournalism/content/content";
 import HeroSection1 from "../../component/sportsjournalism/Herosection/HeroSection";
-import LiveSessions1 from "../../component/sportsjournalism/LiveSection/LiveSection";
+// import LiveSessions1 from "../../component/sportsjournalism/LiveSection/LiveSection";
 import AnalyticsHero1 from "../../component/sportsjournalism/AnalyticsHero/AnalyticsHero";
 import TestimonialsCarousel2 from "../../component/sportsjournalism/Testimonial/TestimonialCarousal";
 import FAQAccordion1 from "../../component/sportsjournalism/FAQ/FaqAccordian";
@@ -30,7 +30,7 @@ const SportsJournalism = () => {
       {/* <AluminiSlider1/>  */}
       <Content1 />
       <Curriculum />
-      <LiveSessions1 />
+      {/* <LiveSessions1 /> */}
       <GuidedLearning />
       <NeedMoreHelp1 />
       <div id="ourmentors">

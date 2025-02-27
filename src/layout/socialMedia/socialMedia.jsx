@@ -5,7 +5,7 @@ import GuidedLearning from "../../component/socialMedia/GuidedLearning/GuidedLea
 import CertificateSection from "../../component/socialMedia/certificate/CertificateSection"
 import Content1 from "../../component/socialMedia/content/content"
 import HeroSection1 from "../../component/socialMedia/Herosection/HeroSection"
-import LiveSessions1 from "../../component/socialMedia/LiveSection/LiveSection"
+// import LiveSessions1 from "../../component/socialMedia/LiveSection/LiveSection"
 import AnalyticsHero1 from "../../component/socialMedia/AnalyticsHero/AnalyticsHero"
 import TestimonialsCarousel2 from "../../component/socialMedia/Testimonial/TestimonialCarousal"
 import FAQAccordion1 from "../../component/socialMedia/FAQ/FaqAccordian"
@@ -34,7 +34,7 @@ const Media = () => {
    <WhereAreTheyNow /> 
    <Content1/>
      <Curriculum/>
-   <LiveSessions1/>
+   {/* <LiveSessions1/> */}
     <GuidedLearning/>
     <NeedMoreHelp1/>
     <div id="ourmentors">

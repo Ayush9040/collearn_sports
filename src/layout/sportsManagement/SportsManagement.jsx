@@ -5,7 +5,7 @@ import GuidedLearning from "../../component/sportsManagement/GuidedLearning/Guid
 import CertificateSection from "../../component/sportsManagement/certificate/CertificateSection"
 import Content1 from "../../component/sportsManagement/content/content"
 import HeroSection1 from "../../component/sportsManagement/Herosection/HeroSection"
-import LiveSessions1 from "../../component/sportsManagement/LiveSection/LiveSection"
+// import LiveSessions1 from "../../component/sportsManagement/LiveSection/LiveSection"
 import AnalyticsHero1 from "../../component/sportsManagement/AnalyticsHero/AnalyticsHero"
 import TestimonialsCarousel2 from "../../component/sportsManagement/Testimonial/TestimonialCarousal"
 import FAQAccordion1 from "../../component/sportsManagement/FAQ/FaqAccordian"
@@ -36,7 +36,7 @@ const SportsManagement = () => {
    {/* <AluminiSlider1/>  */}
    <Content1/>
      <Curriculum/>
-   <LiveSessions1/>
+   {/* <LiveSessions1/> */}
     <GuidedLearning/>
     <NeedMoreHelp1/>
     <div id="ourmentors">

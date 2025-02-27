@@ -1,6 +1,8 @@
 .container1 {
   width: 100%;
+  /* padding: 124px 80px; */
   padding: 124px 80px;
+    padding-bottom: 30px !important;
  }
  .subtitle{
   width: fit-content;

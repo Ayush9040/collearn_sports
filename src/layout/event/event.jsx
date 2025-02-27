@@ -5,7 +5,7 @@ import GuidedLearning from "../../component/event/GuidedLearning/GuidedLearning"
 import CertificateSection from "../../component/event/certificate/CertificateSection";
 import Content1 from "../../component/event/content/content";
 import HeroSection1 from "../../component/event/Herosection/HeroSection";
-import LiveSessions1 from "../../component/event/LiveSection/LiveSection";
+//import LiveSessions1 from "../../component/event/LiveSection/LiveSection";
 import AnalyticsHero1 from "../../component/event/AnalyticsHero/AnalyticsHero";
 import TestimonialsCarousel2 from "../../component/event/Testimonial/TestimonialCarousal";
 import FAQAccordion1 from "../../component/event/FAQ/FaqAccordian";
@@ -30,7 +30,7 @@ const Event = () => {
       <WhereAreTheyNow />
       <Content1 />
       <Curriculum />
-      <LiveSessions1 />
+      {/* <LiveSessions1 /> */}
       <GuidedLearning />
       <NeedMoreHelp1 />
       <div id="ourmentors">

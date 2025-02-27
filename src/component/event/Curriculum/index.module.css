@@ -1,25 +1,26 @@
 .container1 {
   width: 100%;
+  /* padding: 124px 80px; */
   padding: 124px 80px;
- }
- .subtitle{
+  padding-bottom: 30px !important;
+}
+.subtitle {
   width: fit-content;
   font-family: var(--font-urbanist);
   font-size: 20px;
   font-weight: 400;
   line-height: 28px;
   text-align: left;
-
- }
- .title {
-  font-family:var(--font-urbanist);
+}
+.title {
+  font-family: var(--font-urbanist);
   font-size: 40px;
   font-weight: 700;
   line-height: 50px;
   text-align: left;
-   width: fit-content;
- }
-.header_container{
+  width: fit-content;
+}
+.header_container {
   display: flex;
   align-items: center;
   width: 100%;
@@ -39,62 +40,63 @@
   cursor: pointer;
   background-color: var(--White);
 }
-.downloadbutton:hover{
+.downloadbutton:hover {
   background-color: #ffff; /* Change the background on hover */
   transform: scale(1.05);
 }
 
-.boxcontainer,.fullboxcontainer {
+.boxcontainer,
+.fullboxcontainer {
   width: 100%;
   display: flex;
-  flex-direction:row;
+  flex-direction: row;
   gap: 59px;
   margin-top: 40px;
   border-radius: 12px;
-  border: 1px ;
-  background:rgba(247, 249, 250, 1);
+  border: 1px;
+  background: rgba(247, 249, 250, 1);
   border: 1px solid rgba(228, 228, 228, 1);
   padding: 36px 48px;
 }
-.fullboxcontainer{
+.fullboxcontainer {
   height: fit-content;
 }
 .sessionTitle {
-  width:fit-content;
+  width: fit-content;
   color: #02347d;
-  font-family:var(--font-figtree);
+  font-family: var(--font-figtree);
   font-size: 18px;
   font-weight: 600;
   line-height: 32px;
   text-align: left;
 }
 
-.list{
+.list {
   width: 300px;
-  font-family:var(--font-figtree);
+  font-family: var(--font-figtree);
   font-size: 16px;
   font-weight: 400;
   line-height: 28px;
   text-align: left;
 }
 
- .session1{
+.session1 {
   display: flex;
   flex-direction: column;
   flex-wrap: wrap;
   height: 268px;
   height: 322px;
   column-gap: 39px;
- }
-  .session4{
-   margin-left: 0px;
- } 
+}
+.session4 {
+  margin-left: 0px;
+}
 
-.newcolrepo{
+.newcolrepo {
   display: none;
 }
-.readmore{
-  font-family:var(--font-figtree);
+.readmore {
+  font-family: var(--font-figtree);
   font-size: 14px;
   font-weight: 400;
   line-height: 32px;
@@ -103,103 +105,101 @@
 }
 
 @media (min-width: 1350px) and (max-width: 1390px) {
-  .session1{
-      column-gap: 0px;
+  .session1 {
+    column-gap: 0px;
   }
-  .session4{
+  .session4 {
     margin-left: 5px;
   }
-  
 }
 /* 
 @media (max-width:1280px) { */
-@media (max-width:1355px) {
-  .boxcontainer{
+@media (max-width: 1355px) {
+  .boxcontainer {
     flex-direction: column;
     gap: 0px;
     height: 364px;
-    overflow:hidden;
+    overflow: hidden;
     position: relative;
   }
-  .fullboxcontainer{
+  .fullboxcontainer {
     flex-direction: column;
     gap: 0px;
     padding: 18px;
     overflow: scroll;
     position: relative;
-    padding-bottom:50px;
+    padding-bottom: 50px;
   }
-  .fullboxcontainer::-webkit-scrollbar{
+  .fullboxcontainer::-webkit-scrollbar {
     display: none;
   }
-  .session1{
+  .session1 {
     height: fit-content;
     flex-wrap: nowrap;
   }
- 
-  .colrepo{
+
+  .colrepo {
     display: none;
   }
-  .newcolrepo{
-    display:list-item;
+  .newcolrepo {
+    display: list-item;
   }
-  .readmore{
+  .readmore {
     align-items: center;
     position: absolute;
     left: 25;
     bottom: 0;
-    width:100%;
-    height:50px;
+    width: 100%;
+    height: 50px;
     background: #f7f9fa;
-   
+
     display: flex;
     gap: 8px;
     align-items: center;
-    color: #02347D;
-    border:none;
+    color: #02347d;
+    border: none;
     outline: none;
-
   }
-  .readmore span{
+  .readmore span {
     font-size: 16px;
     padding-top: 4px;
   }
 }
 
-@media (max-width:800px) {
-  .container1{
+@media (max-width: 800px) {
+  .container1 {
     padding: 56px 25px;
   }
-  .boxcontainer{
+  .boxcontainer {
     padding: 18px;
   }
-  .downloadbutton{
+  .downloadbutton {
     display: none;
   }
-  .list{
+  .list {
     width: 90%;
   }
 }
-@media (max-width:600px) {
-  .sessionTitle{
+@media (max-width: 600px) {
+  .sessionTitle {
     font-size: 30px;
     font-weight: 700;
     line-height: 42px;
-    text-align: left;    
+    text-align: left;
   }
-  .subtitle{
+  .subtitle {
     font-size: 16px;
     font-weight: 400;
     line-height: 24px;
     text-align: left;
   }
-  .sessionTitle{
+  .sessionTitle {
     font-size: 16px;
     font-weight: 600;
     line-height: 28px;
     text-align: left;
   }
-  .list{
+  .list {
     font-size: 14px;
     font-weight: 400;
     line-height: 26px;
@@ -207,14 +207,12 @@
   }
 }
 
-@media (min-width:320px) and (max-width:400px) { 
-
-  .title{
+@media (min-width: 320px) and (max-width: 400px) {
+  .title {
     font-size: 28px;
     font-weight: 700;
     line-height: 38px;
     text-align: left;
     margin-top: 8px;
   }
-
 }

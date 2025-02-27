@@ -4,7 +4,7 @@ import GuidedLearning from "../../component/course/GuidedLearning/GuidedLearning
 import CertificateSection from "../../component/course/certificate/CertificateSection"
 import Content1 from "../../component/course/content/content"
 import HeroSection1 from "../../component/course/Herosection/HeroSection"
-import LiveSessions1 from "../../component/course/LiveSection/LiveSection"
+// import LiveSessions1 from "../../component/course/LiveSection/LiveSection"
 
 import AnalyticsHero1 from "../../component/course/AnalyticsHero/AnalyticsHero"
 import TestimonialsCarousel2 from "../../component/course/Testimonial/TestimonialCarousal"
@@ -34,7 +34,7 @@ const CourseLayout = () => {
    <WhereAreTheyNow />
    <Content1/>
      <Curriculum/>
-   <LiveSessions1/>
+   {/* <LiveSessions1/> */}
     <GuidedLearning/>
     <NeedMoreHelp1/>
     <div id="ourmentors">

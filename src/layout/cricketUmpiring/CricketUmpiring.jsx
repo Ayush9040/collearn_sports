@@ -5,7 +5,7 @@ import GuidedLearning from "../../component/cricketUmpiring/GuidedLearning/Guide
 import CertificateSection from "../../component/cricketUmpiring/certificate/CertificateSection"
 import Content1 from "../../component/cricketUmpiring/content/content"
 import HeroSection1 from "../../component/cricketUmpiring/Herosection/HeroSection"
-import LiveSessions1 from "../../component/cricketUmpiring/LiveSection/LiveSection"
+// import LiveSessions1 from "../../component/cricketUmpiring/LiveSection/LiveSection"
 import AnalyticsHero1 from "../../component/cricketUmpiring/AnalyticsHero/AnalyticsHero"
 import TestimonialsCarousel2 from "../../component/cricketUmpiring/Testimonial/TestimonialCarousal"
 import FAQAccordion1 from "../../component/cricketUmpiring/FAQ/FaqAccordian"
@@ -34,7 +34,7 @@ const CricketUmpiring = () => {
    {/* <AluminiSlider1/>  */}
    <Content1/>
      <Curriculum/>
-   <LiveSessions1/>
+   {/* <LiveSessions1/> */}
     <GuidedLearning/>
     <NeedMoreHelp1/>
     <div id="ourmentors">

@@ -15,6 +15,8 @@ import Partners from "../../component/sportsCommentary/Partners/partners"
 // import AluminiSlider1 from "../../component/sportsCommentary/Alumini/AluminiSlider"
 // import MentorsCarousel from "../../component/sportsCommentary/mentors/MentorsCarousel"
 // import WhereAreTheyNow from "../../component/sportsCommentary/WhereAreTheyNow/WhereAreTheyNow"
+
+
 import { useEffect } from "react"
 
 
@@ -25,7 +27,7 @@ import GuidedLearning from "../../component/sportsCommentary/GuidedLearning/Guid
 import CertificateSection from "../../component/sportsCommentary/certificate/CertificateSection";
 import Content1 from "../../component/sportsCommentary/content/content";
 import HeroSection1 from "../../component/sportsCommentary/Herosection/HeroSection";
-import LiveSessions1 from "../../component/sportsCommentary/LiveSection/LiveSection";
+// import LiveSessions1 from "../../component/sportsCommentary/LiveSection/LiveSection";
 import AnalyticsHero1 from "../../component/sportsCommentary/AnalyticsHero/AnalyticsHero";
 import TestimonialsCarousel2 from "../../component/sportsCommentary/Testimonial/TestimonialCarousal";
 import FAQAccordion1 from "../../component/sportsCommentary/FAQ/FaqAccordian";
@@ -50,7 +52,7 @@ const SportsCommentary = () => {
       <WhereAreTheyNow />
       <Content1 />
       <Curriculum />
-      <LiveSessions1 />
+      {/* <LiveSessions1 /> */}
       <GuidedLearning />
       <NeedMoreHelp1 />
       <div id="ourmentors">
