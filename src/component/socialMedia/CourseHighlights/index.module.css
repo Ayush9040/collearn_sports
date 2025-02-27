@@ -173,7 +173,7 @@ ul li::marker {
   .image {
     width: 521px;
     height: 521px;
-    margin-top: 153px;
+    margin-top: 0;
     margin-left: 39px;
   }
 }
@@ -182,7 +182,7 @@ ul li::marker {
   .image {
     width: 421px;
     height: 421px;
-    margin-top: 153px;
+    margin-top: 0;
     margin-left: 39px;
   }
   .stats{
@@ -203,7 +203,7 @@ ul li::marker {
   .image {
     width: 350px;
     height: 350px;
-    margin-top: 153px;
+    margin-top: 0;
     margin-left: 39px;
   }
   .stats{

@@ -8,7 +8,7 @@ import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
 import Roshan_sc from "../../../assets/Roshan_sc.jpg";
 import aakash_em from "../../../../src/assets/aakash_em.jpeg";
-import em_akash1 from "../../../../src/assets/em_akash1.svg";
+import em_akash1 from "../../../../src/assets/em_akash1.png";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -128,7 +128,8 @@ const AnalyticsHero1 = () => {
           <div className={styles.img_wrapper}> */}
             <img
               src={em_akash1}
-              className="cursor"
+              // className="cursor"
+              className={`${styles.mentorImage} cursor`}
               onClick={() => {
                 document
                   .getElementById("ourmentors")

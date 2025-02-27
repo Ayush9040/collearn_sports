@@ -131,7 +131,10 @@ const AnalyticsHero1 = () => {
         {/* <div className={styles.mentorPhoto}>
           <div className={styles.clippath}></div>
           <div className={styles.img_wrapper}> */}
-            <img src={RoshanShetty1} className="cursor"     onClick={() => {
+            <img src={RoshanShetty1} 
+            // className="cursor"   
+            className={`${styles.mentorImage} cursor`}  
+            onClick={() => {
                 document
                   .getElementById("ourmentors")
                   ?.scrollIntoView({ behavior: "smooth" });
