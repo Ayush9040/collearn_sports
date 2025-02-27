@@ -46,7 +46,23 @@
   <body>
     <!-- React mount point -->
     <div id="root"></div>
-
+    
+    <script async>
+      (function(w,d,s,c,r,a,m){
+        w['KiwiObject']=r;
+        w[r]=w[r] || function () {
+          (w[r].q=w[r].q||[]).push(arguments)};
+        w[r].l=1*new Date();
+          a=d.createElement(s);
+          m=d.getElementsByTagName(s)[0];
+        a.async=1;
+        a.src=c;
+        m.parentNode.insertBefore(a,m)
+      })(window,document,'script',"https://app.interakt.ai/kiwi-sdk/kiwi-sdk-17-prod-min.js?v="+ new Date().getTime(),'kiwi');
+      window.addEventListener("load",function () {
+        kiwi.init('', 'QS44jR4kNsokJ6rK36vGO13W5zbUQoNg', {});
+      });
+    </script>
     <!-- <div id="npf_wgts" class="npf_wgts" data-height="460px" data-w="fa8d07853144ca84bf26c589c41b9a9f"></div> -->
 
     <!-- Enquiry Button -->

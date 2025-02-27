@@ -103,7 +103,7 @@ import styles from "./index.module.css"; // Import the CSS module
 import SujayShetty from "../../../assets/SujayShetty.png";
 import upponarrow from "../../../assets/uppon_arrow.svg";
 import downarrow from "../../../assets/down_arrow.svg";
-import  Junaid_Ahmed1 from "../../../assets/Junaid_Ahmed1.png" 
+import  Junaid_Ahmed1 from "../../../assets/Junaid_Ahmed1.svg" 
 import student_name_sec_2 from "../../../assets/student_name_sec_2.jpg"
 
 const AchievementCard = () => {

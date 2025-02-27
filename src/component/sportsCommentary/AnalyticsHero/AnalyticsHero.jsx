@@ -7,7 +7,7 @@ import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
 import Roshan_sc from "../../../assets/Roshan_sc.jpg";
-import RoshanShetty1 from "../../../assets/RoshanShetty1.png";
+import RoshanShetty1 from "../../../assets/RoshanShetty1.svg";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {

@@ -105,7 +105,7 @@ import upponarrow from "../../../assets/uppon_arrow.svg";
 import downarrow from "../../../assets/down_arrow.svg";
 import student_name_sec_2 from "../../../assets/student_name_sec_2.jpg"
 import Anmol_sc from "../../../assets/anmol.png"
-import Neha1 from '../../../assets/Neha1.png'
+import Neha1 from '../../../assets/Neha1.svg'
 
 const AchievementCard = () => {
 

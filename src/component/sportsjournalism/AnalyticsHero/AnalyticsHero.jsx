@@ -6,7 +6,7 @@ import nsdc from "../../../assets/nsdc_imagine future.svg";
 import AnalyticMentor from "../../../assets/AnalyticMentor_1.png";
 import { Sayanta_Sengupta } from "../../../images/images";
 import mentor_logo_2 from "../../../assets/mentor_logo_2.png";
-import mentor_b_2 from "../../../assets/mentor_b_2.svg";
+import mentorb2 from "../../../assets/mentorb2.svg";
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -118,7 +118,7 @@ const AnalyticsHero1 = () => {
           onClick={() => {
             document.getElementById("ourmentors")?.scrollIntoView({ behavior: "smooth" });
           }}
-          src={mentor_b_2}
+          src={mentorb2}
           alt="Gaurav Sundararaman"
         />{" "}
 

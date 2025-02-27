@@ -106,7 +106,7 @@ import downarrow from "../../../assets/down_arrow.svg";
 import student_name_sec_2 from "../../../assets/student_name_sec_2.jpg"
 import Erfanulla_Sayed_4 from "../../../assets/Erfanulla_Sayed_4.jpeg"
 import Deep from '../../../assets/Deep.png'
-import SM_New_Deep from '../../../assets/SM_New_Deep.png'
+import SM_New_Deep from '../../../assets/SM_New_Deep.svg'
 
 const AchievementCard = () => {
 
