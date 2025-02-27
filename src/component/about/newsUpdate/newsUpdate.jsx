@@ -198,7 +198,7 @@ import about13 from '../../../assets/about13.svg'
 import about14 from '../../../assets/about14.svg'
 import about15 from '../../../assets/about15.svg'
 import about16 from '../../../assets/about16.png'
-import about17 from '../../../assets/about17.png'
+import about171 from '../../../assets/about171.png'
 import about18 from '../../../assets/about18.png'
 import about20 from '../../../assets/about20.jpg'
 
@@ -269,7 +269,7 @@ const NewsUpdate=()=>{
             link: 'https://cricketgraph.com/collearn-fosters-a-partnership-with-australias-officiating-collective/'
         },
         {
-            img: about17,
+            img: about171,
             news: 'Google concludes first cohort of Indian women founder accelerator',
             link: 'https://yourstory.com/2023/03/google-announces-first-cohort-women-founders-india'
         },

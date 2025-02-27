@@ -322,7 +322,9 @@
         text-align: left;    
     }
     .NewsUpdate_Card,.NewsUpdate_Card_Pic,.NewsUpdate_Card_Pic img,.NewsUpdate_Card_News{
-        width: 190px;
+        /* width: 190px; */
+        /* width: 220px; */
+        /* height: 200px; */
     }
     .NewsUpdate_Card p{
         font-family: var(--font-figtree);
@@ -332,6 +334,7 @@
         line-height: 20px;
         text-align: left;
         padding-top: 0px;
+        margin-bottom: 15px;
     }
     .NewsUpdate_Cards{
         gap: 16px;
