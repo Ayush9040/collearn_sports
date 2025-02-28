@@ -110,6 +110,15 @@ import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 
 const mentorsData = [
   {
+    name: "Sayanta Sengupta",
+    title:
+      "National Sports Presenter & Commentator, Worked with Kolkata Knight Riders, Star Sports, East Bengal FC, Sports For All, Times Now.",
+    image: mentor_15,
+    linkedin: "LinkedIn",
+    linkedinURL:"http://linkedin.com/in/sayanta-sengupta-0970791b1",
+    linkedinPic: LinkedinPicture,
+  },
+  {
     name: "Vaswar Gosh",
     title: "IFTWC, SportsCast India, All India Federation",
     image: Vaswar_1, // Replace with actual image path
@@ -123,15 +132,6 @@ const mentorsData = [
     image: Debayan_1,
     linkedin: "LinkedIn",
     linkedinURL:"http://linkedin.com/in/debayan-sen-2027532",
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Sayanta Sengupta",
-    title:
-      "National Sports Presenter & Commentator, Worked with Kolkata Knight Riders, Star Sports, East Bengal FC, Sports For All, Times Now.",
-    image: mentor_15,
-    linkedin: "LinkedIn",
-    linkedinURL:"http://linkedin.com/in/sayanta-sengupta-0970791b1",
     linkedinPic: LinkedinPicture,
   },
   {

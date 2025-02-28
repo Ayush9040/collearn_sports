@@ -278,7 +278,7 @@ const testimonials = [
       "Thank you CoLLearn sriharsha kuchimanchi for getting opportunity to learn more about cricket umpiring.Let's start dreaming to catch our passion",
     linkedin: "LinkedIn",
     linkedinURL:
-      "https://www.linkedin.com/in/remesh-krishnan-b2700716/",
+      "https://www.linkedin.com/in/remesh-radha-krishnan-b2700716/",
     profilePic: Ramesh,
     linkedinPic: LinkedinPicture,
   },
