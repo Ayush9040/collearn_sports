@@ -287,7 +287,8 @@ const NewsUpdate=()=>{
             link: 'https://www.entrepreneur.com/en-in/news-and-trends/google-to-empower-20-women-founded-startups/436535'
         },
         {
-            img: about16,
+            // img: about16,
+            img: about12,
             news: 'First cohort of Google for Startups Accelerator for Indian female founders concludes',
             link: 'https://economictimes.indiatimes.com/tech/startups/first-cohort-of-google-for-startups-accelerator-for-indian-women-founders-concludes/articleshow/98482691.cms?from=mdr'
         },
@@ -298,36 +299,36 @@ const NewsUpdate=()=>{
         },
     ]
 
-    const RecentNews4=[
-        {
-            img: about9,
-            news: 'Google India announces the first 20 women-led startups for its incubator',
-            // link: '#'
-        },
-        {
-            img: about13,
-            news: 'Google wraps up first batch of accelerator program for female entrepreneurs',
-            // link: '#'
-        },
-        {
-            img: about12,
-            news: 'Meet The 20 Indian Startups In Google\'s Accelerator For Women-Led Startups',
-            // link: '#'
-        },
-        {
-            img: about14,
-            news: 'Ed-Tech Platform CoLLearn Joins Hand with Officiating Collective',
-            // link: '#'
-        },
-    ]
+    // const RecentNews4=[
+    //     {
+    //         img: about9,
+    //         news: 'Google India announces the first 20 women-led startups for its incubator',
+    //         // link: '#'
+    //     },
+    //     {
+    //         img: about13,
+    //         news: 'Google wraps up first batch of accelerator program for female entrepreneurs',
+    //         // link: '#'
+    //     },
+    //     {
+    //         img: about12,
+    //         news: 'Meet The 20 Indian Startups In Google\'s Accelerator For Women-Led Startups',
+    //         // link: '#'
+    //     },
+    //     {
+    //         img: about14,
+    //         news: 'Ed-Tech Platform CoLLearn Joins Hand with Officiating Collective',
+    //         // link: '#'
+    //     },
+    // ]
     
-    const RecentNews5=[
-        {
-            img: about15,
-            news: 'CoLLearn partners with Officiating Collective',
-            // link: '#'
-        },
-    ]
+    // const RecentNews5=[
+    //     {
+    //         img: about15,
+    //         news: 'CoLLearn partners with Officiating Collective',
+    //         // link: '#'
+    //     },
+    // ]
 
     const handleOpenMore = () => {
         setOpenMore((prevState) => !prevState);
@@ -405,7 +406,7 @@ const NewsUpdate=()=>{
                     </div>
                 </div>
 
-                <div className={style.NewsUpdate_Cards_parent}>
+                {/* <div className={style.NewsUpdate_Cards_parent}>
                     <div className={style.NewsUpdate_Cards}>
                         {RecentNews4.map((data, index) => ( 
                             <div className={style.NewsUpdate_Card} key={index}> 
@@ -420,9 +421,9 @@ const NewsUpdate=()=>{
                             </div>
                         ))}
                     </div>
-                </div>
+                </div> */}
         
-                <div className={style.NewsUpdate_Cards_parent}>
+                {/* <div className={style.NewsUpdate_Cards_parent}>
                     <div className={style.NewsUpdate_Cards}>
                         {RecentNews5.map((data, index) => ( 
                             <div className={style.NewsUpdate_Card} key={index}> 
@@ -437,7 +438,7 @@ const NewsUpdate=()=>{
                             </div>
                         ))}
                     </div>
-                </div>
+                </div> */}
             </>
         )}
 
