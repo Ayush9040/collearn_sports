@@ -43,6 +43,7 @@ import NeeravWadhwani from "../../../assets/coachingWTN/Neerav Wadhwani.jpg";
 import NeeravWadhwaniLogo from "../../../assets/coachingWTN/Squashworldcup.png";
 import logo_SM_WTN from '../../../assets/logo_SM_WTN.png'
 import AllenJames from "../../../assets/coachingWTN/Allen James.jpg";
+import hca_logo from '../../../assets/hca_logo.png'
 import AllenJamesLogo from "../../../assets/coachingWTN/IDCA.png";
 
 import { A11y } from "swiper/modules";
@@ -139,7 +140,7 @@ const sliderData = [
     // course: "Sports Event Management Course",
     company: "Hyderabad Cricket Association",
     role: "Performance Analyst",
-    logo: KrishnaLogo,
+    logo: hca_logo,
     image: Krishna,
   },
   {

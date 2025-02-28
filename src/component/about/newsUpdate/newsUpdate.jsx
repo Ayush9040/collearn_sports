@@ -201,6 +201,7 @@ import about16 from '../../../assets/about16.png'
 import about171 from '../../../assets/about171.png'
 import about18 from '../../../assets/about18.png'
 import about20 from '../../../assets/about20.jpg'
+import DIPP_certificate from '../../../assets/DIPP_certificate.png'
 
 const NewsUpdate=()=>{
     const [openMore, setOpenMore] = useState(false);
@@ -348,7 +349,7 @@ const NewsUpdate=()=>{
                 </div>
 
                 <div className={style.certificate_img_wrapper}>
-                    <img className={style.certificate_img} src={certificate2_about} alt="" />
+                    <img className={style.certificate_img} src={DIPP_certificate} alt="" />
                 </div>
             </div>
         </div>
