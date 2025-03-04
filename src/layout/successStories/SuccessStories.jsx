@@ -25,6 +25,8 @@ import StoriesOfSuccess1 from '../../component/successStories/storiesOfSuccess1/
 import StoriesOfSuccess2 from '../../component/successStories/storiesOfSuccess2/storiesOfSuccess';
 import MentorsCarousel from "../../component/successStories/mentors/MentorsCarousel"
 import HeadStories from "../../component/successStories/HeadStories/HeadStories"
+import SuccessStoriesCard from '../../component/successStories/SuccessStoriesCard/SuccessStoriesCard'
+import SuccessStoriesCard2 from '../../component/successStories/SuccessStoriesCard2/SuccessStoriesCard2'
 
 
 
@@ -46,9 +48,14 @@ const SuccessStories = () => {
      <MentorsCarousel/> */}
     <TestimonialsCarousel2/>
     <TestimonialsCarousel3/>
-    <StoriesOfSuccess2 />
-    <TestimonialsCarousel4/>
+    
     <TestimonialsCarousel5/>
+    <StoriesOfSuccess2 />
+    <SuccessStoriesCard />
+    <SuccessStoriesCard2 />
+
+    
+    {/* <TestimonialsCarousel4/> */}
     {/* <TestimonialsCarousel6/>
     <TestimonialsCarousel7/>
     <TestimonialsCarousel8 />

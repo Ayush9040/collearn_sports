@@ -24,38 +24,62 @@ import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 import real_stories_linkedin1 from '../../../assets/real_stories_linkedin1.jpg'
 import Aaniqa_real_stories_2 from '../../../assets/Aaniqa_real_stories_2.jpg';
 import Swati_bhatia_3 from '../../../assets/Swati_bhatia_3.jpg'
+// import LinkedinPicture   from '../../../assets/linkedin_logo.png'
+import { Deep_Gadhia, Pranav_Khandale, Vigneshram, AswathGanesh, ShashankRamesh, Vinay, SahilMathur, ApurvEkansh, Omkar, Srijay, Shahid, Aniket, Zeerak, HariPrasad, Amey, Nikhil, AshishSagar, Rohan, Sudharshan, Ankit, Akshay, Lovekush, Nakul, } from "../../../images/images";
 
 const testimonials = [
-  {
-      name: "A Navateja Reddy",
-      title: "Kadamba Technologies, Sports Analyst",
-      feedback:
-       "I received a lot of guidance in this course on Sports Analysis, which I'm striving to comprehend at work. For my findings to be more insightful, they also made me aware of several crucial factors I need to take into account and a framework I should follow when studying the sports industry. The finest part of the course is the assignment where you get to comprehend the precise scenario in Sports Analysis and it made me feel thrilled. All insights about the sector were provided with practical examples. The mentorship and Job Opportunities Provided by them are excellent I would like to personally thank my Mentor Gaurav Sundararaman for effectively directing me and Srishty Jain for guiding me through Job opportunities and network formation in the sports industry.",
-      linkedin: "LinkedIn",
-      linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
-      profilePic: ANavatejaReddy,
-      linkedinPic: LinkedinPicture,
-    },
+  // {
+  //     name: "A Navateja Reddy",
+  //     title: "Kadamba Technologies, Sports Analyst",
+  //     feedback:
+  //      "I received a lot of guidance in this course on Sports Analysis, which I'm striving to comprehend at work. For my findings to be more insightful, they also made me aware of several crucial factors I need to take into account and a framework I should follow when studying the sports industry. The finest part of the course is the assignment where you get to comprehend the precise scenario in Sports Analysis and it made me feel thrilled. All insights about the sector were provided with practical examples. The mentorship and Job Opportunities Provided by them are excellent I would like to personally thank my Mentor Gaurav Sundararaman for effectively directing me and Srishty Jain for guiding me through Job opportunities and network formation in the sports industry.",
+  //     linkedin: "LinkedIn",
+  //     linkedinURL: "https://www.linkedin.com/in/anavatejareddy/",
+  //     profilePic: ANavatejaReddy,
+  //     linkedinPic: LinkedinPicture,
+  //   },
     {
-      name: "GauravShinkar",
-      title: "Rise Worldwide, Senior Data Analyst",
+      name: "Gaurav Shinkar",
+
+      title: "Reliance Foundation, Senior Data Analyst",
       feedback:
-      "I am glad to share that I have successfully completed the course on Sports Analytics under the guidance of Gaurav Sundararaman, Senior Data Analyst at ESPN. This comprehensive course was designed to provide in-depth knowledge of the sports industry, focusing on key analytical frameworks and crucial factors to consider when studying the field. The assignments were structured to replicate real-world scenarios, enabling me to gain practical insights into Sports Analytics, which made the learning process thrilling and enriching.The mentorship provided was exceptional, and I am especially thankful to Gaurav Sundararaman for his expertise and Srishty Jain for her guidance in exploring job opportunities and building a professional network in the sports industry. This course has enhanced my skills and prepared me for better opportunities in this field.",
+      "I am glad to share that I have completed the course on Sports Analytics with Gaurav Sundararaman, Senior Data Analyst, ESPN. This course was designed with such perfection that it gave me clarity about what do I need to do for getting into the Indian sports Industry/ Eco-System. We also had some hands-on assignments which gave me experience & perspective of how to do sports Analysis. Gaurav Sundararaman answered all the questions with such a realistic approach & irrespective of time, which I found very different from others. Recommended for those who want to figure out his or her way into the sports Industry. I would also like to thank CoLLearn & Srishty Jain, CFA, CAIA for this amazing opportunity. #SportsAnalytics #sportsindustry #SportsJobs #Datascience",
       linkedin: "LinkedIn",
-      linkedinURL: "https://www.linkedin.com/in/gauravshinkar/",
+      linkedinURL: "https://www.linkedin.com/posts/activity-6786921392546856960-RPnN?utm_source=share&utm_medium=member_desktop",
       profilePic: GauravShinkar,
       linkedinPic: LinkedinPicture,
     },
     {
-      name: "OkechukwuJamal",
-      title: "Nigeria Cricket Federation, Team Performance Analyst",
-      feedback:
-        "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
-      linkedin: "LinkedIn",
-      linkedinURL: "https://www.linkedin.com/in/okechukwujamal/",
-      profilePic: OkechukwuJamal,
-      linkedinPic: LinkedinPicture,
-    },
+        name: "Deep Gadhia",
+        title: "Editorial Analyst - ESPN",
+        style: {objectPosition: 'top'},
+        feedback:
+          "I’m delighted to share that I’m starting a new position as an Editorial Analyst at Disney Star and ESPN Cricinfo! Looking forward to the exciting opportunities ahead and working with the wonderful team. Would like to thank Gaurav Sundararaman, Srishty Jain and CoLLearn for this opportunity and the constant guidance throughout. Really grateful to them! ",
+        linkedin: "LinkedIn",
+        profilePic: Deep_Gadhia,
+        linkedinURL: "https://www.linkedin.com/in/deep-gadhia/",
+        linkedinPic: LinkedinPicture,
+      },
+      {
+        name: "Sayem Hosen",
+        title: "Performance Analyst - Bangladesh Cricket Board",
+        feedback:
+          "Just finished a course on Sports Analytics with Gaurav Sundararaman by CoLLearn. I really appreciate Gaurav Sundararaman  to incorporate most of the topics and explain in such an organized and simple manner. As Cricket Coach I just understand Cricket Analysis.  Even as a person with no prior analytical knowledge of other Sports like : Football, Tennis, Table Tennis, Hockey & Other Sports , it was really comfortable for me to follow each of the Classes. I generally enjoyed the course and I think that it's a good option to start working Sports Data Analytics. I would recommend the course to everyone who wants to grasp basic to intermediate level skill in Sports Analytics I'd like to thank Srishty Jain, CFA, CAIA for arranging this amazing course. Looking forward to use everything that I've learnt from the course. All the best CoLLearn",
+        linkedin: "LinkedIn",
+        profilePic: SayemHosen,
+        linkedinURL: "https://www.linkedin.com/posts/sayem-hosen-61065b17_sports-analytics-activity-6807361475615846400-OLwf/?utm_source=share&utm_medium=member_desktop",
+        linkedinPic: LinkedinPicture,
+      },
+    // {
+    //   name: "OkechukwuJamal",
+    //   title: "Nigeria Cricket Federation, Team Performance Analyst",
+    //   feedback:
+    //     "Finally, I am thrilled to share that I got certified as a Sports Analyst by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. This certification has been a significant milestone in my journey, as I have always aspired to pursue a career in sports analytics. The course provided me with in-depth knowledge of analytical frameworks, the crucial factors influencing the sports industry, and practical applications to solve real-world problems.Gaurav Sundararaman’s mentorship has been invaluable in enhancing my skills and understanding of this dynamic field. Additionally, I would like to thank CoLLearn for offering this structured program that not only enriched my knowledge but also provided networking and growth opportunities. This achievement motivates me to further explore and excel in the sports analytics domain.",
+    //   linkedin: "LinkedIn",
+    //   linkedinURL: "https://www.linkedin.com/in/okechukwujamal/",
+    //   profilePic: OkechukwuJamal,
+    //   linkedinPic: LinkedinPicture,
+    // },
   // {
   //   name: "Anusha Ramachandran",
   //   title: "Sports For All (SFA), Head of Customer Experience",
@@ -280,6 +304,7 @@ const closeModal = () => {
                 src={testimonial.profilePic}
                 alt={`${testimonial.name}'s profile`}
                 className={styles.profilePic}
+                style={testimonial.style ? testimonial.style : {}}
               />
             <div className={styles.profileinfo}>  
               <p className={styles.name}>{testimonial.name}</p>

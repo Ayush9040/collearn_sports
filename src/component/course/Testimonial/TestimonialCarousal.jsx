@@ -386,6 +386,9 @@ const testimonials = [
     linkedinURL: "https://www.linkedin.com/posts/ankit-baheti-57310334_sports-analytics-certificate-ugcPost-6747767844156637184-ej68/",
     linkedinPic: LinkedinPicture,
   },
+
+
+
   // {
   //   name: "Aratrick Mondal",
   //   title: "Chief Content Producer, Sports - Hindustan Times",

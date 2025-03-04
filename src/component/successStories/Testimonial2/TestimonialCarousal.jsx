@@ -7,6 +7,7 @@ import RightArrow from "../../../assets/right_arrow.svg";
 import ANavatejaReddy from "../../../assets/ANavatejaReddy_Linkedin.png";
 import GauravShinkar from "../../../assets/GauravShinkar_Linkedin.png";
 import OkechukwuJamal from "../../../assets/OmkarGaonkar_Linkedin.png";
+import OkechukwuJamal_1 from '../../../assets/OkechukwuJamal.png'
 import TanviTakane from "../../../assets/TanviTakane_Linkedin.png";
 import RiddhiKandoli from "../../../assets/RiddhiKandoi_Linkedin.png";
 import PratikDash from "../../../assets/PratikDash_Linkedin.png";
@@ -24,6 +25,7 @@ import LinkedinPicture   from '../../../assets/linkedin_logo.png'
 import real_stories_linkedin1 from '../../../assets/real_stories_linkedin1.jpg'
 import Aaniqa_real_stories_2 from '../../../assets/Aaniqa_real_stories_2.jpg';
 import Swati_bhatia_3 from '../../../assets/Swati_bhatia_3.jpg'
+import { Deep_Gadhia, Pranav_Khandale, Vigneshram, AswathGanesh, ShashankRamesh, Vinay, SahilMathur, ApurvEkansh, Omkar, Srijay, Shahid, Aniket, Zeerak, HariPrasad, Amey, Nikhil, AshishSagar, Rohan, Sudharshan, Ankit, Akshay, Lovekush, Nakul, } from "../../../images/images";
 
 const testimonials = [
   // {
@@ -86,37 +88,71 @@ const testimonials = [
   //   profilePic: Swati_bhatia_3,
   //   linkedinPic: LinkedinPicture,
   // },
+
+  
+  {
+    name: "Okechukwu Jamal",
+    title: "Nigeria Cricket Federation, Team Performance Analyst",
+    feedback:
+      "We don’t stop learning!! Finally got certified as a Sport Analyts by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. I have always wanted to tow the line of Sport Performance analysis but didn’t know how to go about it until I came in contact with Mrs. Srishty Jain who encouraged me to partake in the course and trust me I didn’t regret one bit. Thank you Gaurav Sundararaman for the wonderful lectures and hands on project that put us all on our feet. And also to CoLLearn, thank you so much for bringing this course close to me. Indeed their is no distance in learning.",
+    linkedin: "LinkedIn",
+    linkedinURL: "https://www.linkedin.com/posts/okechukwu-jamal-onwudiwe-471828182_we-dont-stop-learning-finally-got-certified-activity-7094768914626191360-I9E3?utm_source=share&utm_medium=member_desktop",
+    profilePic: OkechukwuJamal_1,
+    linkedinPic: LinkedinPicture,
+  },
+
+   {
+      name: "Pranav Khandale",
+      title: "Team Manager - Raigad Royals",
+      style: {objectPosition: 'top'},
+      feedback:
+        "Last few months have been pretty exciting with CoLLearn, Thanks to Gaurav Sundararaman and Roshan Shetty I got a complete different perspective over sports. After a long time I felt that i had taken a right decisions to enrol for the Sports Analysis and Sports Commentary courses. Don't know how far would i go, but trust me this has been an excellent start to a new career. ",
+      linkedin: "LinkedIn",
+      profilePic: Pranav_Khandale,
+      linkedinURL: "https://www.linkedin.com/posts/pranav-khandale-22167213_last-few-months-have-been-pretty-exciting-activity-6778339853491855360-r6ym/?utm_source=share&utm_medium=member_desktop",
+      linkedinPic: LinkedinPicture,
+    },
+    {
+      name: "Vigneshram S",
+      title: "Sports Data Analyst Intern - Spoda AI",
+      feedback:
+        "🌟 Thrilled to announce my completion of the Sports Analytics course conducted by Srishty Jain and the entire CoLLearn team ,  under the invaluable guidance of Gaurav Sundararaman. Throughout the course, I worked on hands on projects in cricket, football, and tennis, collaborating with two renowned industry companies to gain practical experience. ",
+      linkedin: "LinkedIn",
+      profilePic: Vigneshram,
+      linkedinURL: "https://www.linkedin.com/posts/vigneshram-s-4003a0203_sports-analytics-certification-activity-7172931073595625472-MPa4?utm_source=share&utm_medium=member_desktop",
+      linkedinPic: LinkedinPicture,
+    },
     
-  {
-    name: "Tanvi Takane",
-    title: "KheloMore Tukrani, Sports Analyst",
-    feedback:
-      "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
-    linkedin: "LinkedIn",
-    linkedinURL:"https://www.linkedin.com/posts/tanvi-takane-b5270843_cricket-analytics-certificate-data-insight-activity-7169674673956368384-X6JE?utm_source=share&utm_medium=member_desktop",
-    profilePic: TanviTakane,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Riddhi Kandoli",
-    title: "Transnational Institute of Sports and Management",
-    feedback:
-      "I would like to share my learning experience with CoLLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
-    linkedin: "LinkedIn",
-    linkedinURL:"https://www.linkedin.com/posts/riddhi-kandoi-386a0b26a_i-would-like-to-share-my-learning-experience-activity-7048713803227615232-2Afl?utm_source=share&utm_medium=member_desktop",
-    profilePic: RiddhiKandoli,
-    linkedinPic: LinkedinPicture,
-  },
-  {
-    name: "Pratik Dash",
-    title: "Sports Analyst",
-    feedback:
-      "2002: Sourav Ganguly waved his T-shirt from Lord’s balcony as Yuvraj Kaif and Yuvraj Singh scored match-breaking innings and helped India clinch the series against England.",
-    linkedin: "LinkedIn",
-    linkedinURL:"https://www.linkedin.com/posts/pratik-dash-b620b2144_sports-analytics-course-by-gaurav-sundararaman-activity-7096396609290170368--TTB?utm_source=share&utm_medium=member_desktop",
-    profilePic: PratikDash,
-    linkedinPic: LinkedinPicture,
-  },
+  // {
+  //   name: "Tanvi Takane",
+  //   title: "KheloMore Tukrani, Sports Analyst",
+  //   feedback:
+  //     "Excited to share my Cricket Analysis course completion certificate! All ready to use data-driven insights to fuel my passion for the game.",
+  //   linkedin: "LinkedIn",
+  //   linkedinURL:"https://www.linkedin.com/posts/tanvi-takane-b5270843_cricket-analytics-certificate-data-insight-activity-7169674673956368384-X6JE?utm_source=share&utm_medium=member_desktop",
+  //   profilePic: TanviTakane,
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Riddhi Kandoli",
+  //   title: "Transnational Institute of Sports and Management",
+  //   feedback:
+  //     "I would like to share my learning experience with CoLLearn. The sessions were informative and engaging, with a focus on the practical applications of sports analytics.",
+  //   linkedin: "LinkedIn",
+  //   linkedinURL:"https://www.linkedin.com/posts/riddhi-kandoi-386a0b26a_i-would-like-to-share-my-learning-experience-activity-7048713803227615232-2Afl?utm_source=share&utm_medium=member_desktop",
+  //   profilePic: RiddhiKandoli,
+  //   linkedinPic: LinkedinPicture,
+  // },
+  // {
+  //   name: "Pratik Dash",
+  //   title: "Sports Analyst",
+  //   feedback:
+  //     "2002: Sourav Ganguly waved his T-shirt from Lord’s balcony as Yuvraj Kaif and Yuvraj Singh scored match-breaking innings and helped India clinch the series against England.",
+  //   linkedin: "LinkedIn",
+  //   linkedinURL:"https://www.linkedin.com/posts/pratik-dash-b620b2144_sports-analytics-course-by-gaurav-sundararaman-activity-7096396609290170368--TTB?utm_source=share&utm_medium=member_desktop",
+  //   profilePic: PratikDash,
+  //   linkedinPic: LinkedinPicture,
+  // },
   // {
   //   name: "Ashish Mehrotra",
   //   title: "Sports Analyst",
@@ -283,6 +319,7 @@ const closeModal = () => {
                 src={testimonial.profilePic}
                 alt={`${testimonial.name}'s profile`}
                 className={styles.profilePic}
+                style={testimonial.style ? testimonial.style : {}}
               />
             <div className={styles.profileinfo}>  
               <p className={styles.name}>{testimonial.name}</p>
