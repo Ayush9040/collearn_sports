@@ -1,6 +1,6 @@
 .StoriesOfSuccess{
     width: 100%;
-    padding: 40px 124px;
+    padding: 40px 100px;
     padding-bottom: 80px;
     position: relative;
     padding-top: 0px;
@@ -32,6 +32,7 @@
     /* background-color: var(--White-Smoke); */
     background-color: #FFE9B7;
     border: 1px solid var(--Platinum);
+    background-color: rgba(255, 233, 183, 1);
     margin: 60px 0px;
     margin-bottom:20px;
     display: flex;
@@ -215,6 +216,8 @@
     }
    .Alumni_storie{
     width: 516px;
+    padding-left: 24px;
+        border-left: 1px solid rgba(255, 255, 255, 1);
    }
     .Alumni_storie p{
         width: fit-content;
@@ -232,6 +235,7 @@
     .StoriesOfSuccess_Card{
         /* flex-direction: column; */
         background-color: var(--White-Smoke);
+        background-color: rgba(255, 233, 183, 1);
         gap: 25px;
     }
     .Alumni_storie{
@@ -239,11 +243,13 @@
     }
     .Alumni_storie{
         position: relative;
+        padding-left: 24px;
+        border-left: 1px solid rgba(255, 255, 255, 1);
     }
     .Alumni_storie button{
         position: absolute;
         display: flex;
-        right: 0%;
+        left: 13px;
         bottom: 4px;
         font-family: var(--font-figtree);
         font-size: 14px;
@@ -258,6 +264,7 @@
     .StoriesOfSuccess_Card{
         gap: 15px;
         background-color: var(--White-Smoke);
+        background-color: rgba(255, 233, 183, 1);
     }
     .StoriesOfSuccess_Card img{
         width: 127px;
@@ -293,6 +300,7 @@
 .StoriesOfSuccess_Card{
     margin-top: 40px;
     background-color: var(--White-Smoke);
+    background-color: rgba(255, 233, 183, 1);
 }
 }
 @media (max-width:653px) {
@@ -327,6 +335,7 @@
         flex-direction: column;
         gap: 15px;
         background-color: var(--White-Smoke);
+        background-color: rgba(255, 233, 183, 1);
     }
 }
 
