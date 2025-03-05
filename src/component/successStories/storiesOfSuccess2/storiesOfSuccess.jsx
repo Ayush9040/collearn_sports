@@ -10,10 +10,12 @@ import {
     Aaniqa_Hemnani, CA_Aneesh_Chitale, Vivek_Tyagi, Sayanta_Sengupta, Anusha_Ramachandran, Kshiteej_Kulkarni, Sayem_Hosen, Bi_quote
 } from '../../../images/images'
 import React, { useState } from 'react';
+import arrow_success from '../../../assets/arrow_success.svg';
+import deep_success from '../../../assets/deep_success.svg'
 
 const AlumniStoriesOfSuccess = [
     // {img:Paresh_Mahapatra,name:'Paresh Mahapatra ',role:'Sports Analytics',stories:`As someone who has always had a passion for Cricket from childhood, I recently completed a Sports Analytics course with CoLLearn to deepen my understanding of how data and video analysis are transforming the game. The course gave me invaluable insights into how data-driven decisions shape strategies in cricket and other sports.\n I had the privilege of engaging with Gaurav Sundararaman, discussing the critical role Data Analysts play in cricket, and learning the finer details of the job. Additionally, Madan Rajagopal provided an exciting glimpse into the Ludimos app they've developed, which is currently employed by various cricket teams to enhance performance.\nA special thanks to Srishty Jain and the CoLLearn team for making this course accessible and for creating a platform to learn from such incredible professionals. Beyond the learning, I also had the opportunity to connect with a group of talented individuals like Susan DSilva, and Zoshua Colah and at the same time made some great friends, who share the same passion.\nI am excited to take this knowledge forward and enrich my passion for Cricket !!!`},
-    { img: Gautham, name: 'Deep Gadhia ', role: 'Sports Analytics', stories: 'I’m delighted to share that I’m starting a new position as an Editorial Analyst at Disney Star and ESPN Cricinfo!   Looking forward to the exciting opportunities ahead and working with the wonderful team.   Would like to thank Gaurav Sundararaman, Srishty Jain and CoLLearn for this opportunity and the constant guidance throughout. Really grateful to them!    ' },
+    { img: deep_success, name: 'Deep Gadhia ', role: 'Sports Analytics', stories: 'I’m delighted to share that I’m starting a new position as an Editorial Analyst at Disney Star and ESPN Cricinfo! Looking forward to the exciting opportunities ahead and working with the wonderful team. ' },
     // {img:Krupa_Choksi,name:'Krupa Choksi ',role:'Cricket Umpiring',stories:`I am thrilled to share that I have successfully completed Cricket Umpiring Certification from CoLLearn.\nThis certification not only marks a significant milestone in my sports career but also fuels my passion for cricket. The knowledge and experience gained will undoubtedly contribute`},
     // {img:Kalyaniblankimg,name:'Yanni (Kalyani)',role:'Sports Journalism',stories:'Just completed a Sports Journalism Program with CoLLearn which was so much fun and loads of learning. Thank you to Sayanta Sengupta Srishty Jain Rica Roy for this excellent program and would definitely recommend it!'},
     // {img:Aniket_Shinde,name:'Aniket Shinde',role:'Sports Analytics',stories:'The last few weeks have been an inspiration and a massive awakening for me as I experienced the use of data and analytics in Sports. Having played competitive cricket, I was curious to know more about the role of analytics in sports.Gaurav Sundararaman, Senior Data Analyst, ESPN along with'},
@@ -93,7 +95,7 @@ const StoriesOfSuccess = () => {
                             </div>
                         </div>
                         <div className={style.Alumni_storie}>
-                            <img src={Bi_quote} loading='lazy' alt='Bi_Quote' />
+                            <img src={arrow_success} loading='lazy' alt='arrow_success' />
                             <p className={showFullStory[index] ? style.ShowFullStorie : ''}>
                                 {renderStories(data.stories)}
                             </p>

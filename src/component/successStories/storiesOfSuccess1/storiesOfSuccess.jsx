@@ -10,9 +10,11 @@ import {
     Aaniqa_Hemnani, CA_Aneesh_Chitale, Vivek_Tyagi, Sayanta_Sengupta, Anusha_Ramachandran, Kshiteej_Kulkarni, Sayem_Hosen, Bi_quote
 } from '../../../images/images'
 import React, { useState } from 'react';
+import arrow_success from '../../../assets/arrow_success.svg';
+import success_stories_1 from '../../../assets/success_stories_1.png'
 
 const AlumniStoriesOfSuccess = [
-    { img: Paresh_Mahapatra, name: 'Paresh Mahapatra ', role: 'Sports Analytics', stories: `As someone who has always had a passion for Cricket from childhood, I recently completed a Sports Analytics course with CoLLearn to deepen my understanding of how data and video analysis are transforming the game. The course gave me invaluable insights into how data-driven decisions shape strategies in cricket and other sports.\n I had the privilege of engaging with Gaurav Sundararaman, discussing the critical role Data Analysts play in cricket, and learning the finer details of the job. Additionally, Madan Rajagopal provided an exciting glimpse into the Ludimos app they've developed, which is currently employed by various cricket teams to enhance performance.\nA special thanks to Srishty Jain and the CoLLearn team for making this course accessible and for creating a platform to learn from such incredible professionals. Beyond the learning, I also had the opportunity to connect with a group of talented individuals like Susan DSilva, and Zoshua Colah and at the same time made some great friends, who share the same passion.\nI am excited to take this knowledge forward and enrich my passion for Cricket !!!` },
+    { img: success_stories_1, name: 'Afzal Jiwani', role: 'Sports Analytics', stories: `If you're an enthusiastic sports fan who wishes to dive into the field of Sports Data Analytics but are unsure of the path that lies ahead - "Sports Analytics with Gaurav Sundararaman" by CoLLearn is the answer to all your queries. An exciting and enriching course that helps you clear out all your doubts...` },
     // {img:Gautham,name:'Gautham V A ',role:'Sports Analytics',stories:'Thrilled to announce that I\'ve successfully completed the Sports Analytics Course by CoLLearn. A huge thanks to Gaurav Sundararaman for the excellent instruction and Srishty Jain for the opportunity. Onward and upward! '},
     // {img:Krupa_Choksi,name:'Krupa Choksi ',role:'Cricket Umpiring',stories:`I am thrilled to share that I have successfully completed Cricket Umpiring Certification from CoLLearn.\nThis certification not only marks a significant milestone in my sports career but also fuels my passion for cricket. The knowledge and experience gained will undoubtedly contribute`},
     // {img:Kalyaniblankimg,name:'Yanni (Kalyani)',role:'Sports Journalism',stories:'Just completed a Sports Journalism Program with CoLLearn which was so much fun and loads of learning. Thank you to Sayanta Sengupta Srishty Jain Rica Roy for this excellent program and would definitely recommend it!'},
@@ -82,7 +84,7 @@ const StoriesOfSuccess = () => {
                                 </div>
                                 {/* <div className={style.LinkedInIcon}><span>{icons.LinkedInIcon}</span>LinkedIn</div> */}
                                 <a
-                                    href="https://www.linkedin.com/posts/paresh-mahapatra-4b3285153_as-someone-who-has-always-had-a-passion-for-activity-7253447711302078464-7hKD?utm_source=share&utm_medium=member_desktop"
+                                    href="https://www.linkedin.com/posts/afzal-jiwani-93aab9126_certificate-ugcPost-6744285500745506816-m-z5/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className={style.LinkedInIcon}
@@ -93,7 +95,7 @@ const StoriesOfSuccess = () => {
                             </div>
                         </div>
                         <div className={style.Alumni_storie}>
-                            <img src={Bi_quote} loading='lazy' alt='Bi_Quote' />
+                            <img src={arrow_success} loading='lazy' alt='arrow_success' />
                             <p className={showFullStory[index] ? style.ShowFullStorie : ''}>
                                 {renderStories(data.stories)}
                             </p>

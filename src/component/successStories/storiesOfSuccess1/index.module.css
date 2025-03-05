@@ -366,3 +366,31 @@
         padding-right: 24px;
     }
 }
+
+.Alumni_storie{
+    width: 516px;
+    padding-left: 24px;
+        border-left: 1px solid rgba(255, 255, 255, 1);
+   }
+
+   @media(max-width: 840px) {
+    .Alumni_storie{
+        /* width: 516px; */
+        padding-left: 0px;
+            border-left: 0px solid rgba(255, 255, 255, 1);
+            width: 100%;
+       }
+       .Alumni_storie button{
+        position: absolute;
+        display: flex;
+        left: 0px;
+        bottom: -2px;
+        font-family: var(--font-figtree);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 26px;
+        text-align: left;
+        padding-left: 0px;
+
+    }
+   }
