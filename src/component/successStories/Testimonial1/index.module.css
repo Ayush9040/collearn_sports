@@ -381,7 +381,7 @@
 @media (max-width: 780px) {
   .container {
     width: 100%;
-   padding: 25px 25px 25px 70px;
+   padding: 25px 25px 0px 70px;
   }
   .controls{
     display: none;
@@ -392,7 +392,7 @@
 @media (max-width: 517px) {
   .container {
     width: 100%;
-   padding: 25px 25px 25px 28px;
+   padding: 25px 25px 0px 28px;
   }
   .carousel {
     flex-wrap: wrap !important;
@@ -435,7 +435,7 @@ font-size: 29px;
 @media (min-width: 350px)and (max-width:400px){
   .container {
     width: 100%;
-   padding: 25px 25px 25px 20px;
+   padding: 25px 25px 0px 20px;
   }
 
   .subtitle {
@@ -498,7 +498,7 @@ font-size: 25px;
 }
  @media (max-width:1000px) {
   .container{
-    padding: 25px 25px 25px 20px;
+    padding: 25px 25px 0px 20px;
 
   }
  }
