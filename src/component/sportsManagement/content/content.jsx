@@ -61,9 +61,7 @@ const Content1 = () => {
             />
 
             <p className={style.line1}>
-              Immersion Program at <strong>IITM</strong>. Indian Institute of
-              Technology Madras (IIT Madras), India’s top-ranked institute
-              renowned for excellence in education, research, and innovation.
+            Immersion Program at <strong>IITM</strong> Research Park in Chennai. India's top-ranked institute renowned for excellence in education, research and innovation.
               <br></br>
               <br></br>
               {/* Get a chance to do an internship with Fistosports, which is a leading sports media house and agency in India.  */}
