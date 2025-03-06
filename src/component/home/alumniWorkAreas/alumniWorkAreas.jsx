@@ -84,7 +84,7 @@ const AlumniWorkAreas = () => {
     hockeyIndia,
     mpl,
     pixelCutExport,
-    pravartakLogo,
+    // pravartakLogo,
     rrLogo,
     spolto,
     indianExpress,

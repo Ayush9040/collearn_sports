@@ -379,7 +379,7 @@ const additionalTestimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Neerav Wadhwani",
+    name: "Nirav Wadhwani",
     // title: "Sports Analyst",
     feedback:
       "CoLLearn is a one stop solution for exploring niche careers within India's growing sports ecosystem. It has provided me and 1000s of other students and working professionals with a platform and a community of like-minded individuals to explore careers within sports.",
@@ -409,7 +409,7 @@ const additionalTestimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Bhavesh Dodhia",
+    name: "Bhavesh Dodia",
     // title: "Sports Analyst",
     feedback:
       "The commentary class with CoLLearn has been pivotal in my life. Learning under Roshan was super fun—he paid attention to each and every student in the class and ensured that everyone took something valuable from it. CoLLearn team ensures that all her students get great exposure. She connects with each student individually, and being part of CoLLearn allows us to network with like-minded people. Shrishti is always there to help me whenever I need advice or support. ",
@@ -805,7 +805,7 @@ const additionalTestimonials = [
                 feedback:
                   "Thank you CoLLearn sriharsha kuchimanchi for getting opportunity to learn more about cricket umpiring.Let's start dreaming to catch our passion",
                 linkedin: "LinkedIn",
-                linkedinURL: "https://www.linkedin.com/posts/remesh-krishnan-b2700716_cricket-umpiring-with-sriharsha-activity-6845021791447076864-06ZF/",
+                linkedinURL: "https://www.linkedin.com/posts/remesh-radha-krishnan-b2700716_happy-to-share-the-another-interest-and-passionate-activity-7188224942411313153-wRK5?utm_source=share&utm_medium=member_desktop&rcm=ACoAADmRAR8Bg7l8CEx8X5c32erke6odAztV1GM",
                 profilePic: Remesh,
                 linkedinPic: LinkedinPicture,
               },
@@ -937,7 +937,7 @@ const additionalTestimonials = [
                 "Myself Ardhendu,recently did a Sports Analytics Course from Collearn which was mentored by Mr Gaurav Sunderarman. I must say that this course was valuable to me as I got to know the different areas of Sports Analytics. The different tools and softwares used by professional analysts. Gaurav Sir, made us understand in a simpler way by showing live videos alongwith case studies. He gave assignements to test our skills which was necessary for our understanding. I would definitely recommend the course to other sports enthusiast who are looking to pursue a career in sports analytics.",
               linkedin: "LinkedIn",
               profilePic: Ardhendhu_1,
-              linkedinURL: "https://www.linkedin.com/posts/ardhendusekhar-majumder-76388a206_collearngaurav-sundararaman-myself-ardhendu-activity-6846718828718768128-5HnU/",
+              linkedinURL: "https://www.linkedin.com/posts/ardhendu-sekhar-mazumder-76388a206_collearngaurav-sundararaman-myself-ardhendu-activity-6846718828718768128-KEWy?utm_source=share&utm_medium=member_desktop&rcm=ACoAADfUShEBE1LSP0hSUM9dMNxOR2c_cfFL6EA",
               linkedinPic: LinkedinPicture,
             },
              {

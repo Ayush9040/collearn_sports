@@ -61,7 +61,7 @@ const testimonials = [
     feedback:
       "Thank you CoLLearn sriharsha kuchimanchi for getting opportunity to learn more about cricket umpiring.Let's start dreaming to catch our passion",
     linkedin: "LinkedIn",
-    linkedinURL: "https://www.linkedin.com/posts/remesh-krishnan-b2700716_cricket-umpiring-with-sriharsha-activity-6845021791447076864-06ZF/",
+    linkedinURL: "https://www.linkedin.com/posts/remesh-radha-krishnan-b2700716_happy-to-share-the-another-interest-and-passionate-activity-7188224942411313153-wRK5?utm_source=share&utm_medium=member_desktop&rcm=ACoAADmRAR8Bg7l8CEx8X5c32erke6odAztV1GM",
     profilePic: Remesh,
     linkedinPic: LinkedinPicture,
   },
@@ -168,7 +168,7 @@ const testimonials = [
       linkedinPic: LinkedinPicture,
     },
     {
-      name: "Neerav Wadhwani",
+      name: "Nirav Wadhwani",
       // title: "Nigeria Cricket Federation, Team Performance Analyst",
       feedback:
         "CoLLearn is a platform connecting 1000s of students and professionals with India's expanding sports industry. It's a one-stop shop for exploring niche sports careers, offering resources and a like-minded community",

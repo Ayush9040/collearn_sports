@@ -9,6 +9,7 @@ import "swiper/css/pagination";
 import ANavatejaReddy from "../../../assets/ANavatejaReddy_Linkedin.png";
 import GauravShinkar from "../../../assets/GauravShinkar_Linkedin.png";
 import OkechukwuJamal from "../../../assets/OmkarGaonkar_Linkedin.png";
+import OkechukwuJamal_1 from '../../../assets/OkechukwuJamal.png'
 import TanviTakane from "../../../assets/TanviTakane_Linkedin.png";
 import RiddhiKandoli from "../../../assets/RiddhiKandoi_Linkedin.png";
 import PratikDash from "../../../assets/PratikDash_Linkedin.png";
@@ -54,7 +55,7 @@ const testimonials = [
       "We don’t stop learning!! Finally got certified as a Sport Analyts by CoLLearn under the guidance and mentorship of Gaurav Sundararaman. I have always wanted to tow the line of Sport Performance analysis but didn’t know how to go about it until I came in contact with Mrs. Srishty Jain who encouraged me to partake in the course and trust me I didn’t regret one bit. Thank you Gaurav Sundararaman for the wonderful lectures and hands on project that put us all on our feet. And also to CoLLearn, thank you so much for bringing this course close to me. Indeed their is no distance in learning.",
     linkedin: "LinkedIn",
     linkedinURL: "https://www.linkedin.com/posts/okechukwu-jamal-onwudiwe-471828182_we-dont-stop-learning-finally-got-certified-activity-7094768914626191360-I9E3?utm_source=share&utm_medium=member_desktop",
-    profilePic: OkechukwuJamal,
+    profilePic: OkechukwuJamal_1,
     linkedinPic: LinkedinPicture,
   },
     

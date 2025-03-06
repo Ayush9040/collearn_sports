@@ -144,7 +144,7 @@ const mentorsData = [
     title: "Commentator, Actor, Social Media influencer",
     image: mentor25,
     linkedin: "LinkedIn",
-    linkedinURL:"https://www.linkedin.com/in/a-navateja-reddy-1644b2178/",
+    linkedinURL:"https://www.linkedin.com/in/rohancariappa/",
     linkedinPic: LinkedinPicture,
   },
   // {

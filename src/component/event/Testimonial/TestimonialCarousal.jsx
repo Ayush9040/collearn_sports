@@ -115,7 +115,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Neerav Wadhwani",
+    name: "Nirav Wadhwani",
     // title: "Nigeria Cricket Federation, Team Performance Analyst",
     feedback:
       "CoLLearn is a one stop solution for exploring niche careers within India's growing sports ecosystem. It has provided me and 1000s of other students and working professionals with a platform and a community of like-minded individuals to explore careers within sports.",

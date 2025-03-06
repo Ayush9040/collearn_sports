@@ -84,7 +84,7 @@ const StoriesOfSuccess = () => {
                                 </div>
                                 {/* <div className={style.LinkedInIcon}><span>{icons.LinkedInIcon}</span>LinkedIn</div> */}
                                 <a
-                                    href="https://www.linkedin.com/posts/afzal-jiwani-93aab9126_certificate-ugcPost-6744285500745506816-m-z5/"
+                                    href="https://www.linkedin.com/posts/afzaljiwani_certificate-activity-6744285501487898624-Wjx8?utm_source=share&utm_medium=member_desktop&rcm=ACoAADmRAR8Bg7l8CEx8X5c32erke6odAztV1GM"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className={style.LinkedInIcon}

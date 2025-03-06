@@ -146,7 +146,7 @@ const testimonials = [
     linkedinPic: LinkedinPicture,
   },
   {
-    name: "Bhavesh Dodhia",
+    name: "Bhavesh Dodia",
     // title: "Sports Analyst",
     feedback:
       "The commentary class with CoLLearn has been pivotal in my life. Learning under Roshan was super fun—he paid attention to each and every student in the class and ensured that everyone took something valuable from it. CoLLearn team ensures that all her students get great exposure. She connects with each student individually, and being part of CoLLearn allows us to network with like-minded people. Shrishti is always there to help me whenever I need advice or support. ",
