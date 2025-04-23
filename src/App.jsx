@@ -13,6 +13,7 @@ import SportsCommentary from './layout/sportsCommentary/sportsCommentary';
 import Event from './layout/event/event';
 import Media from './layout/socialMedia/socialMedia';
 import SportsManagement from './layout/sportsManagement/sportsManagement';
+import PrivacyLayout from './layout/privacy/PrivacyLayout';
 
 const App=()=>{
   const NotFound = () => ( <div className='notfoundpage'>
@@ -30,6 +31,7 @@ const App=()=>{
          <Route path="/successStories" exact element={<SuccessStories />} />
          <Route path="/mentor" exact element={<Mentor />} />
          <Route path="/aboutUs" exact element={<About />} />
+         <Route path="/privacy" exact element={<PrivacyLayout />} />
          <Route path="/cricketCoaching" exact element={<CricketCoaching />} />
          <Route path="/sportsCommentary" exact element={<SportsCommentary />} />
          <Route path="/eventManagement" exact element={<Event />} />

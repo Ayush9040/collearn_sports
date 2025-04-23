@@ -33,6 +33,11 @@ const Footer = () => {
     window.open("https://x.com/thecollearn", "_blank");
   };
 
+  const handlePrivacy = () => {
+    navigate("/privacy");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   return (
     <div className={style.CollearnFooter_container_Inorder}>
       <div className={style.CollearnFooter_container}>
@@ -83,6 +88,9 @@ const Footer = () => {
           </p>
           <p className={style.footerLinks} onClick={handleAboutUs}>
             About Us
+          </p>
+          <p className={style.footerLinks} onClick={handlePrivacy}>
+            Privacy Policy
           </p>
           {/* <p className={style.footerLinks}>Contact Us</p>
                     <p className={style.footerLinks}>FAQs</p>
