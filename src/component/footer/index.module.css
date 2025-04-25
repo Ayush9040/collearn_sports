@@ -168,7 +168,7 @@
         width: 100%;
     }
     .CollearnFooter_detail:nth-child(3){
-        display: none;
+        display: block;
     }
 }
 

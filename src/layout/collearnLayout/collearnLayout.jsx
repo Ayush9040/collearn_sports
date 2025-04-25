@@ -133,7 +133,7 @@ document.body.appendChild(s);
                     {/* <NavLink to="*" end className={({ isActive }) => isActive ? style.active : style.notactiveheader}>News</NavLink>   */}
                     <NavLink to="/successStories" end className={({ isActive }) => isActive ? style.active : style.notactiveheader}>Success Stories</NavLink>  
                     <NavLink to="/aboutUs" end className={({ isActive }) => isActive ? style.active : style.notactiveheader}>About Us</NavLink>  
-                    <NavLink to="/privacy" end className={({ isActive }) => isActive ? style.active : style.notactiveheader}>Privacy Policy</NavLink>  
+                    {/* <NavLink to="/privacy" end className={({ isActive }) => isActive ? style.active : style.notactiveheader}>Privacy Policy</NavLink>   */}
                     </div>
 
                     <button className={`${style.BookSeatButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Book Your Seat</button>
@@ -183,7 +183,7 @@ document.body.appendChild(s);
                    {/* <NavLink to="*" end onClick={()=>setShowSidebar(false)}>News</NavLink>   */}
                    <NavLink to="/successStories" end onClick={()=>setShowSidebar(false)}>Success Stories</NavLink>  
                    <NavLink to="/aboutUs" end onClick={()=>setShowSidebar(false)}>About Us</NavLink> 
-                   <NavLink to="/privacy" end onClick={()=>setShowSidebar(false)}>Privacy Policy</NavLink> 
+                   {/* <NavLink to="/privacy" end onClick={()=>setShowSidebar(false)}>Privacy Policy</NavLink>  */}
                    </div>
                </div>
                 }
