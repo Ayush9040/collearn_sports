@@ -69,7 +69,7 @@ const AnalyticsHero1 = () => {
       <div className={styles.container_analytics}>
         <div className={styles.analytics_left_side}>
           <h2 className={styles.title}>
-            India’s Ultimate Live Sports Management Program
+            India’s Ultimate Live Sports Management Certification Program
           </h2>
 
           <ul className={styles.features}>

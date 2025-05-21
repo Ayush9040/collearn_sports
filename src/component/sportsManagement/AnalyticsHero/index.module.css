@@ -45,7 +45,7 @@
   line-height: 50px;
   color: #000000;
   width: 548px;
-  height: 100px;
+  height: 145px;
   margin-left: 124px;
   margin-top: 116px;
 }
@@ -532,9 +532,11 @@
 
   .analytics_left_side {
     width: 100%;
+    
   }
   .analytics_left_side h2 {
     width: 90%;
+    margin-bottom: 40px;
   }
   .mentorImage {
     width: 98%;
