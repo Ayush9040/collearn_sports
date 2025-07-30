@@ -38,6 +38,16 @@ const Footer = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  const handleRefundPolicy = () => {
+    navigate("/refundPolicy");    
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  const handleTerms = () => {
+    navigate("/terms");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   return (
     <div className={style.CollearnFooter_container_Inorder}>
       <div className={style.CollearnFooter_container}>
@@ -91,6 +101,12 @@ const Footer = () => {
           </p>
           <p className={style.footerLinks} onClick={handlePrivacy}>
             Privacy Policy
+          </p>
+          <p className={style.footerLinks} onClick={handleRefundPolicy}>
+            Refund Policy
+          </p>
+          <p className={style.footerLinks} onClick={handleTerms}>
+            Terms & Conditions 
           </p>
           {/* <p className={style.footerLinks}>Contact Us</p>
                     <p className={style.footerLinks}>FAQs</p>

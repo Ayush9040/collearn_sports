@@ -14,6 +14,8 @@ import Event from './layout/event/event';
 import Media from './layout/socialMedia/socialMedia';
 import SportsManagement from './layout/sportsManagement/sportsManagement';
 import PrivacyLayout from './layout/privacy/PrivacyLayout';
+import RefundPolicyLayout from './layout/refundPolicy/RefundPolicyLayout';
+import TermLayout from './layout/Terms/TermLayout';
 
 const App=()=>{
   const NotFound = () => ( <div className='notfoundpage'>
@@ -32,6 +34,8 @@ const App=()=>{
          <Route path="/mentor" exact element={<Mentor />} />
          <Route path="/aboutUs" exact element={<About />} />
          <Route path="/privacy" exact element={<PrivacyLayout />} />
+         <Route path="/refundPolicy" exact element={<RefundPolicyLayout />} />
+         <Route path="/terms" exact element={<TermLayout />} />
          <Route path="/cricketCoaching" exact element={<CricketCoaching />} />
          <Route path="/sportsCommentary" exact element={<SportsCommentary />} />
          <Route path="/eventManagement" exact element={<Event />} />
