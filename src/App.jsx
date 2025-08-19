@@ -16,6 +16,7 @@ import SportsManagement from './layout/sportsManagement/sportsManagement';
 import PrivacyLayout from './layout/privacy/PrivacyLayout';
 import RefundPolicyLayout from './layout/refundPolicy/RefundPolicyLayout';
 import TermLayout from './layout/Terms/TermLayout';
+import IntegratedSportsManagement from './layout/integratedSportsManagement/integratedSportsManagement';
 
 const App=()=>{
   const NotFound = () => ( <div className='notfoundpage'>
@@ -41,6 +42,7 @@ const App=()=>{
          <Route path="/eventManagement" exact element={<Event />} />
          <Route path="/socialMedia" exact element={<Media />} />
          <Route path="/sportsManagement" exact element={<SportsManagement />} />
+         <Route path="/integrateSportsManagement" exact element={<IntegratedSportsManagement />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>

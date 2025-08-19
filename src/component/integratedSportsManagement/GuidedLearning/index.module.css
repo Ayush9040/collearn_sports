@@ -1,0 +1,421 @@
+/* .container {
+  width: 100%;
+  padding: 60px 124px 80px 124px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  background: #ffffff;
+
+}
+
+.subtitle {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-subheader);
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+
+  width: 548px;
+  height: 28px;
+
+  margin-top: 0px;
+  margin-left: 0px;
+}
+.title {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-largeheader);
+  font-weight: 700;
+  line-height: 50px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+
+  width: 697px;
+  height: 50px;
+
+  margin-top: 8px;
+  margin-left: 0px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 18px;
+  margin-top: 40px;
+  width: 100%;
+}
+
+.tabButton {
+  font-family: var(--font-urbanist);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  border-radius: 8px !important;
+  padding: 10px 16px;
+  font-size: 16px !important;
+  cursor: pointer;
+  border-radius: 0px;
+  background: rgba(247, 249, 250, 1);
+  border: 1px solid rgba(228, 228, 228, 1);
+  transition: background 0.3s ease;
+}
+
+.tabButton.active {
+  background: rgba(2, 52, 125, 1);
+  color: rgba(255, 255, 255, 1);
+}
+
+.content {
+  display: flex;
+  gap: 56px;
+
+  width: 1192px;
+  height: 248px;
+  margin-top: 48px;
+
+  font-family: var(--font-figtree);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+}
+
+.card {
+  background: rgba(255, 255, 255, 1);
+  width: 360px;
+  height: 248px;
+}
+.cardicon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.cardDescription {
+  color: #000000;
+  font-family: var(--font-figtree);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+@media (max-width: 517px) {
+  .container {
+    width: 100vw;
+    height: 78vh;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+    padding: 56px 25px 40px 25px;
+  }
+  .content {
+    display: flex;
+    flex-direction: column;
+  }
+  .subtitle {
+    width: 231px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+  .title {
+    width: 286px;
+    height: 84px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 42px;
+  }
+  .buttonGroup {
+    gap: 12px;
+    margin-top: 40px;
+    width: 130px;
+    height: 40px;
+
+    .card {
+      width: 380px;
+      height: 134px !important;
+    }
+
+    .cardTitle {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 26px;
+    }
+    .cardDescription {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 26px;
+    }
+  }
+
+  .tabButton {
+    font-size: 4px;
+    font-weight: 400;
+    line-height: 12px;
+  }
+} */
+
+
+
+.container {
+  width: 100%;
+  height: max-content;
+  padding: 60px 124px 80px 124px;
+  background: #ffffff;
+
+}
+
+.subtitle {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-subheader);
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+
+  width: 548px;
+  height: 28px;
+
+  margin-top: 0px;
+  margin-left: 0px;
+}
+.title {
+  font-family: var(--font-urbanist);
+  font-size: var(--font-largeheader);
+  font-weight: 700;
+  line-height: 50px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+
+  width: 697px;
+  height: 50px;
+
+  margin-top: 8px;
+  margin-left: 0px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 18px;
+  margin-top: 40px;
+  width: 100%;
+}
+
+.tabButton {
+  font-family: var(--font-urbanist);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  border-radius: 8px !important;
+  padding: 10px 16px;
+  font-size: 16px !important;
+  cursor: pointer;
+  border-radius: 0px;
+  background: rgba(247, 249, 250, 1);
+  border: 1px solid rgba(228, 228, 228, 1);
+
+}
+
+.tabButton.active {
+  background: rgba(2, 52, 125, 1);
+  color: rgba(255, 255, 255, 1);
+}
+.tabButton.active:hover {
+  background: rgba(2, 52, 125, 1);
+  color: rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+}
+
+.tabButton:hover{
+  background-color: rgba(247, 249, 250, 1);
+  transform: scale(1.05);
+}
+
+.content {
+  display: flex;
+  gap: 56px;
+
+  width: 1192px;
+  height: 248px;
+  margin-top: 48px;
+
+  font-family: var(--font-figtree);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+}
+
+.card {
+  background: rgba(255, 255, 255, 1);
+  width: 360px;
+  height: 248px;
+}
+.cardicon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.cardDescription {
+  color: #000000;
+  font-family: var(--font-figtree);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+@media (max-width:1353px) {
+  .content{
+    height:fit-content;
+    width: fit-content;
+    flex-direction: column;
+  }
+  .container{
+    height: max-content !important;
+  }
+  .card{
+    width: 100%;
+    height: fit-content;
+  }
+  .buttonGroup{
+    width: 650px;
+  }
+  .buttonContainer{
+    width: 70vw;
+    overflow:scroll;
+  }
+  .buttonContainer::-webkit-scrollbar{
+    display: none;
+  }
+  .container{
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 780px) {
+  .container {
+   
+    padding: 60px 124px 80px 80px;
+
+  }
+}
+
+
+@media (max-width: 517px) {
+  .buttonContainer{
+    width: 98vw;
+    height: fit-content;
+  }
+  .buttonGroup{
+    gap: 8px;
+  }
+  .buttonGroup{
+    width: 570px;
+    margin-top: 40px;
+  }
+  .buttonGroup button{
+    width: fit-content;
+    font-family: var(--font-urbanist);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    text-align: center;
+    padding: 10px;
+    margin: 0px;
+  }
+  .container {
+    overflow: hidden;
+    width: 100vw;
+    height: fit-content;
+  
+    padding: 24px;
+  }
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+  }
+  .cardTitle{
+    font-family:var(--font-figtree);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 26px;
+    text-align: left;
+  }
+  .cardDescription{
+    font-family:var(--font-figtree);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 26px;
+    text-align: left;
+    width: 95%;
+
+  }
+}
+
+@media (min-width: 390px) and (max-width:700px) {
+  .title {
+    width: fit-content;
+    font-size: 28px;
+    line-height: 30px;
+  }
+  .subtitle{
+    font-size: 20px;
+  }
+}
+
+
+@media (min-width: 340px) and (max-width:390px) {
+  .title {
+    width: fit-content;
+    font-size: 25px;
+    line-height: 30px;
+  }
+}
+
+
+@media (min-width: 320px) and (max-width:340px) {
+  .title {
+    width: 320px;
+    font-size: 25px;
+    line-height: 30px;
+  }
+}
