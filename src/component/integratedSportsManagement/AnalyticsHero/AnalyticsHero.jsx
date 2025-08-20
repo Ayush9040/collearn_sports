@@ -13,6 +13,7 @@ import Anand_SM_1 from "../../../assets/Anand_SM_1.png";
 import IIT_Madras_Logo from "../../../assets/IIT_Madras_Logo.png";
 import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 import SM_New_hero from '../../../assets/SM_New_hero.png'
+import Rush from '../../../assets/Rush.webp'
 
 const AnalyticsHero1 = () => {
   const addClassToButton = () => {
@@ -109,7 +110,7 @@ const AnalyticsHero1 = () => {
             <button className={styles.downloadButton}>
               {" "}
               <a
-                href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
+                href="https://drive.google.com/drive/folders/1qwwj0bGYad0_9LMsc1_TUTWQA_tkV02x?usp=sharing"
                 target="_blank"
                 className={"downloadBrochure"}
               >
@@ -119,9 +120,9 @@ const AnalyticsHero1 = () => {
           </div>
 
           <div className={"NSDCCertificate"}>
-            <img src={IITM_Pravartak_logo} alt="IIT Logo" />
+            <img src={Rush} alt="Rush Logo" />
             <p >
-            This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
+            This program is conducted in collaboration with Rush Sports and CoLLearn. You will receive a certificate endorsed by CoLLearn and Rush Sports on successful completion.		
             </p>
           </div>
         </div>

@@ -40,8 +40,7 @@ const NeedMoreHelp1 = () => {
         <div className={styles.rectangularbox}>
           <h2 className={styles.title}>Need More Help?</h2>
           <p className={styles.description}>
-            Dive deeper into our Sports Management program by downloading the
-            brochure or talking to our counselor.
+            Dive deeper into our PGP in Sports Management program by downloading the brochure or talking to our counselor.
           </p>
 
           <div className={styles.buttons}>
@@ -54,7 +53,7 @@ const NeedMoreHelp1 = () => {
             <button className={styles.secondaryButton}>
               {" "}
               <a
-                href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
+                href="https://drive.google.com/drive/folders/1qwwj0bGYad0_9LMsc1_TUTWQA_tkV02x?usp=sharing"
                 target="_blank"
                 className={"downloadBrochure"}
               >

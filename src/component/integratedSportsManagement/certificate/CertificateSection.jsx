@@ -6,6 +6,7 @@ import SportsManagement_cert_1 from '../../../assets/SportsManagement_cert_1.jpg
 import IIT_Madras_Logo from '../../../assets/IIT_Madras_Logo.png'
 import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 import Certificate_pgp_sm from '../../../assets/Certificate_pgp_sm.jpeg'
+import Rush from '../../../assets/Rush.webp'
 
 
 const CertificateSection = () => {
@@ -48,17 +49,19 @@ const CertificateSection = () => {
         <div className={styles.bodysection}>
              <div className={styles.rightsection}> 
                 <div className={styles.logoContainer}>
-                  <img src={IITM_Pravartak_logo} alt="IIT Logo" className={styles.logo} />
+                  <img src={Rush} alt="Rush Logo" className={styles.logo} />
                   <p className={styles.text}>
-                  This program is offered by IITM Pravartak in collaboration with CoLLearn. You will receive a certificate endorsed by CoLLearn and IITM Pravartak on successful completion.
+                  This program is conducted in collaboration with Rush Sports and CoLLearn. You will receive a certificate endorsed by CoLLearn and Rush Sports on successful completion.
                     </p>
                 </div>
                  <div className={styles.leftparabutton}>
                     <p className={styles.additionalInfo}>
-                          Take our <strong>Eligibility Test</strong> to unlock{" "}
-                          <strong>Scholarship opportunities</strong> and assess your readiness
-                          for the Sports Management course. Based on your results, you can
-                          qualify for financial aid and secure your spot in the program.
+                          Take our <strong>Eligibility Test</strong> to unlock <strong>Scholarship opportunities</strong> and assess your readiness for the PGP in Sports Management Program. Based on your results, you can qualify for financial aid and secure your spot in the program.				
+				
+				
+				
+				
+				
                         </p>
                         <div className={styles.actions}>
                           <button className={` ${styles.getStartedButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Take Test</button>

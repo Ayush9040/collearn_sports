@@ -107,7 +107,7 @@ const Curriculum = () => {
         <div>
           <button className={styles.downloadbutton}>
             <a 
-            href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
+            href="https://drive.google.com/drive/folders/1qwwj0bGYad0_9LMsc1_TUTWQA_tkV02x?usp=sharing"
             target="_blank"
             className={"downloadBrochure"}
             >Download Brochure</a></button>
@@ -141,7 +141,22 @@ const Curriculum = () => {
             <li className={styles.list}>Revenue Generation: Ticketing, Hospitality, F&B</li>
             <li className={styles.list}>Fieldwork Project: Simulated Arena Audit / Planning</li>
           </ul>
+
+          <h3 className={styles.sessionTitle}>Module 4</h3>
+          <ul className={styles.lists}>
+            <li className={styles.list}>Basics of Sports Infra Planning: Turf, Lighting, Seating, Safety</li>
+            <li className={styles.list}>Maintenance Scheduling and Contracts</li>
+            <li className={styles.list}>Sustainability and Green Stadium Initiatives</li>
+            <li className={styles.list}>Vendor and Contractor Management</li>
+            <li className={styles.list}>Capex & Opex Planning in Sports Infra</li>
+            <li className={styles.list}>Field Visit / Virtual Tour: Arena or Turf Facility Analysis</li>
+          </ul>
   
+          
+        </div>
+  
+        {/* Third Column */}
+        <div className={styles["session-column"]}>
           <h3 className={styles.sessionTitle}>Module 3</h3>
           <ul className={styles.lists}>
             <li className={styles.list}>Types of Sports Events (Mass, League, Invitational)</li>
@@ -151,19 +166,6 @@ const Curriculum = () => {
              <li className={styles.list}>Fan Experience Design</li>
             <li className={styles.list}>Sponsorship Delivery & Rights Activation</li>
             <li className={styles.list}>Live Case Review: Organizing a Local/College Tournament</li>
-          </ul>
-        </div>
-  
-        {/* Third Column */}
-        <div className={styles["session-column"]}>
-          <h3 className={styles.sessionTitle}>Module 4</h3>
-          <ul className={styles.lists}>
-            <li className={styles.list}>Basics of Sports Infra Planning: Turf, Lighting, Seating, Safety</li>
-            <li className={styles.list}>Maintenance Scheduling and Contracts</li>
-            <li className={styles.list}>Sustainability and Green Stadium Initiatives</li>
-            <li className={styles.list}>Vendor and Contractor Management</li>
-            <li className={styles.list}>Capex & Opex Planning in Sports Infra</li>
-            <li className={styles.list}>Field Visit / Virtual Tour: Arena or Turf Facility Analysis</li>
           </ul>
         </div>
     

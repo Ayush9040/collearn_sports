@@ -7,6 +7,7 @@ import CU_logo from "../../../assets/CU_logo.png";
 import IIT_1 from "../../../assets/IIT_1.png";
 import IITM_Pravartak_logo from '../../../assets/IITM Pravartak logo.png'
 import Rush from '../../../assets/Rush.webp'
+import CoLLearn_meetup from '../../../assets/CoLLearn_meetup.jpeg'
 
 const Content1 = () => {
   const addClassToButton = () => {
@@ -48,7 +49,7 @@ const Content1 = () => {
         <div className={style.content_image}>
           <img
             className={style.image}
-            src={content_img}
+            src={CoLLearn_meetup}
             alt="Hands-on Experience"
           />
         </div>
@@ -108,7 +109,7 @@ const Content1 = () => {
             <button className={style.downloadButton}>
               {" "}
               <a
-                href="https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing"
+                href="https://drive.google.com/drive/folders/1qwwj0bGYad0_9LMsc1_TUTWQA_tkV02x?usp=sharing"
                 target="_blank"
                 className={"downloadBrochure"}
               >

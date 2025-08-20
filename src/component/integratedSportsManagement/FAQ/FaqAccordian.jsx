@@ -39,24 +39,24 @@ const faqData = [
     answer:
       "Absolutely. All doubts will be addressed live during class. You can also connect with mentors through the dedicated community group during the program and mentorship phase.",
   },
-  {
-    question:
-      "What does the program offer in terms of instruction and mentorship?",
-    answer:
-      "This is a comprehensive program with 10+ weeks of live sessions, followed by 6 months of guided mentorship and career support. The sessions are delivered by seasoned professionals in the sports industry.",
-  },
+  // {
+  //   question:
+  //     "What does the program offer in terms of instruction and mentorship?",
+  //   answer:
+  //     "This is a comprehensive program with 10+ weeks of live sessions, followed by 6 months of guided mentorship and career support. The sessions are delivered by seasoned professionals in the sports industry.",
+  // },
   {
     question:
       "I have registered for the course but haven’t received a confirmation. What should I do?",
     answer:
       "Please WhatsApp us at +91-9108981949 or email learn@collearnsports.com and our team will get back to you promptly.",
   },
-  {
-    question:
-      "What is the duration and benefit of the mentorship program?",
-    answer:
-      "The mentorship lasts for 6 months after the live classes. You will receive: Career guidance and job referrals, Internship/project opportunities with top sports organizations, Portfolio feedback, One-on-one sessions with mentors, Support in resume building and interview preparation",
-  },
+  // {
+  //   question:
+  //     "What is the duration and benefit of the mentorship program?",
+  //   answer:
+  //     "The mentorship lasts for 6 months after the live classes. You will receive: Career guidance and job referrals, Internship/project opportunities with top sports organizations, Portfolio feedback, One-on-one sessions with mentors, Support in resume building and interview preparation",
+  // },
   {
     question:
       "Is there a community or alumni network I can join?",
