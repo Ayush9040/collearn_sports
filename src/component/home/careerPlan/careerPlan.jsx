@@ -160,7 +160,7 @@ const CareerPlan = () => {
     //   link: "/sportsCommentary",
     // },
     {
-      header: "Sports Management",
+      header: "Integrated Sports Management",
       headericon: lsicon_management,
       week: "20 Weeks",
       date: "01 February",
@@ -174,7 +174,7 @@ const CareerPlan = () => {
       //   "Build a professional portfolio and gain mentorship to launch a successful career in sports management.",
       download:
         "https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing",
-      link: "/sportsManagement",
+      link: "/integrateSportsManagement",
     },
   ];
   const [showmore, setshowmore] = useState(false);

@@ -125,7 +125,7 @@ document.body.appendChild(s);
                             <div><a href="/eventManagement">Sports Event Management</a></div>
                             <div><a href="/sportsCommentary">Sports Commentary</a></div>
                             <div><a href="/socialMedia">Sports Social Media Management</a></div>
-                            <div><a href="/sportsManagement">Sports Management</a></div>
+                            {/* <div><a href="/sportsManagement">Sports Management</a></div> */}
                             <div><a href="/integrateSportsManagement">Integrated Sports Management</a></div>
                     </div>
                     )}
@@ -176,7 +176,7 @@ document.body.appendChild(s);
                             <div><a href="/eventManagement">Sports Event management</a></div>
                             <div><a href="/sportsCommentary">Sports Commentary</a></div>
                             <div><a href="/socialMedia">Sports Social Media Management</a></div>
-                            <div><a href="/sportsManagement">Sports Management</a></div>
+                            {/* <div><a href="/sportsManagement">Sports Management</a></div> */}
                             <div><a href="/integrateSportsManagement">Integrated Sports Management</a></div>
                     </div>
                     )}

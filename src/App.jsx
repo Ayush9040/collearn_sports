@@ -41,7 +41,7 @@ const App=()=>{
          <Route path="/sportsCommentary" exact element={<SportsCommentary />} />
          <Route path="/eventManagement" exact element={<Event />} />
          <Route path="/socialMedia" exact element={<Media />} />
-         <Route path="/sportsManagement" exact element={<SportsManagement />} />
+         {/* <Route path="/sportsManagement" exact element={<SportsManagement />} /> */}
          <Route path="/integrateSportsManagement" exact element={<IntegratedSportsManagement />} />
         </Route>
         <Route path="*" element={<NotFound />} />
