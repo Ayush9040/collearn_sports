@@ -173,7 +173,7 @@ const CareerPlan = () => {
       // point3:
       //   "Build a professional portfolio and gain mentorship to launch a successful career in sports management.",
       download:
-        "https://drive.google.com/drive/folders/1aJzi4t8aHISznxGt1CYaSMku2I_K7Uu3?usp=sharing",
+        "https://drive.google.com/drive/folders/1qwwj0bGYad0_9LMsc1_TUTWQA_tkV02x",
       link: "/integrateSportsManagement",
     },
   ];
