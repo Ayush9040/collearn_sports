@@ -24,6 +24,12 @@ const NeedMoreHelp1 = () => {
     var s=document.createElement("script"); 
   s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
   document.body.appendChild(s); 
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
       
       // Select the button using its class
       // if (button) {
@@ -52,6 +58,13 @@ const NeedMoreHelp1 = () => {
                 href="https://drive.google.com/drive/folders/1hjx_CWG4KfwWuG8valudoWcPYh0T2gBw?usp=sharing"
                 target="_blank"
                 className={"downloadBrochure"}
+                onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}
               >Download Brochure</a></button>
         </div>
 

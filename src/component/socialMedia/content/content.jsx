@@ -27,6 +27,12 @@ const Content1 = () => {
       s.async = true;
       s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
       document.body.appendChild(s);
+
+      window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
   
       // Select the button using its class
       // if (button) {
@@ -93,7 +99,13 @@ const Content1 = () => {
             </button>
             <button className={style.downloadButton}>
               <a
-                href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"}>Download Brochure</a></button>
+                href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"} onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}>Download Brochure</a></button>
           </div>
 
           {/* <div className={style.company3}>

@@ -15,6 +15,13 @@ const Curriculum = () => {
                 href="https://drive.google.com/drive/folders/1f1b8ubPKIbB1efxU1UvtaAYzs8bM-Llt?usp=sharing"
                 target="_blank"
                 className={'downloadBrochure'}
+                onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}
               >Download Brochure</a></button>
         </div>
       </div>

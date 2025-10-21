@@ -296,6 +296,13 @@ const CareerPlan = () => {
                     style={{ textDecoration: "none", color: "#fff" }}
                     href={content.download}
                     target="_blank"
+                    onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}
                   >
                     Download Brochure{" "}
                   </a>{" "}

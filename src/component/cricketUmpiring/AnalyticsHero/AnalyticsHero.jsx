@@ -31,6 +31,12 @@ const AnalyticsHero1 = () => {
     s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
     document.body.appendChild(s);
 
+    window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
+
     // Select the button using its class
     // if (button) {
     //   button.classList.add("npfWidget-fa8d07853144ca84bf26c589c41b9a9f"); // Add the specified class
@@ -99,6 +105,13 @@ const AnalyticsHero1 = () => {
                 href="https://drive.google.com/drive/folders/1C5c1v0To8Z2J2RbmJKLHyB43ElqwC-LV?usp=sharing"
                 target="_blank"
                 className={'downloadBrochure'}
+                onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}
               >
                 Download Brochure{" "}
               </a>

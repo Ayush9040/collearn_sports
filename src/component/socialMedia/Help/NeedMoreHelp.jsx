@@ -24,6 +24,12 @@ const NeedMoreHelp1 = () => {
   var s=document.createElement("script"); 
 s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
 document.body.appendChild(s); 
+
+window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
     
     // Select the button using its class
     // if (button) {
@@ -50,7 +56,13 @@ document.body.appendChild(s);
           <button className={`${styles.primaryButton} npfWidget-fa8d07853144ca84bf26c589c41b9a9f`} onClick={addClassToButton}>Talk to a counselor</button>
           <button className={styles.secondaryButton}>
             <a
-            href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"}>Download Brochure</a></button>
+            href="https://drive.google.com/drive/folders/15kneBwrClMtjrdKHfrw5AQsjIZjgwPTd" target="_blank" className={"downloadBrochure"} onClick={() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "Download brochure",
+      lead_source: "Jio star",
+    });
+  }}>Download Brochure</a></button>
         </div>
 
         <div className={styles.logo}>

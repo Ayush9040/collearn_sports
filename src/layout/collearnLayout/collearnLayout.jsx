@@ -83,6 +83,15 @@ const CollearnLayout=()=>{
   var s=document.createElement("script"); 
 s.type="text/javascript"; s.async=true; s.src="https://widgets.in6.nopaperforms.com/emwgts.js"; 
 document.body.appendChild(s); 
+
+
+window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
+
+  console.log("Event pushed to dataLayer: generate_lead");
     
     // Select the button using its class
     // if (button) {

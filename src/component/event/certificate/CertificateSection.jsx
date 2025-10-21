@@ -25,6 +25,12 @@ const CertificateSection = () => {
     s.async = true;
     s.src = "https://widgets.in6.nopaperforms.com/emwgts.js";
     document.body.appendChild(s);
+
+    window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "Generate Lead", 
+    lead_source: "Jio star",
+  });
   };
 
   return (
